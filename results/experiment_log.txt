@@ -1,0 +1,139 @@
+12:04:54 [clf] Adult rep1 fold1: {'Original DT': (0.814, 0.738), 'Soft DT': (0.748, 0.811), 'Soft DT (tuned alpha)': (0.814, 0.843), 'Improved Soft DT': (0.84, 0.9)} alpha*=0.02 tau*=0.75 lam*=16.0
+12:05:21 [clf] Adult rep1 fold2: {'Original DT': (0.8, 0.732), 'Soft DT': (0.757, 0.831), 'Soft DT (tuned alpha)': (0.8, 0.834), 'Improved Soft DT': (0.83, 0.891)} alpha*=0.02 tau*=0.75 lam*=16.0
+12:05:48 [clf] Adult rep1 fold3: {'Original DT': (0.794, 0.724), 'Soft DT': (0.759, 0.825), 'Soft DT (tuned alpha)': (0.794, 0.842), 'Improved Soft DT': (0.83, 0.882)} alpha*=0.02 tau*=0.75 lam*=16.0
+12:06:16 [clf] Adult rep1 fold4: {'Original DT': (0.819, 0.747), 'Soft DT': (0.804, 0.854), 'Soft DT (tuned alpha)': (0.819, 0.851), 'Improved Soft DT': (0.848, 0.891)} alpha*=0.02 tau*=0.5 lam*=16.0
+12:06:41 [clf] Adult rep1 fold5: {'Original DT': (0.807, 0.738), 'Soft DT': (0.753, 0.826), 'Soft DT (tuned alpha)': (0.807, 0.84), 'Improved Soft DT': (0.839, 0.894)} alpha*=0.02 tau*=0.75 lam*=16.0
+12:07:12 [clf] Adult rep2 fold1: {'Original DT': (0.817, 0.756), 'Soft DT': (0.763, 0.823), 'Soft DT (tuned alpha)': (0.817, 0.843), 'Improved Soft DT': (0.836, 0.897)} alpha*=0.02 tau*=0.75 lam*=16.0
+12:07:39 [clf] Adult rep2 fold2: {'Original DT': (0.812, 0.746), 'Soft DT': (0.773, 0.814), 'Soft DT (tuned alpha)': (0.812, 0.842), 'Improved Soft DT': (0.838, 0.883)} alpha*=0.02 tau*=0.5 lam*=16.0
+12:08:04 [clf] Adult rep2 fold3: {'Original DT': (0.803, 0.738), 'Soft DT': (0.775, 0.825), 'Soft DT (tuned alpha)': (0.803, 0.84), 'Improved Soft DT': (0.838, 0.89)} alpha*=0.02 tau*=0.5 lam*=16.0
+12:08:31 [clf] Adult rep2 fold4: {'Original DT': (0.801, 0.727), 'Soft DT': (0.737, 0.798), 'Soft DT (tuned alpha)': (0.801, 0.833), 'Improved Soft DT': (0.834, 0.882)} alpha*=0.02 tau*=0.5 lam*=16.0
+12:08:58 [clf] Adult rep2 fold5: {'Original DT': (0.82, 0.749), 'Soft DT': (0.741, 0.8), 'Soft DT (tuned alpha)': (0.818, 0.836), 'Improved Soft DT': (0.837, 0.896)} alpha*=0.05 tau*=0.75 lam*=16.0
+12:08:58 == clf Adult finished in 272s
+12:09:06 [clf] Caravan rep1 fold1: {'Original DT': (0.886, 0.561), 'Soft DT': (0.881, 0.665), 'Soft DT (tuned alpha)': (0.889, 0.679), 'Improved Soft DT': (0.936, 0.674)} alpha*=0.05 tau*=1.0 lam*=16.0
+12:09:14 [clf] Caravan rep1 fold2: {'Original DT': (0.9, 0.565), 'Soft DT': (0.856, 0.648), 'Soft DT (tuned alpha)': (0.899, 0.644), 'Improved Soft DT': (0.939, 0.707)} alpha*=0.05 tau*=1.0 lam*=16.0
+12:09:22 [clf] Caravan rep1 fold3: {'Original DT': (0.9, 0.528), 'Soft DT': (0.808, 0.683), 'Soft DT (tuned alpha)': (0.903, 0.651), 'Improved Soft DT': (0.94, 0.684)} alpha*=0.05 tau*=1.0 lam*=16.0
+12:09:30 [clf] Caravan rep1 fold4: {'Original DT': (0.869, 0.553), 'Soft DT': (0.887, 0.702), 'Soft DT (tuned alpha)': (0.874, 0.707), 'Improved Soft DT': (0.938, 0.664)} alpha*=0.1 tau*=1.0 lam*=16.0
+12:09:37 [clf] Caravan rep1 fold5: {'Original DT': (0.888, 0.542), 'Soft DT': (0.831, 0.599), 'Soft DT (tuned alpha)': (0.888, 0.579), 'Improved Soft DT': (0.934, 0.714)} alpha*=0.05 tau*=1.0 lam*=16.0
+12:09:45 [clf] Caravan rep2 fold1: {'Original DT': (0.885, 0.553), 'Soft DT': (0.88, 0.633), 'Soft DT (tuned alpha)': (0.883, 0.603), 'Improved Soft DT': (0.939, 0.664)} alpha*=0.05 tau*=1.0 lam*=16.0
+12:09:53 [clf] Caravan rep2 fold2: {'Original DT': (0.887, 0.509), 'Soft DT': (0.831, 0.671), 'Soft DT (tuned alpha)': (0.888, 0.665), 'Improved Soft DT': (0.936, 0.639)} alpha*=0.05 tau*=1.0 lam*=16.0
+12:10:00 [clf] Caravan rep2 fold3: {'Original DT': (0.894, 0.538), 'Soft DT': (0.866, 0.646), 'Soft DT (tuned alpha)': (0.895, 0.635), 'Improved Soft DT': (0.93, 0.708)} alpha*=0.05 tau*=0.3 lam*=16.0
+12:10:07 [clf] Caravan rep2 fold4: {'Original DT': (0.899, 0.555), 'Soft DT': (0.874, 0.678), 'Soft DT (tuned alpha)': (0.898, 0.661), 'Improved Soft DT': (0.939, 0.676)} alpha*=0.05 tau*=1.0 lam*=4.0
+12:10:15 [clf] Caravan rep2 fold5: {'Original DT': (0.895, 0.573), 'Soft DT': (0.852, 0.661), 'Soft DT (tuned alpha)': (0.856, 0.666), 'Improved Soft DT': (0.936, 0.667)} alpha*=0.1 tau*=1.0 lam*=16.0
+12:10:15 == clf Caravan finished in 77s
+12:10:20 [clf] Churn rep1 fold1: {'Original DT': (0.933, 0.866), 'Soft DT': (0.919, 0.87), 'Soft DT (tuned alpha)': (0.933, 0.879), 'Improved Soft DT': (0.948, 0.92)} alpha*=0.02 tau*=0.3 lam*=16.0
+12:10:25 [clf] Churn rep1 fold2: {'Original DT': (0.925, 0.859), 'Soft DT': (0.918, 0.896), 'Soft DT (tuned alpha)': (0.925, 0.881), 'Improved Soft DT': (0.941, 0.921)} alpha*=0.01 tau*=0.3 lam*=16.0
+12:10:31 [clf] Churn rep1 fold3: {'Original DT': (0.925, 0.856), 'Soft DT': (0.913, 0.883), 'Soft DT (tuned alpha)': (0.914, 0.881), 'Improved Soft DT': (0.95, 0.936)} alpha*=0.1 tau*=0.5 lam*=16.0
+12:10:36 [clf] Churn rep1 fold4: {'Original DT': (0.912, 0.811), 'Soft DT': (0.912, 0.821), 'Soft DT (tuned alpha)': (0.913, 0.823), 'Improved Soft DT': (0.938, 0.895)} alpha*=0.05 tau*=0.5 lam*=16.0
+12:10:41 [clf] Churn rep1 fold5: {'Original DT': (0.919, 0.826), 'Soft DT': (0.914, 0.841), 'Soft DT (tuned alpha)': (0.924, 0.836), 'Improved Soft DT': (0.941, 0.88)} alpha*=0.05 tau*=0.5 lam*=16.0
+12:10:46 [clf] Churn rep2 fold1: {'Original DT': (0.905, 0.835), 'Soft DT': (0.886, 0.855), 'Soft DT (tuned alpha)': (0.906, 0.851), 'Improved Soft DT': (0.924, 0.905)} alpha*=0.05 tau*=0.3 lam*=16.0
+12:10:50 [clf] Churn rep2 fold2: {'Original DT': (0.912, 0.83), 'Soft DT': (0.867, 0.81), 'Soft DT (tuned alpha)': (0.912, 0.84), 'Improved Soft DT': (0.92, 0.893)} alpha*=0.01 tau*=0.3 lam*=16.0
+12:10:55 [clf] Churn rep2 fold3: {'Original DT': (0.928, 0.834), 'Soft DT': (0.902, 0.849), 'Soft DT (tuned alpha)': (0.93, 0.844), 'Improved Soft DT': (0.949, 0.923)} alpha*=0.05 tau*=0.3 lam*=16.0
+12:10:59 [clf] Churn rep2 fold4: {'Original DT': (0.907, 0.837), 'Soft DT': (0.895, 0.839), 'Soft DT (tuned alpha)': (0.907, 0.835), 'Improved Soft DT': (0.928, 0.895)} alpha*=0.01 tau*=0.3 lam*=16.0
+12:11:05 [clf] Churn rep2 fold5: {'Original DT': (0.937, 0.869), 'Soft DT': (0.929, 0.876), 'Soft DT (tuned alpha)': (0.937, 0.88), 'Improved Soft DT': (0.947, 0.917)} alpha*=0.02 tau*=0.3 lam*=16.0
+12:11:05 == clf Churn finished in 50s
+12:11:08 [clf] Cells rep1 fold1: {'Original DT': (0.718, 0.682), 'Soft DT': (0.606, 0.581), 'Soft DT (tuned alpha)': (0.718, 0.642), 'Improved Soft DT': (0.765, 0.801)} alpha*=0.01 tau*=0.02 lam*=16.0
+12:11:10 [clf] Cells rep1 fold2: {'Original DT': (0.755, 0.735), 'Soft DT': (0.636, 0.622), 'Soft DT (tuned alpha)': (0.755, 0.712), 'Improved Soft DT': (0.748, 0.81)} alpha*=0.01 tau*=0.02 lam*=16.0
+12:11:12 [clf] Cells rep1 fold3: {'Original DT': (0.743, 0.721), 'Soft DT': (0.502, 0.515), 'Soft DT (tuned alpha)': (0.743, 0.656), 'Improved Soft DT': (0.757, 0.807)} alpha*=0.01 tau*=0.02 lam*=4.0
+12:11:14 [clf] Cells rep1 fold4: {'Original DT': (0.77, 0.744), 'Soft DT': (0.554, 0.614), 'Soft DT (tuned alpha)': (0.77, 0.697), 'Improved Soft DT': (0.775, 0.843)} alpha*=0.01 tau*=0.02 lam*=4.0
+12:11:17 [clf] Cells rep1 fold5: {'Original DT': (0.752, 0.735), 'Soft DT': (0.635, 0.638), 'Soft DT (tuned alpha)': (0.752, 0.682), 'Improved Soft DT': (0.772, 0.827)} alpha*=0.02 tau*=0.05 lam*=4.0
+12:11:20 [clf] Cells rep2 fold1: {'Original DT': (0.735, 0.725), 'Soft DT': (0.673, 0.649), 'Soft DT (tuned alpha)': (0.735, 0.699), 'Improved Soft DT': (0.785, 0.854)} alpha*=0.01 tau*=0.02 lam*=4.0
+12:11:23 [clf] Cells rep2 fold2: {'Original DT': (0.752, 0.733), 'Soft DT': (0.708, 0.679), 'Soft DT (tuned alpha)': (0.752, 0.717), 'Improved Soft DT': (0.715, 0.769)} alpha*=0.01 tau*=0.2 lam*=4.0
+12:11:26 [clf] Cells rep2 fold3: {'Original DT': (0.78, 0.747), 'Soft DT': (0.728, 0.701), 'Soft DT (tuned alpha)': (0.78, 0.718), 'Improved Soft DT': (0.785, 0.852)} alpha*=0.01 tau*=0.05 lam*=4.0
+12:11:28 [clf] Cells rep2 fold4: {'Original DT': (0.74, 0.724), 'Soft DT': (0.705, 0.686), 'Soft DT (tuned alpha)': (0.74, 0.715), 'Improved Soft DT': (0.775, 0.833)} alpha*=0.01 tau*=0.02 lam*=16.0
+12:11:31 [clf] Cells rep2 fold5: {'Original DT': (0.725, 0.702), 'Soft DT': (0.481, 0.522), 'Soft DT (tuned alpha)': (0.725, 0.66), 'Improved Soft DT': (0.774, 0.823)} alpha*=0.02 tau*=0.1 lam*=4.0
+12:11:31 == clf Cells finished in 26s
+12:11:50 [clf] WineQuality-7cls rep1 fold1: {'Original DT': (0.595, 0.634), 'Soft DT': (0.563, 0.727), 'Soft DT (tuned alpha)': (0.592, 0.738), 'Improved Soft DT': (0.587, 0.722)} alpha*=0.05 tau*=0.1 lam*=1.0
+12:12:08 [clf] WineQuality-7cls rep1 fold2: {'Original DT': (0.603, 0.652), 'Soft DT': (0.587, 0.707), 'Soft DT (tuned alpha)': (0.603, 0.72), 'Improved Soft DT': (0.538, 0.767)} alpha*=0.05 tau*=0.1 lam*=16.0
+12:12:25 [clf] WineQuality-7cls rep1 fold3: {'Original DT': (0.631, 0.642), 'Soft DT': (0.594, 0.681), 'Soft DT (tuned alpha)': (0.631, 0.705), 'Improved Soft DT': (0.613, 0.736)} alpha*=0.05 tau*=0.05 lam*=1.0
+12:12:40 [clf] WineQuality-7cls rep1 fold4: {'Original DT': (0.598, 0.636), 'Soft DT': (0.58, 0.736), 'Soft DT (tuned alpha)': (0.575, 0.74), 'Improved Soft DT': (0.6, 0.781)} alpha*=0.1 tau*=0.05 lam*=0.0
+12:12:57 [clf] WineQuality-7cls rep1 fold5: {'Original DT': (0.569, 0.618), 'Soft DT': (0.57, 0.718), 'Soft DT (tuned alpha)': (0.57, 0.702), 'Improved Soft DT': (0.561, 0.615)} alpha*=0.05 tau*=0.05 lam*=1.0
+12:13:13 [clf] WineQuality-7cls rep2 fold1: {'Original DT': (0.618, 0.653), 'Soft DT': (0.588, 0.726), 'Soft DT (tuned alpha)': (0.619, 0.706), 'Improved Soft DT': (0.617, 0.636)} alpha*=0.05 tau*=0.05 lam*=0.0
+12:13:31 [clf] WineQuality-7cls rep2 fold2: {'Original DT': (0.601, 0.648), 'Soft DT': (0.585, 0.713), 'Soft DT (tuned alpha)': (0.602, 0.722), 'Improved Soft DT': (0.589, 0.792)} alpha*=0.05 tau*=0.1 lam*=1.0
+12:13:49 [clf] WineQuality-7cls rep2 fold3: {'Original DT': (0.61, 0.629), 'Soft DT': (0.594, 0.705), 'Soft DT (tuned alpha)': (0.611, 0.689), 'Improved Soft DT': (0.561, 0.692)} alpha*=0.05 tau*=0.5 lam*=0.0
+12:14:05 [clf] WineQuality-7cls rep2 fold4: {'Original DT': (0.587, 0.64), 'Soft DT': (0.546, 0.714), 'Soft DT (tuned alpha)': (0.586, 0.677), 'Improved Soft DT': (0.583, 0.77)} alpha*=0.05 tau*=0.02 lam*=1.0
+12:14:23 [clf] WineQuality-7cls rep2 fold5: {'Original DT': (0.572, 0.622), 'Soft DT': (0.55, 0.673), 'Soft DT (tuned alpha)': (0.571, 0.675), 'Improved Soft DT': (0.55, 0.702)} alpha*=0.05 tau*=0.1 lam*=1.0
+12:14:23 == clf WineQuality-7cls finished in 172s
+12:14:28 [clf] Digits-10cls rep1 fold1: {'Original DT': (0.847, 0.915), 'Soft DT': (0.85, 0.974), 'Soft DT (tuned alpha)': (0.847, 0.975), 'Improved Soft DT': (0.903, 0.991)} alpha*=0.1 tau*=0.75 lam*=4.0
+12:14:33 [clf] Digits-10cls rep1 fold2: {'Original DT': (0.872, 0.929), 'Soft DT': (0.872, 0.979), 'Soft DT (tuned alpha)': (0.869, 0.978), 'Improved Soft DT': (0.908, 0.995)} alpha*=0.1 tau*=0.75 lam*=16.0
+12:14:38 [clf] Digits-10cls rep1 fold3: {'Original DT': (0.825, 0.902), 'Soft DT': (0.825, 0.965), 'Soft DT (tuned alpha)': (0.825, 0.971), 'Improved Soft DT': (0.855, 0.984)} alpha*=0.1 tau*=0.5 lam*=16.0
+12:14:43 [clf] Digits-10cls rep1 fold4: {'Original DT': (0.855, 0.919), 'Soft DT': (0.858, 0.974), 'Soft DT (tuned alpha)': (0.852, 0.975), 'Improved Soft DT': (0.894, 0.991)} alpha*=0.1 tau*=0.75 lam*=4.0
+12:14:47 [clf] Digits-10cls rep1 fold5: {'Original DT': (0.83, 0.906), 'Soft DT': (0.833, 0.971), 'Soft DT (tuned alpha)': (0.83, 0.968), 'Improved Soft DT': (0.894, 0.99)} alpha*=0.1 tau*=0.75 lam*=16.0
+12:14:52 [clf] Digits-10cls rep2 fold1: {'Original DT': (0.85, 0.917), 'Soft DT': (0.85, 0.968), 'Soft DT (tuned alpha)': (0.853, 0.969), 'Improved Soft DT': (0.903, 0.99)} alpha*=0.1 tau*=1.0 lam*=4.0
+12:14:57 [clf] Digits-10cls rep2 fold2: {'Original DT': (0.856, 0.919), 'Soft DT': (0.844, 0.974), 'Soft DT (tuned alpha)': (0.856, 0.972), 'Improved Soft DT': (0.894, 0.991)} alpha*=0.05 tau*=0.75 lam*=16.0
+12:15:01 [clf] Digits-10cls rep2 fold3: {'Original DT': (0.88, 0.933), 'Soft DT': (0.88, 0.982), 'Soft DT (tuned alpha)': (0.88, 0.977), 'Improved Soft DT': (0.877, 0.99)} alpha*=0.05 tau*=0.75 lam*=16.0
+12:15:05 [clf] Digits-10cls rep2 fold4: {'Original DT': (0.869, 0.927), 'Soft DT': (0.866, 0.976), 'Soft DT (tuned alpha)': (0.866, 0.98), 'Improved Soft DT': (0.883, 0.988)} alpha*=0.1 tau*=0.75 lam*=4.0
+12:15:10 [clf] Digits-10cls rep2 fold5: {'Original DT': (0.847, 0.915), 'Soft DT': (0.847, 0.973), 'Soft DT (tuned alpha)': (0.847, 0.977), 'Improved Soft DT': (0.877, 0.989)} alpha*=0.1 tau*=0.75 lam*=16.0
+12:15:11 == clf Digits-10cls finished in 47s
+12:15:20 [reg] WineQuality-reg rep1 fold1: R2 {'Original DT': 0.121, 'Soft DT': 0.335, 'Soft DT (tuned alpha)': 0.344, 'Improved Soft DT': 0.344} alpha*=0.1 tau*=0.5 lam*=4.0
+12:15:31 [reg] WineQuality-reg rep1 fold2: R2 {'Original DT': 0.038, 'Soft DT': 0.264, 'Soft DT (tuned alpha)': 0.317, 'Improved Soft DT': 0.33} alpha*=0.05 tau*=0.5 lam*=4.0
+12:15:42 [reg] WineQuality-reg rep1 fold3: R2 {'Original DT': 0.099, 'Soft DT': 0.348, 'Soft DT (tuned alpha)': 0.343, 'Improved Soft DT': 0.34} alpha*=0.1 tau*=0.5 lam*=16.0
+12:15:52 [reg] WineQuality-reg rep1 fold4: R2 {'Original DT': 0.051, 'Soft DT': 0.335, 'Soft DT (tuned alpha)': 0.348, 'Improved Soft DT': 0.36} alpha*=0.05 tau*=0.5 lam*=4.0
+12:16:02 [reg] WineQuality-reg rep1 fold5: R2 {'Original DT': 0.022, 'Soft DT': 0.276, 'Soft DT (tuned alpha)': 0.284, 'Improved Soft DT': 0.302} alpha*=0.05 tau*=0.5 lam*=4.0
+12:16:12 [reg] WineQuality-reg rep2 fold1: R2 {'Original DT': 0.102, 'Soft DT': 0.249, 'Soft DT (tuned alpha)': 0.259, 'Improved Soft DT': 0.288} alpha*=0.1 tau*=0.5 lam*=4.0
+12:16:21 [reg] WineQuality-reg rep2 fold2: R2 {'Original DT': 0.147, 'Soft DT': 0.346, 'Soft DT (tuned alpha)': 0.37, 'Improved Soft DT': 0.363} alpha*=0.05 tau*=0.5 lam*=4.0
+12:16:30 [reg] WineQuality-reg rep2 fold3: R2 {'Original DT': 0.072, 'Soft DT': 0.288, 'Soft DT (tuned alpha)': 0.307, 'Improved Soft DT': 0.297} alpha*=0.05 tau*=0.5 lam*=1.0
+12:16:39 [reg] WineQuality-reg rep2 fold4: R2 {'Original DT': 0.064, 'Soft DT': 0.267, 'Soft DT (tuned alpha)': 0.317, 'Improved Soft DT': 0.323} alpha*=0.05 tau*=0.3 lam*=16.0
+12:16:48 [reg] WineQuality-reg rep2 fold5: R2 {'Original DT': 0.165, 'Soft DT': 0.36, 'Soft DT (tuned alpha)': 0.365, 'Improved Soft DT': 0.352} alpha*=0.1 tau*=0.5 lam*=4.0
+12:16:48 == reg WineQuality-reg finished in 98s
+12:17:02 [reg] AmesHousing rep1 fold1: R2 {'Original DT': 0.798, 'Soft DT': 0.851, 'Soft DT (tuned alpha)': 0.85, 'Improved Soft DT': 0.867} alpha*=0.1 tau*=0.5 lam*=16.0
+12:17:14 [reg] AmesHousing rep1 fold2: R2 {'Original DT': 0.695, 'Soft DT': 0.783, 'Soft DT (tuned alpha)': 0.787, 'Improved Soft DT': 0.814} alpha*=0.1 tau*=0.5 lam*=16.0
+12:17:26 [reg] AmesHousing rep1 fold3: R2 {'Original DT': 0.705, 'Soft DT': 0.764, 'Soft DT (tuned alpha)': 0.762, 'Improved Soft DT': 0.794} alpha*=0.1 tau*=0.5 lam*=16.0
+12:17:39 [reg] AmesHousing rep1 fold4: R2 {'Original DT': 0.676, 'Soft DT': 0.768, 'Soft DT (tuned alpha)': 0.776, 'Improved Soft DT': 0.832} alpha*=0.1 tau*=0.5 lam*=16.0
+12:17:52 [reg] AmesHousing rep1 fold5: R2 {'Original DT': 0.74, 'Soft DT': 0.822, 'Soft DT (tuned alpha)': 0.818, 'Improved Soft DT': 0.854} alpha*=0.1 tau*=0.5 lam*=16.0
+12:18:04 [reg] AmesHousing rep2 fold1: R2 {'Original DT': 0.711, 'Soft DT': 0.778, 'Soft DT (tuned alpha)': 0.771, 'Improved Soft DT': 0.793} alpha*=0.05 tau*=0.5 lam*=4.0
+12:18:15 [reg] AmesHousing rep2 fold2: R2 {'Original DT': 0.719, 'Soft DT': 0.795, 'Soft DT (tuned alpha)': 0.799, 'Improved Soft DT': 0.831} alpha*=0.1 tau*=0.5 lam*=16.0
+12:18:27 [reg] AmesHousing rep2 fold3: R2 {'Original DT': 0.728, 'Soft DT': 0.769, 'Soft DT (tuned alpha)': 0.772, 'Improved Soft DT': 0.811} alpha*=0.1 tau*=0.5 lam*=4.0
+12:18:40 [reg] AmesHousing rep2 fold4: R2 {'Original DT': 0.681, 'Soft DT': 0.813, 'Soft DT (tuned alpha)': 0.809, 'Improved Soft DT': 0.838} alpha*=0.1 tau*=0.5 lam*=16.0
+12:18:50 [reg] AmesHousing rep2 fold5: R2 {'Original DT': 0.722, 'Soft DT': 0.844, 'Soft DT (tuned alpha)': 0.838, 'Improved Soft DT': 0.855} alpha*=0.1 tau*=0.5 lam*=16.0
+12:18:50 == reg AmesHousing finished in 122s
+12:18:57 [reg] CommunitiesCrime rep1 fold1: R2 {'Original DT': 0.325, 'Soft DT': 0.401, 'Soft DT (tuned alpha)': 0.396, 'Improved Soft DT': 0.515} alpha*=0.1 tau*=0.3 lam*=16.0
+12:19:04 [reg] CommunitiesCrime rep1 fold2: R2 {'Original DT': 0.165, 'Soft DT': 0.32, 'Soft DT (tuned alpha)': 0.348, 'Improved Soft DT': 0.477} alpha*=0.05 tau*=0.3 lam*=16.0
+12:19:12 [reg] CommunitiesCrime rep1 fold3: R2 {'Original DT': 0.246, 'Soft DT': 0.38, 'Soft DT (tuned alpha)': 0.399, 'Improved Soft DT': 0.531} alpha*=0.05 tau*=0.3 lam*=4.0
+12:19:21 [reg] CommunitiesCrime rep1 fold4: R2 {'Original DT': 0.231, 'Soft DT': 0.378, 'Soft DT (tuned alpha)': 0.391, 'Improved Soft DT': 0.581} alpha*=0.05 tau*=0.3 lam*=16.0
+12:19:27 [reg] CommunitiesCrime rep1 fold5: R2 {'Original DT': 0.157, 'Soft DT': 0.336, 'Soft DT (tuned alpha)': 0.344, 'Improved Soft DT': 0.506} alpha*=0.05 tau*=0.3 lam*=4.0
+12:19:36 [reg] CommunitiesCrime rep2 fold1: R2 {'Original DT': 0.2, 'Soft DT': 0.039, 'Soft DT (tuned alpha)': 0.264, 'Improved Soft DT': 0.423} alpha*=0.05 tau*=0.1 lam*=16.0
+12:19:44 [reg] CommunitiesCrime rep2 fold2: R2 {'Original DT': 0.084, 'Soft DT': 0.204, 'Soft DT (tuned alpha)': 0.277, 'Improved Soft DT': 0.486} alpha*=0.05 tau*=0.3 lam*=16.0
+12:19:51 [reg] CommunitiesCrime rep2 fold3: R2 {'Original DT': 0.134, 'Soft DT': 0.28, 'Soft DT (tuned alpha)': 0.331, 'Improved Soft DT': 0.526} alpha*=0.05 tau*=0.3 lam*=16.0
+12:19:59 [reg] CommunitiesCrime rep2 fold4: R2 {'Original DT': 0.192, 'Soft DT': 0.179, 'Soft DT (tuned alpha)': 0.303, 'Improved Soft DT': 0.518} alpha*=0.05 tau*=0.3 lam*=16.0
+12:20:07 [reg] CommunitiesCrime rep2 fold5: R2 {'Original DT': 0.232, 'Soft DT': 0.451, 'Soft DT (tuned alpha)': 0.405, 'Improved Soft DT': 0.549} alpha*=0.05 tau*=0.2 lam*=16.0
+12:20:07 == reg CommunitiesCrime finished in 76s
+12:21:18 [reg] Deliveries rep1 fold1: R2 {'Original DT': 0.779, 'Soft DT': 0.815, 'Soft DT (tuned alpha)': 0.839, 'Improved Soft DT': 0.874} alpha*=0.05 tau*=0.5 lam*=16.0
+12:22:33 [reg] Deliveries rep1 fold2: R2 {'Original DT': 0.808, 'Soft DT': 0.813, 'Soft DT (tuned alpha)': 0.851, 'Improved Soft DT': 0.88} alpha*=0.05 tau*=0.5 lam*=16.0
+12:23:49 [reg] Deliveries rep1 fold3: R2 {'Original DT': 0.824, 'Soft DT': 0.815, 'Soft DT (tuned alpha)': 0.866, 'Improved Soft DT': 0.884} alpha*=0.05 tau*=0.5 lam*=16.0
+12:25:11 [reg] Deliveries rep1 fold4: R2 {'Original DT': 0.778, 'Soft DT': 0.809, 'Soft DT (tuned alpha)': 0.843, 'Improved Soft DT': 0.865} alpha*=0.05 tau*=0.5 lam*=16.0
+12:26:24 [reg] Deliveries rep1 fold5: R2 {'Original DT': 0.789, 'Soft DT': 0.823, 'Soft DT (tuned alpha)': 0.846, 'Improved Soft DT': 0.865} alpha*=0.05 tau*=0.5 lam*=16.0
+12:27:33 [reg] Deliveries rep2 fold1: R2 {'Original DT': 0.789, 'Soft DT': 0.813, 'Soft DT (tuned alpha)': 0.844, 'Improved Soft DT': 0.867} alpha*=0.05 tau*=0.5 lam*=16.0
+12:28:45 [reg] Deliveries rep2 fold2: R2 {'Original DT': 0.796, 'Soft DT': 0.836, 'Soft DT (tuned alpha)': 0.858, 'Improved Soft DT': 0.88} alpha*=0.05 tau*=0.5 lam*=16.0
+12:29:57 [reg] Deliveries rep2 fold3: R2 {'Original DT': 0.794, 'Soft DT': 0.823, 'Soft DT (tuned alpha)': 0.854, 'Improved Soft DT': 0.876} alpha*=0.05 tau*=0.5 lam*=16.0
+12:31:11 [reg] Deliveries rep2 fold4: R2 {'Original DT': 0.791, 'Soft DT': 0.813, 'Soft DT (tuned alpha)': 0.848, 'Improved Soft DT': 0.886} alpha*=0.05 tau*=0.5 lam*=16.0
+12:32:24 [reg] Deliveries rep2 fold5: R2 {'Original DT': 0.799, 'Soft DT': 0.793, 'Soft DT (tuned alpha)': 0.84, 'Improved Soft DT': 0.87} alpha*=0.05 tau*=0.5 lam*=16.0
+12:32:24 == reg Deliveries finished in 737s
+12:32:29 [reg] SaratogaHouses rep1 fold1: R2 {'Original DT': 0.389, 'Soft DT': 0.593, 'Soft DT (tuned alpha)': 0.606, 'Improved Soft DT': 0.57} alpha*=0.15 tau*=0.5 lam*=16.0
+12:32:34 [reg] SaratogaHouses rep1 fold2: R2 {'Original DT': 0.214, 'Soft DT': 0.443, 'Soft DT (tuned alpha)': 0.468, 'Improved Soft DT': 0.443} alpha*=0.15 tau*=0.5 lam*=16.0
+12:32:39 [reg] SaratogaHouses rep1 fold3: R2 {'Original DT': 0.369, 'Soft DT': 0.5, 'Soft DT (tuned alpha)': 0.502, 'Improved Soft DT': 0.442} alpha*=0.1 tau*=0.05 lam*=16.0
+12:32:44 [reg] SaratogaHouses rep1 fold4: R2 {'Original DT': 0.358, 'Soft DT': 0.507, 'Soft DT (tuned alpha)': 0.513, 'Improved Soft DT': 0.495} alpha*=0.1 tau*=0.2 lam*=16.0
+12:32:49 [reg] SaratogaHouses rep1 fold5: R2 {'Original DT': 0.45, 'Soft DT': 0.622, 'Soft DT (tuned alpha)': 0.584, 'Improved Soft DT': 0.541} alpha*=0.2 tau*=1.0 lam*=16.0
+12:32:54 [reg] SaratogaHouses rep2 fold1: R2 {'Original DT': 0.167, 'Soft DT': 0.565, 'Soft DT (tuned alpha)': 0.553, 'Improved Soft DT': 0.543} alpha*=0.1 tau*=0.75 lam*=16.0
+12:32:59 [reg] SaratogaHouses rep2 fold2: R2 {'Original DT': 0.445, 'Soft DT': 0.594, 'Soft DT (tuned alpha)': 0.612, 'Improved Soft DT': 0.639} alpha*=0.1 tau*=0.02 lam*=16.0
+12:33:05 [reg] SaratogaHouses rep2 fold3: R2 {'Original DT': 0.182, 'Soft DT': 0.527, 'Soft DT (tuned alpha)': 0.44, 'Improved Soft DT': 0.503} alpha*=0.05 tau*=0.02 lam*=16.0
+12:33:11 [reg] SaratogaHouses rep2 fold4: R2 {'Original DT': 0.175, 'Soft DT': 0.42, 'Soft DT (tuned alpha)': 0.452, 'Improved Soft DT': 0.436} alpha*=0.15 tau*=0.5 lam*=16.0
+12:33:16 [reg] SaratogaHouses rep2 fold5: R2 {'Original DT': 0.486, 'Soft DT': 0.501, 'Soft DT (tuned alpha)': 0.52, 'Improved Soft DT': 0.47} alpha*=0.1 tau*=0.2 lam*=16.0
+12:33:16 == reg SaratogaHouses finished in 52s
+12:33:49 [reg] ChicagoRidership rep1 fold1: R2 {'Original DT': 0.874, 'Soft DT': 0.437, 'Soft DT (tuned alpha)': 0.877, 'Improved Soft DT': 0.877} alpha*=0.01 tau*=0.02 lam*=4.0
+12:34:17 [reg] ChicagoRidership rep1 fold2: R2 {'Original DT': 0.871, 'Soft DT': 0.555, 'Soft DT (tuned alpha)': 0.876, 'Improved Soft DT': 0.883} alpha*=0.01 tau*=0.02 lam*=4.0
+12:34:49 [reg] ChicagoRidership rep1 fold3: R2 {'Original DT': 0.793, 'Soft DT': 0.488, 'Soft DT (tuned alpha)': 0.807, 'Improved Soft DT': 0.851} alpha*=0.01 tau*=0.02 lam*=1.0
+12:35:17 [reg] ChicagoRidership rep1 fold4: R2 {'Original DT': 0.827, 'Soft DT': 0.514, 'Soft DT (tuned alpha)': 0.835, 'Improved Soft DT': 0.849} alpha*=0.01 tau*=0.02 lam*=1.0
+12:35:48 [reg] ChicagoRidership rep1 fold5: R2 {'Original DT': 0.859, 'Soft DT': 0.465, 'Soft DT (tuned alpha)': 0.866, 'Improved Soft DT': 0.871} alpha*=0.01 tau*=0.02 lam*=1.0
+12:36:16 [reg] ChicagoRidership rep2 fold1: R2 {'Original DT': 0.882, 'Soft DT': 0.456, 'Soft DT (tuned alpha)': 0.882, 'Improved Soft DT': 0.892} alpha*=0.01 tau*=0.02 lam*=4.0
+12:36:47 [reg] ChicagoRidership rep2 fold2: R2 {'Original DT': 0.878, 'Soft DT': 0.486, 'Soft DT (tuned alpha)': 0.881, 'Improved Soft DT': 0.885} alpha*=0.01 tau*=0.02 lam*=4.0
+13:41:19 [reg] ChicagoRidership rep1 fold1: R2 {'Original DT': 0.874, 'Soft DT': 0.437, 'Soft DT (tuned alpha)': 0.877, 'Improved Soft DT': 0.877} alpha*=0.01 tau*=0.02 lam*=4.0
+13:41:54 [reg] ChicagoRidership rep1 fold2: R2 {'Original DT': 0.871, 'Soft DT': 0.555, 'Soft DT (tuned alpha)': 0.876, 'Improved Soft DT': 0.883} alpha*=0.01 tau*=0.02 lam*=4.0
+13:42:26 [reg] ChicagoRidership rep1 fold3: R2 {'Original DT': 0.793, 'Soft DT': 0.488, 'Soft DT (tuned alpha)': 0.807, 'Improved Soft DT': 0.851} alpha*=0.01 tau*=0.02 lam*=1.0
+13:43:01 [reg] ChicagoRidership rep1 fold4: R2 {'Original DT': 0.827, 'Soft DT': 0.514, 'Soft DT (tuned alpha)': 0.835, 'Improved Soft DT': 0.849} alpha*=0.01 tau*=0.02 lam*=1.0
+13:43:34 [reg] ChicagoRidership rep1 fold5: R2 {'Original DT': 0.859, 'Soft DT': 0.465, 'Soft DT (tuned alpha)': 0.866, 'Improved Soft DT': 0.871} alpha*=0.01 tau*=0.02 lam*=1.0
+13:44:07 [reg] ChicagoRidership rep2 fold1: R2 {'Original DT': 0.882, 'Soft DT': 0.456, 'Soft DT (tuned alpha)': 0.882, 'Improved Soft DT': 0.892} alpha*=0.01 tau*=0.02 lam*=4.0
+13:44:41 [reg] ChicagoRidership rep2 fold2: R2 {'Original DT': 0.878, 'Soft DT': 0.486, 'Soft DT (tuned alpha)': 0.881, 'Improved Soft DT': 0.885} alpha*=0.01 tau*=0.02 lam*=4.0
+13:45:16 [reg] ChicagoRidership rep2 fold3: R2 {'Original DT': 0.868, 'Soft DT': 0.504, 'Soft DT (tuned alpha)': 0.877, 'Improved Soft DT': 0.886} alpha*=0.01 tau*=0.02 lam*=1.0
+13:45:51 [reg] ChicagoRidership rep2 fold4: R2 {'Original DT': 0.855, 'Soft DT': 0.528, 'Soft DT (tuned alpha)': 0.861, 'Improved Soft DT': 0.84} alpha*=0.01 tau*=0.02 lam*=4.0
+13:46:24 [reg] ChicagoRidership rep2 fold5: R2 {'Original DT': 0.814, 'Soft DT': 0.596, 'Soft DT (tuned alpha)': 0.825, 'Improved Soft DT': 0.827} alpha*=0.01 tau*=0.02 lam*=1.0
+13:46:24 == reg ChicagoRidership finished in 341s

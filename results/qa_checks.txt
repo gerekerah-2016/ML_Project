@@ -1,0 +1,52 @@
+[PASS] clf/Adult: every method has 10 outer folds
+[PASS] clf/Adult: all methods evaluated on identical outer test folds
+[PASS] clf/Adult: > 1000 samples (10000)
+[PASS] clf/Adult: > 10 features after preprocessing (min over folds 106)
+[PASS] clf/Caravan: every method has 10 outer folds
+[PASS] clf/Caravan: all methods evaluated on identical outer test folds
+[PASS] clf/Caravan: > 1000 samples (5822)
+[PASS] clf/Caravan: > 10 features after preprocessing (min over folds 85)
+[PASS] clf/Churn: every method has 10 outer folds
+[PASS] clf/Churn: all methods evaluated on identical outer test folds
+[PASS] clf/Churn: > 1000 samples (5000)
+[PASS] clf/Churn: > 10 features after preprocessing (min over folds 73)
+[PASS] clf/Cells: every method has 10 outer folds
+[PASS] clf/Cells: all methods evaluated on identical outer test folds
+[PASS] clf/Cells: > 1000 samples (2019)
+[PASS] clf/Cells: > 10 features after preprocessing (min over folds 56)
+[PASS] clf/WineQuality-7cls: every method has 10 outer folds
+[PASS] clf/WineQuality-7cls: all methods evaluated on identical outer test folds
+[PASS] clf/WineQuality-7cls: > 1000 samples (4898)
+[PASS] clf/WineQuality-7cls: > 10 features after preprocessing (min over folds 11)
+[PASS] clf/Digits-10cls: every method has 10 outer folds
+[PASS] clf/Digits-10cls: all methods evaluated on identical outer test folds
+[PASS] clf/Digits-10cls: > 1000 samples (1797)
+[PASS] clf/Digits-10cls: > 10 features after preprocessing (min over folds 64)
+[PASS] reg/WineQuality-reg: every method has 10 outer folds
+[PASS] reg/WineQuality-reg: all methods evaluated on identical outer test folds
+[PASS] reg/WineQuality-reg: > 1000 samples (4898)
+[PASS] reg/WineQuality-reg: > 10 features after preprocessing (min over folds 11)
+[PASS] reg/AmesHousing: every method has 10 outer folds
+[PASS] reg/AmesHousing: all methods evaluated on identical outer test folds
+[PASS] reg/AmesHousing: > 1000 samples (2930)
+[PASS] reg/AmesHousing: > 10 features after preprocessing (min over folds 296)
+[PASS] reg/CommunitiesCrime: every method has 10 outer folds
+[PASS] reg/CommunitiesCrime: all methods evaluated on identical outer test folds
+[PASS] reg/CommunitiesCrime: > 1000 samples (1994)
+[PASS] reg/CommunitiesCrime: > 10 features after preprocessing (min over folds 102)
+[PASS] reg/Deliveries: every method has 10 outer folds
+[PASS] reg/Deliveries: all methods evaluated on identical outer test folds
+[PASS] reg/Deliveries: > 1000 samples (10012)
+[PASS] reg/Deliveries: > 10 features after preprocessing (min over folds 36)
+[PASS] reg/SaratogaHouses: every method has 10 outer folds
+[PASS] reg/SaratogaHouses: all methods evaluated on identical outer test folds
+[PASS] reg/SaratogaHouses: > 1000 samples (1728)
+[PASS] reg/SaratogaHouses: > 10 features after preprocessing (min over folds 24)
+[PASS] reg/ChicagoRidership: every method has 10 outer folds
+[PASS] reg/ChicagoRidership: all methods evaluated on identical outer test folds
+[PASS] reg/ChicagoRidership: > 1000 samples (5698)
+[PASS] reg/ChicagoRidership: > 10 features after preprocessing (min over folds 52)
+[PASS] clf: alpha x n sensitivity complete (10 alphas x 10 n-values x 10 folds per dataset)
+[PASS] reg: alpha x n sensitivity complete (10 alphas x 10 n-values x 10 folds per dataset)
+[PASS] clf: tau x lambda sensitivity complete
+[PASS] reg: tau x lambda sensitivity complete

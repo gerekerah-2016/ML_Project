@@ -1,0 +1,121 @@
+Dataset,Method,Alpha,n,Evaluation metric,Evaluation Value
+Adult,Original DT,NA,NA,Accuracy,0.8087
+Adult,Original DT,NA,NA,AUC,0.7395
+Adult,Soft DT,0.1,100,Accuracy,0.7638
+Adult,Soft DT,0.1,100,AUC,0.821
+Adult,Soft DT (tuned alpha),tuned (mode 0.02),100,Accuracy,0.8085
+Adult,Soft DT (tuned alpha),tuned (mode 0.02),100,AUC,0.8405
+Adult,Improved Soft DT,"NA (tau=tuned (mode 0.75), lambda=16)",NA (exact),Accuracy,0.8366
+Adult,Improved Soft DT,"NA (tau=tuned (mode 0.75), lambda=16)",NA (exact),AUC,0.8906
+Caravan,Original DT,NA,NA,Accuracy,0.8903
+Caravan,Original DT,NA,NA,AUC,0.5478
+Caravan,Soft DT,0.1,100,Accuracy,0.858
+Caravan,Soft DT,0.1,100,AUC,0.6534
+Caravan,Soft DT (tuned alpha),tuned (mode 0.05),100,Accuracy,0.8872
+Caravan,Soft DT (tuned alpha),tuned (mode 0.05),100,AUC,0.6489
+Caravan,Improved Soft DT,"NA (tau=tuned (mode 1), lambda=tuned (mode 16))",NA (exact),Accuracy,0.9367
+Caravan,Improved Soft DT,"NA (tau=tuned (mode 1), lambda=tuned (mode 16))",NA (exact),AUC,0.6796
+Churn,Original DT,NA,NA,Accuracy,0.9203
+Churn,Original DT,NA,NA,AUC,0.8423
+Churn,Soft DT,0.1,100,Accuracy,0.9065
+Churn,Soft DT,0.1,100,AUC,0.8536
+Churn,Soft DT (tuned alpha),tuned (mode 0.05),100,Accuracy,0.9201
+Churn,Soft DT (tuned alpha),tuned (mode 0.05),100,AUC,0.855
+Churn,Improved Soft DT,"NA (tau=tuned (mode 0.3), lambda=16)",NA (exact),Accuracy,0.9386
+Churn,Improved Soft DT,"NA (tau=tuned (mode 0.3), lambda=16)",NA (exact),AUC,0.9085
+Cells,Original DT,NA,NA,Accuracy,0.7469
+Cells,Original DT,NA,NA,AUC,0.7247
+Cells,Soft DT,0.1,100,Accuracy,0.6248
+Cells,Soft DT,0.1,100,AUC,0.6251
+Cells,Soft DT (tuned alpha),tuned (mode 0.01),100,Accuracy,0.7469
+Cells,Soft DT (tuned alpha),tuned (mode 0.01),100,AUC,0.6897
+Cells,Improved Soft DT,"NA (tau=tuned (mode 0.02), lambda=tuned (mode 4))",NA (exact),Accuracy,0.765
+Cells,Improved Soft DT,"NA (tau=tuned (mode 0.02), lambda=tuned (mode 4))",NA (exact),AUC,0.8218
+WineQuality-7cls,Original DT,NA,NA,Accuracy,0.5984
+WineQuality-7cls,Original DT,NA,NA,AUC,0.6374
+WineQuality-7cls,Soft DT,0.1,100,Accuracy,0.5704
+WineQuality-7cls,Soft DT,0.1,100,AUC,0.704
+WineQuality-7cls,Soft DT (tuned alpha),tuned (mode 0.05),100,Accuracy,0.5961
+WineQuality-7cls,Soft DT (tuned alpha),tuned (mode 0.05),100,AUC,0.7074
+WineQuality-7cls,Improved Soft DT,"NA (tau=tuned (mode 0.05), lambda=tuned (mode 1))",NA (exact),Accuracy,0.5798
+WineQuality-7cls,Improved Soft DT,"NA (tau=tuned (mode 0.05), lambda=tuned (mode 1))",NA (exact),AUC,0.7213
+Digits-10cls,Original DT,NA,NA,Accuracy,0.8531
+Digits-10cls,Original DT,NA,NA,AUC,0.9183
+Digits-10cls,Soft DT,0.1,100,Accuracy,0.8525
+Digits-10cls,Soft DT,0.1,100,AUC,0.975
+Digits-10cls,Soft DT (tuned alpha),tuned (mode 0.1),100,Accuracy,0.8525
+Digits-10cls,Soft DT (tuned alpha),tuned (mode 0.1),100,AUC,0.9744
+Digits-10cls,Improved Soft DT,"NA (tau=tuned (mode 0.75), lambda=tuned (mode 16))",NA (exact),Accuracy,0.889
+Digits-10cls,Improved Soft DT,"NA (tau=tuned (mode 0.75), lambda=tuned (mode 16))",NA (exact),AUC,0.9899
+WineQuality-reg,Original DT,NA,NA,MSE,0.7148
+WineQuality-reg,Original DT,NA,NA,MAE,0.4892
+WineQuality-reg,Original DT,NA,NA,R2,0.088
+WineQuality-reg,Soft DT,0.1,100,MSE,0.539
+WineQuality-reg,Soft DT,0.1,100,MAE,0.5705
+WineQuality-reg,Soft DT,0.1,100,R2,0.3116
+WineQuality-reg,Soft DT (tuned alpha),tuned (mode 0.05),100,MSE,0.5284
+WineQuality-reg,Soft DT (tuned alpha),tuned (mode 0.05),100,MAE,0.5497
+WineQuality-reg,Soft DT (tuned alpha),tuned (mode 0.05),100,R2,0.3255
+WineQuality-reg,Improved Soft DT,"NA (tau=tuned (mode 0.5), lambda=tuned (mode 4))",NA (exact),MSE,0.525
+WineQuality-reg,Improved Soft DT,"NA (tau=tuned (mode 0.5), lambda=tuned (mode 4))",NA (exact),MAE,0.5668
+WineQuality-reg,Improved Soft DT,"NA (tau=tuned (mode 0.5), lambda=tuned (mode 4))",NA (exact),R2,0.3299
+AmesHousing,Original DT,NA,NA,MSE,0.0466
+AmesHousing,Original DT,NA,NA,MAE,0.1467
+AmesHousing,Original DT,NA,NA,R2,0.7174
+AmesHousing,Soft DT,0.1,100,MSE,0.0334
+AmesHousing,Soft DT,0.1,100,MAE,0.1273
+AmesHousing,Soft DT,0.1,100,R2,0.7988
+AmesHousing,Soft DT (tuned alpha),tuned (mode 0.1),100,MSE,0.0335
+AmesHousing,Soft DT (tuned alpha),tuned (mode 0.1),100,MAE,0.1274
+AmesHousing,Soft DT (tuned alpha),tuned (mode 0.1),100,R2,0.7983
+AmesHousing,Improved Soft DT,"NA (tau=0.5, lambda=tuned (mode 16))",NA (exact),MSE,0.0284
+AmesHousing,Improved Soft DT,"NA (tau=0.5, lambda=tuned (mode 16))",NA (exact),MAE,0.1139
+AmesHousing,Improved Soft DT,"NA (tau=0.5, lambda=tuned (mode 16))",NA (exact),R2,0.829
+CommunitiesCrime,Original DT,NA,NA,MSE,303162.9142
+CommunitiesCrime,Original DT,NA,NA,MAE,349.1803
+CommunitiesCrime,Original DT,NA,NA,R2,0.1965
+CommunitiesCrime,Soft DT,0.1,100,MSE,265402.8301
+CommunitiesCrime,Soft DT,0.1,100,MAE,413.5781
+CommunitiesCrime,Soft DT,0.1,100,R2,0.2917
+CommunitiesCrime,Soft DT (tuned alpha),tuned (mode 0.05),100,MSE,246238.4819
+CommunitiesCrime,Soft DT (tuned alpha),tuned (mode 0.05),100,MAE,356.3502
+CommunitiesCrime,Soft DT (tuned alpha),tuned (mode 0.05),100,R2,0.3457
+CommunitiesCrime,Improved Soft DT,"NA (tau=tuned (mode 0.3), lambda=tuned (mode 16))",NA (exact),MSE,183631.065
+CommunitiesCrime,Improved Soft DT,"NA (tau=tuned (mode 0.3), lambda=tuned (mode 16))",NA (exact),MAE,302.3512
+CommunitiesCrime,Improved Soft DT,"NA (tau=tuned (mode 0.3), lambda=tuned (mode 16))",NA (exact),R2,0.5111
+Deliveries,Original DT,NA,NA,MSE,9.7231
+Deliveries,Original DT,NA,NA,MAE,2.194
+Deliveries,Original DT,NA,NA,R2,0.7948
+Deliveries,Soft DT,0.1,100,MSE,8.7288
+Deliveries,Soft DT,0.1,100,MAE,2.2905
+Deliveries,Soft DT,0.1,100,R2,0.8157
+Deliveries,Soft DT (tuned alpha),0.05,100,MSE,7.1638
+Deliveries,Soft DT (tuned alpha),0.05,100,MAE,1.9573
+Deliveries,Soft DT (tuned alpha),0.05,100,R2,0.8488
+Deliveries,Improved Soft DT,"NA (tau=0.5, lambda=16)",NA (exact),MSE,5.9336
+Deliveries,Improved Soft DT,"NA (tau=0.5, lambda=16)",NA (exact),MAE,1.7347
+Deliveries,Improved Soft DT,"NA (tau=0.5, lambda=16)",NA (exact),R2,0.8747
+SaratogaHouses,Original DT,NA,NA,MSE,0.1366
+SaratogaHouses,Original DT,NA,NA,MAE,0.249
+SaratogaHouses,Original DT,NA,NA,R2,0.3235
+SaratogaHouses,Soft DT,0.1,100,MSE,0.0958
+SaratogaHouses,Soft DT,0.1,100,MAE,0.216
+SaratogaHouses,Soft DT,0.1,100,R2,0.5343
+SaratogaHouses,Soft DT (tuned alpha),tuned (mode 0.1),100,MSE,0.0975
+SaratogaHouses,Soft DT (tuned alpha),tuned (mode 0.1),100,MAE,0.218
+SaratogaHouses,Soft DT (tuned alpha),tuned (mode 0.1),100,R2,0.5252
+SaratogaHouses,Improved Soft DT,"NA (tau=tuned (mode 0.5), lambda=16)",NA (exact),MSE,0.1014
+SaratogaHouses,Improved Soft DT,"NA (tau=tuned (mode 0.5), lambda=16)",NA (exact),MAE,0.2246
+SaratogaHouses,Improved Soft DT,"NA (tau=tuned (mode 0.5), lambda=16)",NA (exact),R2,0.5082
+ChicagoRidership,Original DT,NA,NA,MSE,6.3804
+ChicagoRidership,Original DT,NA,NA,MAE,1.1708
+ChicagoRidership,Original DT,NA,NA,R2,0.852
+ChicagoRidership,Soft DT,0.1,100,MSE,21.4706
+ChicagoRidership,Soft DT,0.1,100,MAE,4.0143
+ChicagoRidership,Soft DT,0.1,100,R2,0.5001
+ChicagoRidership,Soft DT (tuned alpha),0.01,100,MSE,6.0941
+ChicagoRidership,Soft DT (tuned alpha),0.01,100,MAE,1.3042
+ChicagoRidership,Soft DT (tuned alpha),0.01,100,R2,0.8586
+ChicagoRidership,Improved Soft DT,"NA (tau=0.02, lambda=tuned (mode 1))",NA (exact),MSE,5.7803
+ChicagoRidership,Improved Soft DT,"NA (tau=0.02, lambda=tuned (mode 1))",NA (exact),MAE,1.2468
+ChicagoRidership,Improved Soft DT,"NA (tau=0.02, lambda=tuned (mode 1))",NA (exact),R2,0.866

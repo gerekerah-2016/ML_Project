@@ -1,0 +1,17 @@
+Task,Comparison,Metric,Datasets where A better,Wilcoxon p (across datasets)
+classification,Soft DT vs Original DT,Accuracy,0/6,0.03125
+classification,Soft DT vs Original DT,AUC,5/6,0.3125
+classification,Improved Soft DT vs Original DT,Accuracy,5/6,0.15625
+classification,Improved Soft DT vs Original DT,AUC,6/6,0.03125
+classification,Improved Soft DT vs Soft DT,Accuracy,6/6,0.03125
+classification,Improved Soft DT vs Soft DT,AUC,6/6,0.03125
+classification,Improved Soft DT vs Soft DT (tuned alpha),Accuracy,5/6,0.0625
+classification,Improved Soft DT vs Soft DT (tuned alpha),AUC,6/6,0.03125
+regression,Soft DT vs Original DT,MSE,5/6,0.3125
+regression,Soft DT vs Original DT,R2,5/6,0.4375
+regression,Improved Soft DT vs Original DT,MSE,6/6,0.03125
+regression,Improved Soft DT vs Original DT,R2,6/6,0.03125
+regression,Improved Soft DT vs Soft DT,MSE,5/6,0.09375
+regression,Improved Soft DT vs Soft DT,R2,5/6,0.09375
+regression,Improved Soft DT vs Soft DT (tuned alpha),MSE,5/6,0.09375
+regression,Improved Soft DT vs Soft DT (tuned alpha),R2,5/6,0.15625

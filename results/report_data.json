@@ -1,0 +1,4682 @@
+{
+ "clf": {
+  "Adult": {
+   "Original DT": {
+    "Accuracy": [
+     0.8086500000000001,
+     0.008831918125626918
+    ],
+    "AUC": [
+     0.7395377530562421,
+     0.010150388254422674
+    ]
+   },
+   "Soft DT": {
+    "Accuracy": [
+     0.7638,
+     0.02160658335888495
+    ],
+    "AUC": [
+     0.8209805798736578,
+     0.014952360913282559
+    ]
+   },
+   "Soft DT (tuned alpha)": {
+    "Accuracy": [
+     0.8085000000000001,
+     0.008637772346566592
+    ],
+    "AUC": [
+     0.8404878054996725,
+     0.005199005252991771
+    ]
+   },
+   "Improved Soft DT": {
+    "Accuracy": [
+     0.8366,
+     0.005146735750831697
+    ],
+    "AUC": [
+     0.8906321943365709,
+     0.006393536037603488
+    ]
+   }
+  },
+  "Caravan": {
+   "Original DT": {
+    "Accuracy": [
+     0.8903301476335855,
+     0.009713962663138894
+    ],
+    "AUC": [
+     0.5477523287021389,
+     0.019006023378149627
+    ]
+   },
+   "Soft DT": {
+    "Accuracy": [
+     0.85795038567615,
+     0.02524939284260222
+    ],
+    "AUC": [
+     0.6533668707575087,
+     0.0379593775344833
+    ]
+   },
+   "Soft DT (tuned alpha)": {
+    "Accuracy": [
+     0.8872372166423315,
+     0.01395384328409865
+    ],
+    "AUC": [
+     0.6488820850369924,
+     0.03684381329674953
+    ]
+   },
+   "Improved Soft DT": {
+    "Accuracy": [
+     0.9367053817677684,
+     0.0029543615925308963
+    ],
+    "AUC": [
+     0.6795865484593083,
+     0.02381076265710113
+    ]
+   }
+  },
+  "Churn": {
+   "Original DT": {
+    "Accuracy": [
+     0.9203000000000001,
+     0.011025727489225687
+    ],
+    "AUC": [
+     0.842250826999847,
+     0.01912574212528301
+    ]
+   },
+   "Soft DT": {
+    "Accuracy": [
+     0.9065,
+     0.020216879636141265
+    ],
+    "AUC": [
+     0.853615562098296,
+     0.025681575546803354
+    ]
+   },
+   "Soft DT (tuned alpha)": {
+    "Accuracy": [
+     0.9201,
+     0.011120051958311873
+    ],
+    "AUC": [
+     0.8550106497329846,
+     0.022865140629361316
+    ]
+   },
+   "Improved Soft DT": {
+    "Accuracy": [
+     0.9385999999999999,
+     0.010956479564369351
+    ],
+    "AUC": [
+     0.9084791733001316,
+     0.01739689038612557
+    ]
+   }
+  },
+  "Cells": {
+   "Original DT": {
+    "Accuracy": [
+     0.7469001056433187,
+     0.019056831497519855
+    ],
+    "AUC": [
+     0.724677059052059,
+     0.01986189795942723
+    ]
+   },
+   "Soft DT": {
+    "Accuracy": [
+     0.6247764292558288,
+     0.09113371329073666
+    ],
+    "AUC": [
+     0.6250539511236627,
+     0.06442534252517054
+    ]
+   },
+   "Soft DT (tuned alpha)": {
+    "Accuracy": [
+     0.7469001056433187,
+     0.019056831497519855
+    ],
+    "AUC": [
+     0.6897288995726496,
+     0.028331195879227097
+    ]
+   },
+   "Improved Soft DT": {
+    "Accuracy": [
+     0.7649866103235634,
+     0.020871442188718958
+    ],
+    "AUC": [
+     0.8217679569362261,
+     0.026234609537776326
+    ]
+   }
+  },
+  "WineQuality-7cls": {
+   "Original DT": {
+    "Accuracy": [
+     0.5984005961935336,
+     0.019158513354436493
+    ],
+    "AUC": [
+     0.6373727344580623,
+     0.012057305959097138
+    ]
+   },
+   "Soft DT": {
+    "Accuracy": [
+     0.5704307810969127,
+     0.02336779173063413
+    ],
+    "AUC": [
+     0.7040431797702573,
+     0.02583306808526184
+    ]
+   },
+   "Soft DT (tuned alpha)": {
+    "Accuracy": [
+     0.5960512601363324,
+     0.020856992934892408
+    ],
+    "AUC": [
+     0.7073774138989125,
+     0.023046016668387077
+    ]
+   },
+   "Improved Soft DT": {
+    "Accuracy": [
+     0.5798258322736654,
+     0.026775410693642136
+    ],
+    "AUC": [
+     0.7213441168725712,
+     0.06074249809686105
+    ]
+   }
+  },
+  "Digits-10cls": {
+   "Original DT": {
+    "Accuracy": [
+     0.8530849582172702,
+     0.017631493871273097
+    ],
+    "AUC": [
+     0.9182764451901392,
+     0.009812810643575094
+    ]
+   },
+   "Soft DT": {
+    "Accuracy": [
+     0.852528628907459,
+     0.017494522234986144
+    ],
+    "AUC": [
+     0.975013946251417,
+     0.004236760462810172
+    ]
+   },
+   "Soft DT (tuned alpha)": {
+    "Accuracy": [
+     0.8525278551532033,
+     0.01700189720415779
+    ],
+    "AUC": [
+     0.9744313011427386,
+     0.004109190538100654
+    ]
+   },
+   "Improved Soft DT": {
+    "Accuracy": [
+     0.8889670380687094,
+     0.015933936935790472
+    ],
+    "AUC": [
+     0.9899162831178836,
+     0.0028293445706111136
+    ]
+   }
+  }
+ },
+ "reg": {
+  "WineQuality-reg": {
+   "Original DT": {
+    "MSE": [
+     0.7147840361885306,
+     0.052107561501864075
+    ],
+    "MAE": [
+     0.4891829438619165,
+     0.021191359994495684
+    ],
+    "R2": [
+     0.08795833507446413,
+     0.04709211541027487
+    ]
+   },
+   "Soft DT": {
+    "MSE": [
+     0.5390076570636426,
+     0.036423285236623575
+    ],
+    "MAE": [
+     0.5704649955181256,
+     0.019462804325844924
+    ],
+    "R2": [
+     0.31163565495003137,
+     0.0430039682951484
+    ]
+   },
+   "Soft DT (tuned alpha)": {
+    "MSE": [
+     0.5283844718996893,
+     0.03486612673280535
+    ],
+    "MAE": [
+     0.5497042536115571,
+     0.020298521141876996
+    ],
+    "R2": [
+     0.32546631265182585,
+     0.035538279919527634
+    ]
+   },
+   "Improved Soft DT": {
+    "MSE": [
+     0.5250388206525536,
+     0.03255335051945287
+    ],
+    "MAE": [
+     0.5668319016539136,
+     0.016046280290895887
+    ],
+    "R2": [
+     0.32991164668159517,
+     0.026634004715067123
+    ]
+   }
+  },
+  "AmesHousing": {
+   "Original DT": {
+    "MSE": [
+     0.04663215268732812,
+     0.005420935249993222
+    ],
+    "MAE": [
+     0.14672437136482336,
+     0.005189581381618169
+    ],
+    "R2": [
+     0.7173557438186087,
+     0.03486299785471958
+    ]
+   },
+   "Soft DT": {
+    "MSE": [
+     0.03340012883298396,
+     0.006215457521642725
+    ],
+    "MAE": [
+     0.12732110493903634,
+     0.006780188258643867
+    ],
+    "R2": [
+     0.7987943075088694,
+     0.02976040063287621
+    ]
+   },
+   "Soft DT (tuned alpha)": {
+    "MSE": [
+     0.03347975736680013,
+     0.006298744029727649
+    ],
+    "MAE": [
+     0.1273588484654932,
+     0.006775812399000495
+    ],
+    "R2": [
+     0.7983357162222742,
+     0.030186619115607584
+    ]
+   },
+   "Improved Soft DT": {
+    "MSE": [
+     0.02844032187421073,
+     0.005614746386294516
+    ],
+    "MAE": [
+     0.1138705375315342,
+     0.005268307331118103
+    ],
+    "R2": [
+     0.8289858242810121,
+     0.025554698819840918
+    ]
+   }
+  },
+  "CommunitiesCrime": {
+   "Original DT": {
+    "MSE": [
+     303162.9141981682,
+     32839.736605162565
+    ],
+    "MAE": [
+     349.18026115540107,
+     13.390965159427239
+    ],
+    "R2": [
+     0.1965263402763142,
+     0.0671711857896798
+    ]
+   },
+   "Soft DT": {
+    "MSE": [
+     265402.83010730764,
+     36830.093119893434
+    ],
+    "MAE": [
+     413.5781322101737,
+     47.61423919965145
+    ],
+    "R2": [
+     0.29168218523587813,
+     0.12402020432909497
+    ]
+   },
+   "Soft DT (tuned alpha)": {
+    "MSE": [
+     246238.48193202115,
+     18720.422051757807
+    ],
+    "MAE": [
+     356.35022540541047,
+     20.622646215788023
+    ],
+    "R2": [
+     0.34574035630618927,
+     0.052081458523702474
+    ]
+   },
+   "Improved Soft DT": {
+    "MSE": [
+     183631.06496316864,
+     10251.544622726828
+    ],
+    "MAE": [
+     302.35123214956195,
+     13.294299967261406
+    ],
+    "R2": [
+     0.5111436385136108,
+     0.04290494897304225
+    ]
+   }
+  },
+  "Deliveries": {
+   "Original DT": {
+    "MSE": [
+     9.723120835525014,
+     0.7243547318765153
+    ],
+    "MAE": [
+     2.194000636906778,
+     0.051768809108574794
+    ],
+    "R2": [
+     0.7947533250773076,
+     0.013591693448759755
+    ]
+   },
+   "Soft DT": {
+    "MSE": [
+     8.728759392432098,
+     0.5736908774956858
+    ],
+    "MAE": [
+     2.2905207466064392,
+     0.0823550057995605
+    ],
+    "R2": [
+     0.815719195815138,
+     0.010647611288879429
+    ]
+   },
+   "Soft DT (tuned alpha)": {
+    "MSE": [
+     7.163832915540048,
+     0.45951099905226345
+    ],
+    "MAE": [
+     1.9573063234805885,
+     0.04969274269947995
+    ],
+    "R2": [
+     0.8487654891855211,
+     0.008445392351509939
+    ]
+   },
+   "Improved Soft DT": {
+    "MSE": [
+     5.933580184097662,
+     0.3780359524251486
+    ],
+    "MAE": [
+     1.7346771497651077,
+     0.046466027558165666
+    ],
+    "R2": [
+     0.8746845886231428,
+     0.007888371468430397
+    ]
+   }
+  },
+  "SaratogaHouses": {
+   "Original DT": {
+    "MSE": [
+     0.1366051868309592,
+     0.02236416722494665
+    ],
+    "MAE": [
+     0.24896819561517733,
+     0.007915291676084466
+    ],
+    "R2": [
+     0.32350151139659095,
+     0.12607980104729224
+    ]
+   },
+   "Soft DT": {
+    "MSE": [
+     0.0958226035699727,
+     0.022326292741562545
+    ],
+    "MAE": [
+     0.21604074839083393,
+     0.013439874194522127
+    ],
+    "R2": [
+     0.5342516437674067,
+     0.06525811100794993
+    ]
+   },
+   "Soft DT (tuned alpha)": {
+    "MSE": [
+     0.09749774431802291,
+     0.02100330142752953
+    ],
+    "MAE": [
+     0.2180135800856095,
+     0.012086224039601674
+    ],
+    "R2": [
+     0.5252135698138579,
+     0.0623510381575838
+    ]
+   },
+   "Improved Soft DT": {
+    "MSE": [
+     0.10137343486190795,
+     0.024249016113655316
+    ],
+    "MAE": [
+     0.22462758173699565,
+     0.018246139343656455
+    ],
+    "R2": [
+     0.5081758626762621,
+     0.06568899078855905
+    ]
+   }
+  },
+  "ChicagoRidership": {
+   "Original DT": {
+    "MSE": [
+     6.380372757215836,
+     1.3808443543180593
+    ],
+    "MAE": [
+     1.170842169300556,
+     0.09891565688860894
+    ],
+    "R2": [
+     0.8519961445688111,
+     0.030344059884830327
+    ]
+   },
+   "Soft DT": {
+    "MSE": [
+     21.470626479520373,
+     1.641318551665408
+    ],
+    "MAE": [
+     4.014269706626696,
+     0.17207069020982474
+    ],
+    "R2": [
+     0.5000849039164506,
+     0.04644802631962773
+    ]
+   },
+   "Soft DT (tuned alpha)": {
+    "MSE": [
+     6.094124979521098,
+     1.2285567792750625
+    ],
+    "MAE": [
+     1.304234757621336,
+     0.07697569480175373
+    ],
+    "R2": [
+     0.8586162626425201,
+     0.02682659435249214
+    ]
+   },
+   "Improved Soft DT": {
+    "MSE": [
+     5.780334104530301,
+     1.0933186175622915
+    ],
+    "MAE": [
+     1.2467804907750222,
+     0.0914452739470932
+    ],
+    "R2": [
+     0.865994021484313,
+     0.022712606912102865
+    ]
+   }
+  }
+ },
+ "clf_selected": {
+  "Adult": {
+   "alpha": {
+    "0.02": 9,
+    "0.05": 1
+   },
+   "tau_lambda": {
+    "tau=0.75, lambda=16": 6,
+    "tau=0.5, lambda=16": 4
+   }
+  },
+  "Caravan": {
+   "alpha": {
+    "0.05": 8,
+    "0.1": 2
+   },
+   "tau_lambda": {
+    "tau=1, lambda=16": 8,
+    "tau=0.3, lambda=16": 1,
+    "tau=1, lambda=4": 1
+   }
+  },
+  "Churn": {
+   "alpha": {
+    "0.05": 4,
+    "0.01": 3,
+    "0.02": 2,
+    "0.1": 1
+   },
+   "tau_lambda": {
+    "tau=0.3, lambda=16": 7,
+    "tau=0.5, lambda=16": 3
+   }
+  },
+  "Cells": {
+   "alpha": {
+    "0.01": 8,
+    "0.02": 2
+   },
+   "tau_lambda": {
+    "tau=0.02, lambda=4": 3,
+    "tau=0.02, lambda=16": 3,
+    "tau=0.05, lambda=4": 2,
+    "tau=0.1, lambda=4": 1,
+    "tau=0.2, lambda=4": 1
+   }
+  },
+  "WineQuality-7cls": {
+   "alpha": {
+    "0.05": 9,
+    "0.1": 1
+   },
+   "tau_lambda": {
+    "tau=0.1, lambda=1": 3,
+    "tau=0.05, lambda=0": 2,
+    "tau=0.05, lambda=1": 2,
+    "tau=0.02, lambda=1": 1,
+    "tau=0.1, lambda=16": 1,
+    "tau=0.5, lambda=0": 1
+   }
+  },
+  "Digits-10cls": {
+   "alpha": {
+    "0.1": 8,
+    "0.05": 2
+   },
+   "tau_lambda": {
+    "tau=0.75, lambda=16": 5,
+    "tau=0.75, lambda=4": 3,
+    "tau=0.5, lambda=16": 1,
+    "tau=1, lambda=4": 1
+   }
+  }
+ },
+ "reg_selected": {
+  "WineQuality-reg": {
+   "alpha": {
+    "0.05": 6,
+    "0.1": 4
+   },
+   "tau_lambda": {
+    "tau=0.5, lambda=4": 7,
+    "tau=0.3, lambda=16": 1,
+    "tau=0.5, lambda=1": 1,
+    "tau=0.5, lambda=16": 1
+   }
+  },
+  "AmesHousing": {
+   "alpha": {
+    "0.1": 9,
+    "0.05": 1
+   },
+   "tau_lambda": {
+    "tau=0.5, lambda=16": 8,
+    "tau=0.5, lambda=4": 2
+   }
+  },
+  "CommunitiesCrime": {
+   "alpha": {
+    "0.05": 9,
+    "0.1": 1
+   },
+   "tau_lambda": {
+    "tau=0.3, lambda=16": 6,
+    "tau=0.3, lambda=4": 2,
+    "tau=0.2, lambda=16": 1,
+    "tau=0.1, lambda=16": 1
+   }
+  },
+  "Deliveries": {
+   "alpha": {
+    "0.05": 10
+   },
+   "tau_lambda": {
+    "tau=0.5, lambda=16": 10
+   }
+  },
+  "SaratogaHouses": {
+   "alpha": {
+    "0.1": 5,
+    "0.15": 3,
+    "0.2": 1,
+    "0.05": 1
+   },
+   "tau_lambda": {
+    "tau=0.5, lambda=16": 3,
+    "tau=0.02, lambda=16": 2,
+    "tau=0.2, lambda=16": 2,
+    "tau=0.05, lambda=16": 1,
+    "tau=0.75, lambda=16": 1,
+    "tau=1, lambda=16": 1
+   }
+  },
+  "ChicagoRidership": {
+   "alpha": {
+    "0.01": 10
+   },
+   "tau_lambda": {
+    "tau=0.02, lambda=1": 5,
+    "tau=0.02, lambda=4": 5
+   }
+  }
+ },
+ "clf_best_auc": {
+  "Adult": {
+   "alpha": 0.01,
+   "n": "inf",
+   "AUC": 0.8528270228780848
+  },
+  "Caravan": {
+   "alpha": 0.1,
+   "n": 500,
+   "AUC": 0.6626943886416629
+  },
+  "Churn": {
+   "alpha": 0.05,
+   "n": 200,
+   "AUC": 0.8590577325263611
+  },
+  "Cells": {
+   "alpha": 0.0,
+   "n": 1,
+   "AUC": 0.724677059052059
+  },
+  "WineQuality-7cls": {
+   "alpha": 0.01,
+   "n": "inf",
+   "AUC": 0.732737220220707
+  },
+  "Digits-10cls": {
+   "alpha": 0.1,
+   "n": "inf",
+   "AUC": 0.9784576207305454
+  }
+ },
+ "clf_best_acc": {
+  "Adult": {
+   "alpha": 0.05,
+   "n": 100,
+   "Accuracy": 0.80915
+  },
+  "Caravan": {
+   "alpha": 0.02,
+   "n": 2,
+   "Accuracy": 0.896685618630444
+  },
+  "Churn": {
+   "alpha": 0.05,
+   "n": 50,
+   "Accuracy": 0.9238
+  },
+  "Cells": {
+   "alpha": 0.05,
+   "n": 500,
+   "Accuracy": 0.747148244601135
+  },
+  "WineQuality-7cls": {
+   "alpha": 0.0,
+   "n": 1,
+   "Accuracy": 0.5984005961935336
+  },
+  "Digits-10cls": {
+   "alpha": 0.1,
+   "n": "inf",
+   "Accuracy": 0.8536420612813371
+  }
+ },
+ "reg_best_mse": {
+  "WineQuality-reg": {
+   "alpha": 0.05,
+   "n": "inf",
+   "MSE": 0.5142312047457452
+  },
+  "AmesHousing": {
+   "alpha": 0.1,
+   "n": "inf",
+   "MSE": 0.03258880649981999
+  },
+  "CommunitiesCrime": {
+   "alpha": 0.05,
+   "n": 500,
+   "MSE": 240583.43154866598
+  },
+  "Deliveries": {
+   "alpha": 0.05,
+   "n": "inf",
+   "MSE": 6.972398038019892
+  },
+  "SaratogaHouses": {
+   "alpha": 0.1,
+   "n": "inf",
+   "MSE": 0.09354906752701557
+  },
+  "ChicagoRidership": {
+   "alpha": 0.01,
+   "n": "inf",
+   "MSE": 6.031659189645955
+  }
+ },
+ "clf_times": {
+  "Original DT": 0.00041501251666953835,
+  "Soft DT": 0.02186013336666626,
+  "Improved Soft DT": 0.05070416264999854
+ },
+ "reg_times": {
+  "Original DT": 0.0005760588166651384,
+  "Soft DT": 0.02507651846666638,
+  "Improved Soft DT": 0.17387631123333352
+ },
+ "tests": [
+  {
+   "Dataset": "Adult",
+   "Comparison": "Soft DT vs Original DT",
+   "Metric": "Accuracy",
+   "Mean difference": -0.044850000000000015,
+   "t": -3.33090603104198,
+   "p-value": 0.008786402912843518,
+   "Wins (of 10 folds)": 0,
+   "A better": false,
+   "Significant (p<0.05)": true,
+   "Holm-adjusted p": 0.05271841747706111,
+   "Significant after Holm": false
+  },
+  {
+   "Dataset": "Adult",
+   "Comparison": "Soft DT vs Original DT",
+   "Metric": "AUC",
+   "Mean difference": 0.08144282681741567,
+   "t": 7.848891599196431,
+   "p-value": 2.5769124358982496e-05,
+   "Wins (of 10 folds)": 10,
+   "A better": true,
+   "Significant (p<0.05)": true,
+   "Holm-adjusted p": 0.00012884562179491248,
+   "Significant after Holm": true
+  },
+  {
+   "Dataset": "Adult",
+   "Comparison": "Improved Soft DT vs Original DT",
+   "Metric": "Accuracy",
+   "Mean difference": 0.027949999999999996,
+   "t": 7.509427819139056,
+   "p-value": 3.6564107337972574e-05,
+   "Wins (of 10 folds)": 10,
+   "A better": true,
+   "Significant (p<0.05)": true,
+   "Holm-adjusted p": 0.00018282053668986287,
+   "Significant after Holm": true
+  },
+  {
+   "Dataset": "Adult",
+   "Comparison": "Improved Soft DT vs Original DT",
+   "Metric": "AUC",
+   "Mean difference": 0.15109444128032873,
+   "t": 29.804316818310525,
+   "p-value": 2.6329762906193086e-10,
+   "Wins (of 10 folds)": 10,
+   "A better": true,
+   "Significant (p<0.05)": true,
+   "Holm-adjusted p": 1.5797857743715852e-09,
+   "Significant after Holm": true
+  },
+  {
+   "Dataset": "Adult",
+   "Comparison": "Improved Soft DT vs Soft DT",
+   "Metric": "Accuracy",
+   "Mean difference": 0.0728,
+   "t": 6.329610564364866,
+   "p-value": 0.00013611911302044614,
+   "Wins (of 10 folds)": 10,
+   "A better": true,
+   "Significant (p<0.05)": true,
+   "Holm-adjusted p": 0.0008167146781226768,
+   "Significant after Holm": true
+  },
+  {
+   "Dataset": "Adult",
+   "Comparison": "Improved Soft DT vs Soft DT",
+   "Metric": "AUC",
+   "Mean difference": 0.06965161446291307,
+   "t": 6.821531697336653,
+   "p-value": 7.716088999360879e-05,
+   "Wins (of 10 folds)": 10,
+   "A better": true,
+   "Significant (p<0.05)": true,
+   "Holm-adjusted p": 0.0004629653399616527,
+   "Significant after Holm": true
+  },
+  {
+   "Dataset": "Adult",
+   "Comparison": "Improved Soft DT vs Soft DT (tuned alpha)",
+   "Metric": "Accuracy",
+   "Mean difference": 0.028100000000000003,
+   "t": 7.899230343588781,
+   "p-value": 2.4490450995738057e-05,
+   "Wins (of 10 folds)": 10,
+   "A better": true,
+   "Significant (p<0.05)": true,
+   "Holm-adjusted p": 0.00014694270597442833,
+   "Significant after Holm": true
+  },
+  {
+   "Dataset": "Adult",
+   "Comparison": "Improved Soft DT vs Soft DT (tuned alpha)",
+   "Metric": "AUC",
+   "Mean difference": 0.050144388836898424,
+   "t": 11.48039881510006,
+   "p-value": 1.1216209158847165e-06,
+   "Wins (of 10 folds)": 10,
+   "A better": true,
+   "Significant (p<0.05)": true,
+   "Holm-adjusted p": 6.729725495308299e-06,
+   "Significant after Holm": true
+  },
+  {
+   "Dataset": "Caravan",
+   "Comparison": "Soft DT vs Original DT",
+   "Metric": "Accuracy",
+   "Mean difference": -0.03237976195743553,
+   "t": -1.8539468900402807,
+   "p-value": 0.09674136344388504,
+   "Wins (of 10 folds)": 2,
+   "A better": false,
+   "Significant (p<0.05)": false,
+   "Holm-adjusted p": 0.2902240903316551,
+   "Significant after Holm": false
+  },
+  {
+   "Dataset": "Caravan",
+   "Comparison": "Soft DT vs Original DT",
+   "Metric": "AUC",
+   "Mean difference": 0.10561454205536991,
+   "t": 4.013973547044082,
+   "p-value": 0.0030455834329901617,
+   "Wins (of 10 folds)": 10,
+   "A better": true,
+   "Significant (p<0.05)": true,
+   "Holm-adjusted p": 0.012182333731960647,
+   "Significant after Holm": true
+  },
+  {
+   "Dataset": "Caravan",
+   "Comparison": "Improved Soft DT vs Original DT",
+   "Metric": "Accuracy",
+   "Mean difference": 0.046375234134182874,
+   "t": 7.87730757631983,
+   "p-value": 2.5038556915726273e-05,
+   "Wins (of 10 folds)": 10,
+   "A better": true,
+   "Significant (p<0.05)": true,
+   "Holm-adjusted p": 0.00015023134149435763,
+   "Significant after Holm": true
+  },
+  {
+   "Dataset": "Caravan",
+   "Comparison": "Improved Soft DT vs Original DT",
+   "Metric": "AUC",
+   "Mean difference": 0.1318342197571695,
+   "t": 8.276488069692125,
+   "p-value": 1.6855677733138074e-05,
+   "Wins (of 10 folds)": 10,
+   "A better": true,
+   "Significant (p<0.05)": true,
+   "Holm-adjusted p": 6.74227109325523e-05,
+   "Significant after Holm": true
+  },
+  {
+   "Dataset": "Caravan",
+   "Comparison": "Improved Soft DT vs Soft DT",
+   "Metric": "Accuracy",
+   "Mean difference": 0.0787549960916184,
+   "t": 5.1980642366828205,
+   "p-value": 0.0005655173811877549,
+   "Wins (of 10 folds)": 10,
+   "A better": true,
+   "Significant (p<0.05)": true,
+   "Holm-adjusted p": 0.0028275869059387745,
+   "Significant after Holm": true
+  },
+  {
+   "Dataset": "Caravan",
+   "Comparison": "Improved Soft DT vs Soft DT",
+   "Metric": "AUC",
+   "Mean difference": 0.02621967770179956,
+   "t": 0.8000731180861209,
+   "p-value": 0.4442727508642261,
+   "Wins (of 10 folds)": 7,
+   "A better": true,
+   "Significant (p<0.05)": false,
+   "Holm-adjusted p": 0.8885455017284521,
+   "Significant after Holm": false
+  },
+  {
+   "Dataset": "Caravan",
+   "Comparison": "Improved Soft DT vs Soft DT (tuned alpha)",
+   "Metric": "Accuracy",
+   "Mean difference": 0.04946816512543693,
+   "t": 5.942845231245701,
+   "p-value": 0.00021724920243892728,
+   "Wins (of 10 folds)": 10,
+   "A better": true,
+   "Significant (p<0.05)": true,
+   "Holm-adjusted p": 0.0010862460121946365,
+   "Significant after Holm": true
+  },
+  {
+   "Dataset": "Caravan",
+   "Comparison": "Improved Soft DT vs Soft DT (tuned alpha)",
+   "Metric": "AUC",
+   "Mean difference": 0.03070446342231582,
+   "t": 0.9679552354445025,
+   "p-value": 0.35835702721940227,
+   "Wins (of 10 folds)": 7,
+   "A better": true,
+   "Significant (p<0.05)": false,
+   "Holm-adjusted p": 0.7167140544388045,
+   "Significant after Holm": false
+  },
+  {
+   "Dataset": "Churn",
+   "Comparison": "Soft DT vs Original DT",
+   "Metric": "Accuracy",
+   "Mean difference": -0.013800000000000012,
+   "t": -1.7663299134195258,
+   "p-value": 0.11114791500189485,
+   "Wins (of 10 folds)": 0,
+   "A better": false,
+   "Significant (p<0.05)": false,
+   "Holm-adjusted p": 0.2902240903316551,
+   "Significant after Holm": false
+  },
+  {
+   "Dataset": "Churn",
+   "Comparison": "Soft DT vs Original DT",
+   "Metric": "AUC",
+   "Mean difference": 0.011364735098449031,
+   "t": 1.6309981925624988,
+   "p-value": 0.137327692438758,
+   "Wins (of 10 folds)": 9,
+   "A better": true,
+   "Significant (p<0.05)": false,
+   "Holm-adjusted p": 0.137327692438758,
+   "Significant after Holm": false
+  },
+  {
+   "Dataset": "Churn",
+   "Comparison": "Improved Soft DT vs Original DT",
+   "Metric": "Accuracy",
+   "Mean difference": 0.018299999999999938,
+   "t": 5.154645545221782,
+   "p-value": 0.0005993842893277822,
+   "Wins (of 10 folds)": 10,
+   "A better": true,
+   "Significant (p<0.05)": true,
+   "Holm-adjusted p": 0.002397537157311129,
+   "Significant after Holm": true
+  },
+  {
+   "Dataset": "Churn",
+   "Comparison": "Improved Soft DT vs Original DT",
+   "Metric": "AUC",
+   "Mean difference": 0.06622834630028464,
+   "t": 7.925443393790815,
+   "p-value": 2.3852292771599578e-05,
+   "Wins (of 10 folds)": 10,
+   "A better": true,
+   "Significant (p<0.05)": true,
+   "Holm-adjusted p": 7.155687831479873e-05,
+   "Significant after Holm": true
+  },
+  {
+   "Dataset": "Churn",
+   "Comparison": "Improved Soft DT vs Soft DT",
+   "Metric": "Accuracy",
+   "Mean difference": 0.03209999999999995,
+   "t": 4.613441643391314,
+   "p-value": 0.0012660917638112042,
+   "Wins (of 10 folds)": 10,
+   "A better": true,
+   "Significant (p<0.05)": true,
+   "Holm-adjusted p": 0.005064367055244817,
+   "Significant after Holm": true
+  },
+  {
+   "Dataset": "Churn",
+   "Comparison": "Improved Soft DT vs Soft DT",
+   "Metric": "AUC",
+   "Mean difference": 0.0548636112018356,
+   "t": 6.37100335397555,
+   "p-value": 0.00012962235965684098,
+   "Wins (of 10 folds)": 10,
+   "A better": true,
+   "Significant (p<0.05)": true,
+   "Holm-adjusted p": 0.000648111798284205,
+   "Significant after Holm": true
+  },
+  {
+   "Dataset": "Churn",
+   "Comparison": "Improved Soft DT vs Soft DT (tuned alpha)",
+   "Metric": "Accuracy",
+   "Mean difference": 0.01849999999999994,
+   "t": 3.9696057154012387,
+   "p-value": 0.0032565839658071035,
+   "Wins (of 10 folds)": 10,
+   "A better": true,
+   "Significant (p<0.05)": true,
+   "Holm-adjusted p": 0.013026335863228414,
+   "Significant after Holm": true
+  },
+  {
+   "Dataset": "Churn",
+   "Comparison": "Improved Soft DT vs Soft DT (tuned alpha)",
+   "Metric": "AUC",
+   "Mean difference": 0.05346852356714702,
+   "t": 6.537264107060564,
+   "p-value": 0.00010673314601108824,
+   "Wins (of 10 folds)": 10,
+   "A better": true,
+   "Significant (p<0.05)": true,
+   "Holm-adjusted p": 0.0005336657300554412,
+   "Significant after Holm": true
+  },
+  {
+   "Dataset": "Cells",
+   "Comparison": "Soft DT vs Original DT",
+   "Metric": "Accuracy",
+   "Mean difference": -0.12212367638748986,
+   "t": -2.420875441049875,
+   "p-value": 0.038555237156412896,
+   "Wins (of 10 folds)": 0,
+   "A better": false,
+   "Significant (p<0.05)": true,
+   "Holm-adjusted p": 0.15422094862565158,
+   "Significant after Holm": false
+  },
+  {
+   "Dataset": "Cells",
+   "Comparison": "Soft DT vs Original DT",
+   "Metric": "AUC",
+   "Mean difference": -0.09962310792839635,
+   "t": -3.1156184871422785,
+   "p-value": 0.012405948827247125,
+   "Wins (of 10 folds)": 0,
+   "A better": false,
+   "Significant (p<0.05)": true,
+   "Holm-adjusted p": 0.02481189765449425,
+   "Significant after Holm": true
+  },
+  {
+   "Dataset": "Cells",
+   "Comparison": "Improved Soft DT vs Original DT",
+   "Metric": "Accuracy",
+   "Mean difference": 0.018086504680244708,
+   "t": 1.084224225715055,
+   "p-value": 0.30645415895976386,
+   "Wins (of 10 folds)": 8,
+   "A better": true,
+   "Significant (p<0.05)": false,
+   "Holm-adjusted p": 0.371880712967099,
+   "Significant after Holm": false
+  },
+  {
+   "Dataset": "Cells",
+   "Comparison": "Improved Soft DT vs Original DT",
+   "Metric": "AUC",
+   "Mean difference": 0.09709089788416714,
+   "t": 5.947874409022288,
+   "p-value": 0.00021590558656078013,
+   "Wins (of 10 folds)": 10,
+   "A better": true,
+   "Significant (p<0.05)": true,
+   "Holm-adjusted p": 0.00043181117312156026,
+   "Significant after Holm": true
+  },
+  {
+   "Dataset": "Cells",
+   "Comparison": "Improved Soft DT vs Soft DT",
+   "Metric": "Accuracy",
+   "Mean difference": 0.14021018106773459,
+   "t": 2.438500465446762,
+   "p-value": 0.03745665426423052,
+   "Wins (of 10 folds)": 9,
+   "A better": true,
+   "Significant (p<0.05)": true,
+   "Holm-adjusted p": 0.07491330852846104,
+   "Significant after Holm": false
+  },
+  {
+   "Dataset": "Cells",
+   "Comparison": "Improved Soft DT vs Soft DT",
+   "Metric": "AUC",
+   "Mean difference": 0.1967140058125635,
+   "t": 5.2385220162073765,
+   "p-value": 0.0005358141073254285,
+   "Wins (of 10 folds)": 10,
+   "A better": true,
+   "Significant (p<0.05)": true,
+   "Holm-adjusted p": 0.0016074423219762856,
+   "Significant after Holm": true
+  },
+  {
+   "Dataset": "Cells",
+   "Comparison": "Improved Soft DT vs Soft DT (tuned alpha)",
+   "Metric": "Accuracy",
+   "Mean difference": 0.018086504680244708,
+   "t": 1.084224225715055,
+   "p-value": 0.30645415895976386,
+   "Wins (of 10 folds)": 8,
+   "A better": true,
+   "Significant (p<0.05)": false,
+   "Holm-adjusted p": 0.6129083179195277,
+   "Significant after Holm": false
+  },
+  {
+   "Dataset": "Cells",
+   "Comparison": "Improved Soft DT vs Soft DT (tuned alpha)",
+   "Metric": "AUC",
+   "Mean difference": 0.13203905736357657,
+   "t": 6.4013436889969855,
+   "p-value": 0.00012507511123858493,
+   "Wins (of 10 folds)": 10,
+   "A better": true,
+   "Significant (p<0.05)": true,
+   "Holm-adjusted p": 0.0005336657300554412,
+   "Significant after Holm": true
+  },
+  {
+   "Dataset": "WineQuality-7cls",
+   "Comparison": "Soft DT vs Original DT",
+   "Metric": "Accuracy",
+   "Mean difference": -0.027969815096620887,
+   "t": -2.8708763002202953,
+   "p-value": 0.018450325005790504,
+   "Wins (of 10 folds)": 0,
+   "A better": false,
+   "Significant (p<0.05)": true,
+   "Holm-adjusted p": 0.09225162502895251,
+   "Significant after Holm": false
+  },
+  {
+   "Dataset": "WineQuality-7cls",
+   "Comparison": "Soft DT vs Original DT",
+   "Metric": "AUC",
+   "Mean difference": 0.06667044531219503,
+   "t": 3.870818619229521,
+   "p-value": 0.0037840376879019226,
+   "Wins (of 10 folds)": 10,
+   "A better": true,
+   "Significant (p<0.05)": true,
+   "Holm-adjusted p": 0.012182333731960647,
+   "Significant after Holm": true
+  },
+  {
+   "Dataset": "WineQuality-7cls",
+   "Comparison": "Improved Soft DT vs Original DT",
+   "Metric": "Accuracy",
+   "Mean difference": -0.018574763919868266,
+   "t": -1.4320118995816629,
+   "p-value": 0.1859403564835495,
+   "Wins (of 10 folds)": 1,
+   "A better": false,
+   "Significant (p<0.05)": false,
+   "Holm-adjusted p": 0.371880712967099,
+   "Significant after Holm": false
+  },
+  {
+   "Dataset": "WineQuality-7cls",
+   "Comparison": "Improved Soft DT vs Original DT",
+   "Metric": "AUC",
+   "Mean difference": 0.0839713824145088,
+   "t": 2.5021760727330222,
+   "p-value": 0.033741139962951416,
+   "Wins (of 10 folds)": 8,
+   "A better": true,
+   "Significant (p<0.05)": true,
+   "Holm-adjusted p": 0.033741139962951416,
+   "Significant after Holm": true
+  },
+  {
+   "Dataset": "WineQuality-7cls",
+   "Comparison": "Improved Soft DT vs Soft DT",
+   "Metric": "Accuracy",
+   "Mean difference": 0.009395051176752623,
+   "t": 0.5223098577938486,
+   "p-value": 0.6140658580236781,
+   "Wins (of 10 folds)": 6,
+   "A better": true,
+   "Significant (p<0.05)": false,
+   "Holm-adjusted p": 0.6140658580236781,
+   "Significant after Holm": false
+  },
+  {
+   "Dataset": "WineQuality-7cls",
+   "Comparison": "Improved Soft DT vs Soft DT",
+   "Metric": "AUC",
+   "Mean difference": 0.017300937102313774,
+   "t": 0.5120015412012878,
+   "p-value": 0.6209761829833568,
+   "Wins (of 10 folds)": 7,
+   "A better": true,
+   "Significant (p<0.05)": false,
+   "Holm-adjusted p": 0.8885455017284521,
+   "Significant after Holm": false
+  },
+  {
+   "Dataset": "WineQuality-7cls",
+   "Comparison": "Improved Soft DT vs Soft DT (tuned alpha)",
+   "Metric": "Accuracy",
+   "Mean difference": -0.016225427862667043,
+   "t": -1.0806941027976067,
+   "p-value": 0.307939861035678,
+   "Wins (of 10 folds)": 1,
+   "A better": false,
+   "Significant (p<0.05)": false,
+   "Holm-adjusted p": 0.6129083179195277,
+   "Significant after Holm": false
+  },
+  {
+   "Dataset": "WineQuality-7cls",
+   "Comparison": "Improved Soft DT vs Soft DT (tuned alpha)",
+   "Metric": "AUC",
+   "Mean difference": 0.013966702973658606,
+   "t": 0.4072128036937086,
+   "p-value": 0.6933666564457812,
+   "Wins (of 10 folds)": 7,
+   "A better": true,
+   "Significant (p<0.05)": false,
+   "Holm-adjusted p": 0.7167140544388045,
+   "Significant after Holm": false
+  },
+  {
+   "Dataset": "Digits-10cls",
+   "Comparison": "Soft DT vs Original DT",
+   "Metric": "Accuracy",
+   "Mean difference": -0.0005563293098111988,
+   "t": -0.42825179845255573,
+   "p-value": 0.6785339808586709,
+   "Wins (of 10 folds)": 2,
+   "A better": false,
+   "Significant (p<0.05)": false,
+   "Holm-adjusted p": 0.6785339808586709,
+   "Significant after Holm": false
+  },
+  {
+   "Dataset": "Digits-10cls",
+   "Comparison": "Soft DT vs Original DT",
+   "Metric": "AUC",
+   "Mean difference": 0.056737501061277826,
+   "t": 14.216881076841409,
+   "p-value": 1.7955920639140758e-07,
+   "Wins (of 10 folds)": 10,
+   "A better": true,
+   "Significant (p<0.05)": true,
+   "Holm-adjusted p": 1.0773552383484455e-06,
+   "Significant after Holm": true
+  },
+  {
+   "Dataset": "Digits-10cls",
+   "Comparison": "Improved Soft DT vs Original DT",
+   "Metric": "Accuracy",
+   "Mean difference": 0.03588207985143919,
+   "t": 3.065523506074972,
+   "p-value": 0.013450967483460806,
+   "Wins (of 10 folds)": 9,
+   "A better": true,
+   "Significant (p<0.05)": true,
+   "Holm-adjusted p": 0.040352902450382415,
+   "Significant after Holm": true
+  },
+  {
+   "Dataset": "Digits-10cls",
+   "Comparison": "Improved Soft DT vs Original DT",
+   "Metric": "AUC",
+   "Mean difference": 0.07163983792774434,
+   "t": 13.91700652482664,
+   "p-value": 2.158917591444959e-07,
+   "Wins (of 10 folds)": 10,
+   "A better": true,
+   "Significant (p<0.05)": true,
+   "Holm-adjusted p": 1.0794587957224794e-06,
+   "Significant after Holm": true
+  },
+  {
+   "Dataset": "Digits-10cls",
+   "Comparison": "Improved Soft DT vs Soft DT",
+   "Metric": "Accuracy",
+   "Mean difference": 0.036438409161250386,
+   "t": 3.0791437167474744,
+   "p-value": 0.013158153258203032,
+   "Wins (of 10 folds)": 9,
+   "A better": true,
+   "Significant (p<0.05)": true,
+   "Holm-adjusted p": 0.039474459774609096,
+   "Significant after Holm": true
+  },
+  {
+   "Dataset": "Digits-10cls",
+   "Comparison": "Improved Soft DT vs Soft DT",
+   "Metric": "AUC",
+   "Mean difference": 0.014902336866466503,
+   "t": 5.596290221449649,
+   "p-value": 0.00033586427567033943,
+   "Wins (of 10 folds)": 10,
+   "A better": true,
+   "Significant (p<0.05)": true,
+   "Holm-adjusted p": 0.0013434571026813577,
+   "Significant after Holm": true
+  },
+  {
+   "Dataset": "Digits-10cls",
+   "Comparison": "Improved Soft DT vs Soft DT (tuned alpha)",
+   "Metric": "Accuracy",
+   "Mean difference": 0.03643918291550603,
+   "t": 3.1910383428348026,
+   "p-value": 0.010988236621008689,
+   "Wins (of 10 folds)": 9,
+   "A better": true,
+   "Significant (p<0.05)": true,
+   "Holm-adjusted p": 0.03296470986302607,
+   "Significant after Holm": true
+  },
+  {
+   "Dataset": "Digits-10cls",
+   "Comparison": "Improved Soft DT vs Soft DT (tuned alpha)",
+   "Metric": "AUC",
+   "Mean difference": 0.015484981975145107,
+   "t": 5.85783001508494,
+   "p-value": 0.000241392747168273,
+   "Wins (of 10 folds)": 10,
+   "A better": true,
+   "Significant (p<0.05)": true,
+   "Holm-adjusted p": 0.000724178241504819,
+   "Significant after Holm": true
+  },
+  {
+   "Dataset": "WineQuality-reg",
+   "Comparison": "Soft DT vs Original DT",
+   "Metric": "MSE",
+   "Mean difference": -0.17577637912488794,
+   "t": -8.993492735667331,
+   "p-value": 8.58871683784237e-06,
+   "Wins (of 10 folds)": 10,
+   "A better": true,
+   "Significant (p<0.05)": true,
+   "Holm-adjusted p": 4.2943584189211856e-05,
+   "Significant after Holm": true
+  },
+  {
+   "Dataset": "WineQuality-reg",
+   "Comparison": "Soft DT vs Original DT",
+   "Metric": "R2",
+   "Mean difference": 0.22367731987556727,
+   "t": 10.30116927514296,
+   "p-value": 2.793656936469053e-06,
+   "Wins (of 10 folds)": 10,
+   "A better": true,
+   "Significant (p<0.05)": true,
+   "Holm-adjusted p": 1.6761941618814318e-05,
+   "Significant after Holm": true
+  },
+  {
+   "Dataset": "WineQuality-reg",
+   "Comparison": "Improved Soft DT vs Original DT",
+   "Metric": "MSE",
+   "Mean difference": -0.18974521553597695,
+   "t": -9.160782348959339,
+   "p-value": 7.384990550798565e-06,
+   "Wins (of 10 folds)": 10,
+   "A better": true,
+   "Significant (p<0.05)": true,
+   "Holm-adjusted p": 3.692495275399283e-05,
+   "Significant after Holm": true
+  },
+  {
+   "Dataset": "WineQuality-reg",
+   "Comparison": "Improved Soft DT vs Original DT",
+   "Metric": "R2",
+   "Mean difference": 0.24195331160713113,
+   "t": 9.593577982921547,
+   "p-value": 5.048705793763141e-06,
+   "Wins (of 10 folds)": 10,
+   "A better": true,
+   "Significant (p<0.05)": true,
+   "Holm-adjusted p": 2.5243528968815705e-05,
+   "Significant after Holm": true
+  },
+  {
+   "Dataset": "WineQuality-reg",
+   "Comparison": "Improved Soft DT vs Soft DT",
+   "Metric": "MSE",
+   "Mean difference": -0.013968836411089008,
+   "t": -1.2235146861390291,
+   "p-value": 0.2522015031840301,
+   "Wins (of 10 folds)": 7,
+   "A better": true,
+   "Significant (p<0.05)": false,
+   "Holm-adjusted p": 0.419235299539698,
+   "Significant after Holm": false
+  },
+  {
+   "Dataset": "WineQuality-reg",
+   "Comparison": "Improved Soft DT vs Soft DT",
+   "Metric": "R2",
+   "Mean difference": 0.0182759917315638,
+   "t": 1.1985752054321175,
+   "p-value": 0.2613000858248446,
+   "Wins (of 10 folds)": 7,
+   "A better": true,
+   "Significant (p<0.05)": false,
+   "Holm-adjusted p": 0.42366538510866925,
+   "Significant after Holm": false
+  },
+  {
+   "Dataset": "WineQuality-reg",
+   "Comparison": "Improved Soft DT vs Soft DT (tuned alpha)",
+   "Metric": "MSE",
+   "Mean difference": -0.0033456512471357557,
+   "t": -0.5361264812944991,
+   "p-value": 0.6048665281702625,
+   "Wins (of 10 folds)": 6,
+   "A better": true,
+   "Significant (p<0.05)": false,
+   "Holm-adjusted p": 1.0,
+   "Significant after Holm": false
+  },
+  {
+   "Dataset": "WineQuality-reg",
+   "Comparison": "Improved Soft DT vs Soft DT (tuned alpha)",
+   "Metric": "R2",
+   "Mean difference": 0.004445334029769344,
+   "t": 0.5491524809513475,
+   "p-value": 0.596260513120876,
+   "Wins (of 10 folds)": 6,
+   "A better": true,
+   "Significant (p<0.05)": false,
+   "Holm-adjusted p": 1.0,
+   "Significant after Holm": false
+  },
+  {
+   "Dataset": "AmesHousing",
+   "Comparison": "Soft DT vs Original DT",
+   "Metric": "MSE",
+   "Mean difference": -0.01323202385434416,
+   "t": -5.7435731230409734,
+   "p-value": 0.00027854321681921565,
+   "Wins (of 10 folds)": 10,
+   "A better": true,
+   "Significant (p<0.05)": true,
+   "Holm-adjusted p": 0.0011141728672768626,
+   "Significant after Holm": true
+  },
+  {
+   "Dataset": "AmesHousing",
+   "Comparison": "Soft DT vs Original DT",
+   "Metric": "R2",
+   "Mean difference": 0.08143856369026066,
+   "t": 4.95245559979289,
+   "p-value": 0.0007886399697491664,
+   "Wins (of 10 folds)": 10,
+   "A better": true,
+   "Significant (p<0.05)": true,
+   "Holm-adjusted p": 0.0031545598789966657,
+   "Significant after Holm": true
+  },
+  {
+   "Dataset": "AmesHousing",
+   "Comparison": "Improved Soft DT vs Original DT",
+   "Metric": "MSE",
+   "Mean difference": -0.018191830813117392,
+   "t": -7.685881242625048,
+   "p-value": 3.0439002143707176e-05,
+   "Wins (of 10 folds)": 10,
+   "A better": true,
+   "Significant (p<0.05)": true,
+   "Holm-adjusted p": 0.0001217560085748287,
+   "Significant after Holm": true
+  },
+  {
+   "Dataset": "AmesHousing",
+   "Comparison": "Improved Soft DT vs Original DT",
+   "Metric": "R2",
+   "Mean difference": 0.11163008046240334,
+   "t": 6.151221375986334,
+   "p-value": 0.00016847219504568611,
+   "Wins (of 10 folds)": 10,
+   "A better": true,
+   "Significant (p<0.05)": true,
+   "Holm-adjusted p": 0.0005054165851370583,
+   "Significant after Holm": true
+  },
+  {
+   "Dataset": "AmesHousing",
+   "Comparison": "Improved Soft DT vs Soft DT",
+   "Metric": "MSE",
+   "Mean difference": -0.00495980695877323,
+   "t": -4.439390104168677,
+   "p-value": 0.0016249274133374552,
+   "Wins (of 10 folds)": 10,
+   "A better": true,
+   "Significant (p<0.05)": true,
+   "Holm-adjusted p": 0.006499709653349821,
+   "Significant after Holm": true
+  },
+  {
+   "Dataset": "AmesHousing",
+   "Comparison": "Improved Soft DT vs Soft DT",
+   "Metric": "R2",
+   "Mean difference": 0.030191516772142702,
+   "t": 4.211558777982863,
+   "p-value": 0.002267572023939047,
+   "Wins (of 10 folds)": 10,
+   "A better": true,
+   "Significant (p<0.05)": true,
+   "Holm-adjusted p": 0.009070288095756189,
+   "Significant after Holm": true
+  },
+  {
+   "Dataset": "AmesHousing",
+   "Comparison": "Improved Soft DT vs Soft DT (tuned alpha)",
+   "Metric": "MSE",
+   "Mean difference": -0.0050394354925894,
+   "t": -4.700123303065571,
+   "p-value": 0.0011199759408846792,
+   "Wins (of 10 folds)": 10,
+   "A better": true,
+   "Significant (p<0.05)": true,
+   "Holm-adjusted p": 0.004479903763538717,
+   "Significant after Holm": true
+  },
+  {
+   "Dataset": "AmesHousing",
+   "Comparison": "Improved Soft DT vs Soft DT (tuned alpha)",
+   "Metric": "R2",
+   "Mean difference": 0.030650108058737857,
+   "t": 4.445319574456998,
+   "p-value": 0.0016110562983971592,
+   "Wins (of 10 folds)": 10,
+   "A better": true,
+   "Significant (p<0.05)": true,
+   "Holm-adjusted p": 0.006444225193588637,
+   "Significant after Holm": true
+  },
+  {
+   "Dataset": "CommunitiesCrime",
+   "Comparison": "Soft DT vs Original DT",
+   "Metric": "MSE",
+   "Mean difference": -37760.084090860524,
+   "t": -1.4750650473481783,
+   "p-value": 0.17429790347602567,
+   "Wins (of 10 folds)": 8,
+   "A better": true,
+   "Significant (p<0.05)": false,
+   "Holm-adjusted p": 0.17429790347602567,
+   "Significant after Holm": false
+  },
+  {
+   "Dataset": "CommunitiesCrime",
+   "Comparison": "Soft DT vs Original DT",
+   "Metric": "R2",
+   "Mean difference": 0.09515584495956395,
+   "t": 1.4358310341501648,
+   "p-value": 0.18488094967134447,
+   "Wins (of 10 folds)": 8,
+   "A better": true,
+   "Significant (p<0.05)": false,
+   "Holm-adjusted p": 0.18488094967134447,
+   "Significant after Holm": false
+  },
+  {
+   "Dataset": "CommunitiesCrime",
+   "Comparison": "Improved Soft DT vs Original DT",
+   "Metric": "MSE",
+   "Mean difference": -119531.84923499954,
+   "t": -6.784783172205032,
+   "p-value": 8.042253845859413e-05,
+   "Wins (of 10 folds)": 10,
+   "A better": true,
+   "Significant (p<0.05)": true,
+   "Holm-adjusted p": 0.00024126761537578237,
+   "Significant after Holm": true
+  },
+  {
+   "Dataset": "CommunitiesCrime",
+   "Comparison": "Improved Soft DT vs Original DT",
+   "Metric": "R2",
+   "Mean difference": 0.3146172982372966,
+   "t": 7.867114731497772,
+   "p-value": 2.529796587114852e-05,
+   "Wins (of 10 folds)": 10,
+   "A better": true,
+   "Significant (p<0.05)": true,
+   "Holm-adjusted p": 0.00010119186348459408,
+   "Significant after Holm": true
+  },
+  {
+   "Dataset": "CommunitiesCrime",
+   "Comparison": "Improved Soft DT vs Soft DT",
+   "Metric": "MSE",
+   "Mean difference": -81771.76514413903,
+   "t": -4.219220936589562,
+   "p-value": 0.0022420294299472614,
+   "Wins (of 10 folds)": 10,
+   "A better": true,
+   "Significant (p<0.05)": true,
+   "Holm-adjusted p": 0.006726088289841784,
+   "Significant after Holm": true
+  },
+  {
+   "Dataset": "CommunitiesCrime",
+   "Comparison": "Improved Soft DT vs Soft DT",
+   "Metric": "R2",
+   "Mean difference": 0.21946145327773267,
+   "t": 3.9096403393722365,
+   "p-value": 0.003566704716805412,
+   "Wins (of 10 folds)": 10,
+   "A better": true,
+   "Significant (p<0.05)": true,
+   "Holm-adjusted p": 0.010700114150416235,
+   "Significant after Holm": true
+  },
+  {
+   "Dataset": "CommunitiesCrime",
+   "Comparison": "Improved Soft DT vs Soft DT (tuned alpha)",
+   "Metric": "MSE",
+   "Mean difference": -62607.41696885255,
+   "t": -7.242648475079383,
+   "p-value": 4.8545391040641156e-05,
+   "Wins (of 10 folds)": 10,
+   "A better": true,
+   "Significant (p<0.05)": true,
+   "Holm-adjusted p": 0.00029127234624384693,
+   "Significant after Holm": true
+  },
+  {
+   "Dataset": "CommunitiesCrime",
+   "Comparison": "Improved Soft DT vs Soft DT (tuned alpha)",
+   "Metric": "R2",
+   "Mean difference": 0.16540328220742154,
+   "t": 8.010994274440462,
+   "p-value": 2.1893241336848955e-05,
+   "Wins (of 10 folds)": 10,
+   "A better": true,
+   "Significant (p<0.05)": true,
+   "Holm-adjusted p": 0.00013135944802109372,
+   "Significant after Holm": true
+  },
+  {
+   "Dataset": "Deliveries",
+   "Comparison": "Soft DT vs Original DT",
+   "Metric": "MSE",
+   "Mean difference": -0.9943614430929169,
+   "t": -2.103006697162183,
+   "p-value": 0.06480129870404797,
+   "Wins (of 10 folds)": 8,
+   "A better": true,
+   "Significant (p<0.05)": false,
+   "Holm-adjusted p": 0.12960259740809593,
+   "Significant after Holm": false
+  },
+  {
+   "Dataset": "Deliveries",
+   "Comparison": "Soft DT vs Original DT",
+   "Metric": "R2",
+   "Mean difference": 0.02096587073783035,
+   "t": 2.095152187307579,
+   "p-value": 0.06563252068504519,
+   "Wins (of 10 folds)": 8,
+   "A better": true,
+   "Significant (p<0.05)": false,
+   "Holm-adjusted p": 0.13126504137009037,
+   "Significant after Holm": false
+  },
+  {
+   "Dataset": "Deliveries",
+   "Comparison": "Improved Soft DT vs Original DT",
+   "Metric": "MSE",
+   "Mean difference": -3.789540651427353,
+   "t": -11.515814931510358,
+   "p-value": 1.0927102645809235e-06,
+   "Wins (of 10 folds)": 10,
+   "A better": true,
+   "Significant (p<0.05)": true,
+   "Holm-adjusted p": 6.55626158748554e-06,
+   "Significant after Holm": true
+  },
+  {
+   "Dataset": "Deliveries",
+   "Comparison": "Improved Soft DT vs Original DT",
+   "Metric": "R2",
+   "Mean difference": 0.07993126354583535,
+   "t": 12.287799184540994,
+   "p-value": 6.290677861225556e-07,
+   "Wins (of 10 folds)": 10,
+   "A better": true,
+   "Significant (p<0.05)": true,
+   "Holm-adjusted p": 3.7744067167353335e-06,
+   "Significant after Holm": true
+  },
+  {
+   "Dataset": "Deliveries",
+   "Comparison": "Improved Soft DT vs Soft DT",
+   "Metric": "MSE",
+   "Mean difference": -2.795179208334436,
+   "t": -8.476299037175936,
+   "p-value": 1.3904644768199277e-05,
+   "Wins (of 10 folds)": 10,
+   "A better": true,
+   "Significant (p<0.05)": true,
+   "Holm-adjusted p": 6.952322384099639e-05,
+   "Significant after Holm": true
+  },
+  {
+   "Dataset": "Deliveries",
+   "Comparison": "Improved Soft DT vs Soft DT",
+   "Metric": "R2",
+   "Mean difference": 0.058965392808005,
+   "t": 8.710767600960462,
+   "p-value": 1.1144508804454324e-05,
+   "Wins (of 10 folds)": 10,
+   "A better": true,
+   "Significant (p<0.05)": true,
+   "Holm-adjusted p": 5.572254402227162e-05,
+   "Significant after Holm": true
+  },
+  {
+   "Dataset": "Deliveries",
+   "Comparison": "Improved Soft DT vs Soft DT (tuned alpha)",
+   "Metric": "MSE",
+   "Mean difference": -1.2302527314423872,
+   "t": -6.313431675698172,
+   "p-value": 0.00013875417739206362,
+   "Wins (of 10 folds)": 10,
+   "A better": true,
+   "Significant (p<0.05)": true,
+   "Holm-adjusted p": 0.0006937708869603181,
+   "Significant after Holm": true
+  },
+  {
+   "Dataset": "Deliveries",
+   "Comparison": "Improved Soft DT vs Soft DT (tuned alpha)",
+   "Metric": "R2",
+   "Mean difference": 0.025919099437621773,
+   "t": 6.520850113146587,
+   "p-value": 0.00010878376434256772,
+   "Wins (of 10 folds)": 10,
+   "A better": true,
+   "Significant (p<0.05)": true,
+   "Holm-adjusted p": 0.0005439188217128386,
+   "Significant after Holm": true
+  },
+  {
+   "Dataset": "SaratogaHouses",
+   "Comparison": "Soft DT vs Original DT",
+   "Metric": "MSE",
+   "Mean difference": -0.04078258326098653,
+   "t": -4.126096398726387,
+   "p-value": 0.002574426509608087,
+   "Wins (of 10 folds)": 10,
+   "A better": true,
+   "Significant (p<0.05)": true,
+   "Holm-adjusted p": 0.007723279528824261,
+   "Significant after Holm": true
+  },
+  {
+   "Dataset": "SaratogaHouses",
+   "Comparison": "Soft DT vs Original DT",
+   "Metric": "R2",
+   "Mean difference": 0.21075013237081577,
+   "t": 3.4734331937258736,
+   "p-value": 0.0070107247838939,
+   "Wins (of 10 folds)": 10,
+   "A better": true,
+   "Significant (p<0.05)": true,
+   "Holm-adjusted p": 0.0210321743516817,
+   "Significant after Holm": true
+  },
+  {
+   "Dataset": "SaratogaHouses",
+   "Comparison": "Improved Soft DT vs Original DT",
+   "Metric": "MSE",
+   "Mean difference": -0.03523175196905126,
+   "t": -2.8150656583823856,
+   "p-value": 0.020209178133588326,
+   "Wins (of 10 folds)": 9,
+   "A better": true,
+   "Significant (p<0.05)": true,
+   "Holm-adjusted p": 0.04041835626717665,
+   "Significant after Holm": true
+  },
+  {
+   "Dataset": "SaratogaHouses",
+   "Comparison": "Improved Soft DT vs Original DT",
+   "Metric": "R2",
+   "Mean difference": 0.1846743512796712,
+   "t": 2.627109430649468,
+   "p-value": 0.027488622506436536,
+   "Wins (of 10 folds)": 9,
+   "A better": true,
+   "Significant (p<0.05)": true,
+   "Holm-adjusted p": 0.05497724501287307,
+   "Significant after Holm": false
+  },
+  {
+   "Dataset": "SaratogaHouses",
+   "Comparison": "Improved Soft DT vs Soft DT",
+   "Metric": "MSE",
+   "Mean difference": 0.0055508312919352615,
+   "t": 1.3511952191192969,
+   "p-value": 0.209617649769849,
+   "Wins (of 10 folds)": 2,
+   "A better": false,
+   "Significant (p<0.05)": false,
+   "Holm-adjusted p": 0.419235299539698,
+   "Significant after Holm": false
+  },
+  {
+   "Dataset": "SaratogaHouses",
+   "Comparison": "Improved Soft DT vs Soft DT",
+   "Metric": "R2",
+   "Mean difference": -0.026075781091144577,
+   "t": -1.344040113758002,
+   "p-value": 0.21183269255433462,
+   "Wins (of 10 folds)": 2,
+   "A better": false,
+   "Significant (p<0.05)": false,
+   "Holm-adjusted p": 0.42366538510866925,
+   "Significant after Holm": false
+  },
+  {
+   "Dataset": "SaratogaHouses",
+   "Comparison": "Improved Soft DT vs Soft DT (tuned alpha)",
+   "Metric": "MSE",
+   "Mean difference": 0.0038756905438850422,
+   "t": 0.8567365255836047,
+   "p-value": 0.4138199216444058,
+   "Wins (of 10 folds)": 2,
+   "A better": false,
+   "Significant (p<0.05)": false,
+   "Holm-adjusted p": 1.0,
+   "Significant after Holm": false
+  },
+  {
+   "Dataset": "SaratogaHouses",
+   "Comparison": "Improved Soft DT vs Soft DT (tuned alpha)",
+   "Metric": "R2",
+   "Mean difference": -0.017037707137595774,
+   "t": -0.777341921751067,
+   "p-value": 0.45690245720375444,
+   "Wins (of 10 folds)": 2,
+   "A better": false,
+   "Significant (p<0.05)": false,
+   "Holm-adjusted p": 1.0,
+   "Significant after Holm": false
+  },
+  {
+   "Dataset": "ChicagoRidership",
+   "Comparison": "Soft DT vs Original DT",
+   "Metric": "MSE",
+   "Mean difference": 15.090253722304535,
+   "t": 10.057713350376384,
+   "p-value": 3.4108092608587785e-06,
+   "Wins (of 10 folds)": 0,
+   "A better": false,
+   "Significant (p<0.05)": true,
+   "Holm-adjusted p": 2.0464855565152673e-05,
+   "Significant after Holm": true
+  },
+  {
+   "Dataset": "ChicagoRidership",
+   "Comparison": "Soft DT vs Original DT",
+   "Metric": "R2",
+   "Mean difference": -0.35191124065236046,
+   "t": -9.096500457094201,
+   "p-value": 7.824044792047255e-06,
+   "Wins (of 10 folds)": 0,
+   "A better": false,
+   "Significant (p<0.05)": true,
+   "Holm-adjusted p": 3.912022396023627e-05,
+   "Significant after Holm": true
+  },
+  {
+   "Dataset": "ChicagoRidership",
+   "Comparison": "Improved Soft DT vs Original DT",
+   "Metric": "MSE",
+   "Mean difference": -0.6000386526855356,
+   "t": -1.284915787450169,
+   "p-value": 0.23090356686241592,
+   "Wins (of 10 folds)": 9,
+   "A better": true,
+   "Significant (p<0.05)": false,
+   "Holm-adjusted p": 0.23090356686241592,
+   "Significant after Holm": false
+  },
+  {
+   "Dataset": "ChicagoRidership",
+   "Comparison": "Improved Soft DT vs Original DT",
+   "Metric": "R2",
+   "Mean difference": 0.01399787691550206,
+   "t": 1.2952856284640828,
+   "p-value": 0.22745837765323548,
+   "Wins (of 10 folds)": 9,
+   "A better": true,
+   "Significant (p<0.05)": false,
+   "Holm-adjusted p": 0.22745837765323548,
+   "Significant after Holm": false
+  },
+  {
+   "Dataset": "ChicagoRidership",
+   "Comparison": "Improved Soft DT vs Soft DT",
+   "Metric": "MSE",
+   "Mean difference": -15.690292374990074,
+   "t": -10.907320427370674,
+   "p-value": 1.7289368681488326e-06,
+   "Wins (of 10 folds)": 10,
+   "A better": true,
+   "Significant (p<0.05)": true,
+   "Holm-adjusted p": 1.0373621208892995e-05,
+   "Significant after Holm": true
+  },
+  {
+   "Dataset": "ChicagoRidership",
+   "Comparison": "Improved Soft DT vs Soft DT",
+   "Metric": "R2",
+   "Mean difference": 0.3659091175678625,
+   "t": 9.755160199334455,
+   "p-value": 4.396525814071558e-06,
+   "Wins (of 10 folds)": 10,
+   "A better": true,
+   "Significant (p<0.05)": true,
+   "Holm-adjusted p": 2.637915488442935e-05,
+   "Significant after Holm": true
+  },
+  {
+   "Dataset": "ChicagoRidership",
+   "Comparison": "Improved Soft DT vs Soft DT (tuned alpha)",
+   "Metric": "MSE",
+   "Mean difference": -0.31379087499079733,
+   "t": -0.7719780148147163,
+   "p-value": 0.4599169627847071,
+   "Wins (of 10 folds)": 9,
+   "A better": true,
+   "Significant (p<0.05)": false,
+   "Holm-adjusted p": 1.0,
+   "Significant after Holm": false
+  },
+  {
+   "Dataset": "ChicagoRidership",
+   "Comparison": "Improved Soft DT vs Soft DT (tuned alpha)",
+   "Metric": "R2",
+   "Mean difference": 0.00737775884179287,
+   "t": 0.7877935177150734,
+   "p-value": 0.45106621198662783,
+   "Wins (of 10 folds)": 9,
+   "A better": true,
+   "Significant (p<0.05)": false,
+   "Holm-adjusted p": 1.0,
+   "Significant after Holm": false
+  }
+ ],
+ "required_table": [
+  {
+   "Dataset": "Adult",
+   "Method": "Original DT",
+   "Alpha": "NA",
+   "n": "NA",
+   "Evaluation metric": "Accuracy",
+   "Evaluation Value": 0.8087,
+   "Std over folds": 0.0088
+  },
+  {
+   "Dataset": "Adult",
+   "Method": "Original DT",
+   "Alpha": "NA",
+   "n": "NA",
+   "Evaluation metric": "AUC",
+   "Evaluation Value": 0.7395,
+   "Std over folds": 0.0102
+  },
+  {
+   "Dataset": "Adult",
+   "Method": "Soft DT",
+   "Alpha": "0.1",
+   "n": "100",
+   "Evaluation metric": "Accuracy",
+   "Evaluation Value": 0.7638,
+   "Std over folds": 0.0216
+  },
+  {
+   "Dataset": "Adult",
+   "Method": "Soft DT",
+   "Alpha": "0.1",
+   "n": "100",
+   "Evaluation metric": "AUC",
+   "Evaluation Value": 0.821,
+   "Std over folds": 0.015
+  },
+  {
+   "Dataset": "Adult",
+   "Method": "Soft DT (tuned alpha)",
+   "Alpha": "tuned (mode 0.02)",
+   "n": "100",
+   "Evaluation metric": "Accuracy",
+   "Evaluation Value": 0.8085,
+   "Std over folds": 0.0086
+  },
+  {
+   "Dataset": "Adult",
+   "Method": "Soft DT (tuned alpha)",
+   "Alpha": "tuned (mode 0.02)",
+   "n": "100",
+   "Evaluation metric": "AUC",
+   "Evaluation Value": 0.8405,
+   "Std over folds": 0.0052
+  },
+  {
+   "Dataset": "Adult",
+   "Method": "Improved Soft DT",
+   "Alpha": "NA (tau=tuned (mode 0.75), lambda=16)",
+   "n": "NA (exact)",
+   "Evaluation metric": "Accuracy",
+   "Evaluation Value": 0.8366,
+   "Std over folds": 0.0051
+  },
+  {
+   "Dataset": "Adult",
+   "Method": "Improved Soft DT",
+   "Alpha": "NA (tau=tuned (mode 0.75), lambda=16)",
+   "n": "NA (exact)",
+   "Evaluation metric": "AUC",
+   "Evaluation Value": 0.8906,
+   "Std over folds": 0.0064
+  },
+  {
+   "Dataset": "Caravan",
+   "Method": "Original DT",
+   "Alpha": "NA",
+   "n": "NA",
+   "Evaluation metric": "Accuracy",
+   "Evaluation Value": 0.8903,
+   "Std over folds": 0.0097
+  },
+  {
+   "Dataset": "Caravan",
+   "Method": "Original DT",
+   "Alpha": "NA",
+   "n": "NA",
+   "Evaluation metric": "AUC",
+   "Evaluation Value": 0.5478,
+   "Std over folds": 0.019
+  },
+  {
+   "Dataset": "Caravan",
+   "Method": "Soft DT",
+   "Alpha": "0.1",
+   "n": "100",
+   "Evaluation metric": "Accuracy",
+   "Evaluation Value": 0.858,
+   "Std over folds": 0.0252
+  },
+  {
+   "Dataset": "Caravan",
+   "Method": "Soft DT",
+   "Alpha": "0.1",
+   "n": "100",
+   "Evaluation metric": "AUC",
+   "Evaluation Value": 0.6534,
+   "Std over folds": 0.038
+  },
+  {
+   "Dataset": "Caravan",
+   "Method": "Soft DT (tuned alpha)",
+   "Alpha": "tuned (mode 0.05)",
+   "n": "100",
+   "Evaluation metric": "Accuracy",
+   "Evaluation Value": 0.8872,
+   "Std over folds": 0.014
+  },
+  {
+   "Dataset": "Caravan",
+   "Method": "Soft DT (tuned alpha)",
+   "Alpha": "tuned (mode 0.05)",
+   "n": "100",
+   "Evaluation metric": "AUC",
+   "Evaluation Value": 0.6489,
+   "Std over folds": 0.0368
+  },
+  {
+   "Dataset": "Caravan",
+   "Method": "Improved Soft DT",
+   "Alpha": "NA (tau=tuned (mode 1), lambda=tuned (mode 16))",
+   "n": "NA (exact)",
+   "Evaluation metric": "Accuracy",
+   "Evaluation Value": 0.9367,
+   "Std over folds": 0.003
+  },
+  {
+   "Dataset": "Caravan",
+   "Method": "Improved Soft DT",
+   "Alpha": "NA (tau=tuned (mode 1), lambda=tuned (mode 16))",
+   "n": "NA (exact)",
+   "Evaluation metric": "AUC",
+   "Evaluation Value": 0.6796,
+   "Std over folds": 0.0238
+  },
+  {
+   "Dataset": "Churn",
+   "Method": "Original DT",
+   "Alpha": "NA",
+   "n": "NA",
+   "Evaluation metric": "Accuracy",
+   "Evaluation Value": 0.9203,
+   "Std over folds": 0.011
+  },
+  {
+   "Dataset": "Churn",
+   "Method": "Original DT",
+   "Alpha": "NA",
+   "n": "NA",
+   "Evaluation metric": "AUC",
+   "Evaluation Value": 0.8423,
+   "Std over folds": 0.0191
+  },
+  {
+   "Dataset": "Churn",
+   "Method": "Soft DT",
+   "Alpha": "0.1",
+   "n": "100",
+   "Evaluation metric": "Accuracy",
+   "Evaluation Value": 0.9065,
+   "Std over folds": 0.0202
+  },
+  {
+   "Dataset": "Churn",
+   "Method": "Soft DT",
+   "Alpha": "0.1",
+   "n": "100",
+   "Evaluation metric": "AUC",
+   "Evaluation Value": 0.8536,
+   "Std over folds": 0.0257
+  },
+  {
+   "Dataset": "Churn",
+   "Method": "Soft DT (tuned alpha)",
+   "Alpha": "tuned (mode 0.05)",
+   "n": "100",
+   "Evaluation metric": "Accuracy",
+   "Evaluation Value": 0.9201,
+   "Std over folds": 0.0111
+  },
+  {
+   "Dataset": "Churn",
+   "Method": "Soft DT (tuned alpha)",
+   "Alpha": "tuned (mode 0.05)",
+   "n": "100",
+   "Evaluation metric": "AUC",
+   "Evaluation Value": 0.855,
+   "Std over folds": 0.0229
+  },
+  {
+   "Dataset": "Churn",
+   "Method": "Improved Soft DT",
+   "Alpha": "NA (tau=tuned (mode 0.3), lambda=16)",
+   "n": "NA (exact)",
+   "Evaluation metric": "Accuracy",
+   "Evaluation Value": 0.9386,
+   "Std over folds": 0.011
+  },
+  {
+   "Dataset": "Churn",
+   "Method": "Improved Soft DT",
+   "Alpha": "NA (tau=tuned (mode 0.3), lambda=16)",
+   "n": "NA (exact)",
+   "Evaluation metric": "AUC",
+   "Evaluation Value": 0.9085,
+   "Std over folds": 0.0174
+  },
+  {
+   "Dataset": "Cells",
+   "Method": "Original DT",
+   "Alpha": "NA",
+   "n": "NA",
+   "Evaluation metric": "Accuracy",
+   "Evaluation Value": 0.7469,
+   "Std over folds": 0.0191
+  },
+  {
+   "Dataset": "Cells",
+   "Method": "Original DT",
+   "Alpha": "NA",
+   "n": "NA",
+   "Evaluation metric": "AUC",
+   "Evaluation Value": 0.7247,
+   "Std over folds": 0.0199
+  },
+  {
+   "Dataset": "Cells",
+   "Method": "Soft DT",
+   "Alpha": "0.1",
+   "n": "100",
+   "Evaluation metric": "Accuracy",
+   "Evaluation Value": 0.6248,
+   "Std over folds": 0.0911
+  },
+  {
+   "Dataset": "Cells",
+   "Method": "Soft DT",
+   "Alpha": "0.1",
+   "n": "100",
+   "Evaluation metric": "AUC",
+   "Evaluation Value": 0.6251,
+   "Std over folds": 0.0644
+  },
+  {
+   "Dataset": "Cells",
+   "Method": "Soft DT (tuned alpha)",
+   "Alpha": "tuned (mode 0.01)",
+   "n": "100",
+   "Evaluation metric": "Accuracy",
+   "Evaluation Value": 0.7469,
+   "Std over folds": 0.0191
+  },
+  {
+   "Dataset": "Cells",
+   "Method": "Soft DT (tuned alpha)",
+   "Alpha": "tuned (mode 0.01)",
+   "n": "100",
+   "Evaluation metric": "AUC",
+   "Evaluation Value": 0.6897,
+   "Std over folds": 0.0283
+  },
+  {
+   "Dataset": "Cells",
+   "Method": "Improved Soft DT",
+   "Alpha": "NA (tau=tuned (mode 0.02), lambda=tuned (mode 4))",
+   "n": "NA (exact)",
+   "Evaluation metric": "Accuracy",
+   "Evaluation Value": 0.765,
+   "Std over folds": 0.0209
+  },
+  {
+   "Dataset": "Cells",
+   "Method": "Improved Soft DT",
+   "Alpha": "NA (tau=tuned (mode 0.02), lambda=tuned (mode 4))",
+   "n": "NA (exact)",
+   "Evaluation metric": "AUC",
+   "Evaluation Value": 0.8218,
+   "Std over folds": 0.0262
+  },
+  {
+   "Dataset": "WineQuality-7cls",
+   "Method": "Original DT",
+   "Alpha": "NA",
+   "n": "NA",
+   "Evaluation metric": "Accuracy",
+   "Evaluation Value": 0.5984,
+   "Std over folds": 0.0192
+  },
+  {
+   "Dataset": "WineQuality-7cls",
+   "Method": "Original DT",
+   "Alpha": "NA",
+   "n": "NA",
+   "Evaluation metric": "AUC",
+   "Evaluation Value": 0.6374,
+   "Std over folds": 0.0121
+  },
+  {
+   "Dataset": "WineQuality-7cls",
+   "Method": "Soft DT",
+   "Alpha": "0.1",
+   "n": "100",
+   "Evaluation metric": "Accuracy",
+   "Evaluation Value": 0.5704,
+   "Std over folds": 0.0234
+  },
+  {
+   "Dataset": "WineQuality-7cls",
+   "Method": "Soft DT",
+   "Alpha": "0.1",
+   "n": "100",
+   "Evaluation metric": "AUC",
+   "Evaluation Value": 0.704,
+   "Std over folds": 0.0258
+  },
+  {
+   "Dataset": "WineQuality-7cls",
+   "Method": "Soft DT (tuned alpha)",
+   "Alpha": "tuned (mode 0.05)",
+   "n": "100",
+   "Evaluation metric": "Accuracy",
+   "Evaluation Value": 0.5961,
+   "Std over folds": 0.0209
+  },
+  {
+   "Dataset": "WineQuality-7cls",
+   "Method": "Soft DT (tuned alpha)",
+   "Alpha": "tuned (mode 0.05)",
+   "n": "100",
+   "Evaluation metric": "AUC",
+   "Evaluation Value": 0.7074,
+   "Std over folds": 0.023
+  },
+  {
+   "Dataset": "WineQuality-7cls",
+   "Method": "Improved Soft DT",
+   "Alpha": "NA (tau=tuned (mode 0.05), lambda=tuned (mode 1))",
+   "n": "NA (exact)",
+   "Evaluation metric": "Accuracy",
+   "Evaluation Value": 0.5798,
+   "Std over folds": 0.0268
+  },
+  {
+   "Dataset": "WineQuality-7cls",
+   "Method": "Improved Soft DT",
+   "Alpha": "NA (tau=tuned (mode 0.05), lambda=tuned (mode 1))",
+   "n": "NA (exact)",
+   "Evaluation metric": "AUC",
+   "Evaluation Value": 0.7213,
+   "Std over folds": 0.0607
+  },
+  {
+   "Dataset": "Digits-10cls",
+   "Method": "Original DT",
+   "Alpha": "NA",
+   "n": "NA",
+   "Evaluation metric": "Accuracy",
+   "Evaluation Value": 0.8531,
+   "Std over folds": 0.0176
+  },
+  {
+   "Dataset": "Digits-10cls",
+   "Method": "Original DT",
+   "Alpha": "NA",
+   "n": "NA",
+   "Evaluation metric": "AUC",
+   "Evaluation Value": 0.9183,
+   "Std over folds": 0.0098
+  },
+  {
+   "Dataset": "Digits-10cls",
+   "Method": "Soft DT",
+   "Alpha": "0.1",
+   "n": "100",
+   "Evaluation metric": "Accuracy",
+   "Evaluation Value": 0.8525,
+   "Std over folds": 0.0175
+  },
+  {
+   "Dataset": "Digits-10cls",
+   "Method": "Soft DT",
+   "Alpha": "0.1",
+   "n": "100",
+   "Evaluation metric": "AUC",
+   "Evaluation Value": 0.975,
+   "Std over folds": 0.0042
+  },
+  {
+   "Dataset": "Digits-10cls",
+   "Method": "Soft DT (tuned alpha)",
+   "Alpha": "tuned (mode 0.1)",
+   "n": "100",
+   "Evaluation metric": "Accuracy",
+   "Evaluation Value": 0.8525,
+   "Std over folds": 0.017
+  },
+  {
+   "Dataset": "Digits-10cls",
+   "Method": "Soft DT (tuned alpha)",
+   "Alpha": "tuned (mode 0.1)",
+   "n": "100",
+   "Evaluation metric": "AUC",
+   "Evaluation Value": 0.9744,
+   "Std over folds": 0.0041
+  },
+  {
+   "Dataset": "Digits-10cls",
+   "Method": "Improved Soft DT",
+   "Alpha": "NA (tau=tuned (mode 0.75), lambda=tuned (mode 16))",
+   "n": "NA (exact)",
+   "Evaluation metric": "Accuracy",
+   "Evaluation Value": 0.889,
+   "Std over folds": 0.0159
+  },
+  {
+   "Dataset": "Digits-10cls",
+   "Method": "Improved Soft DT",
+   "Alpha": "NA (tau=tuned (mode 0.75), lambda=tuned (mode 16))",
+   "n": "NA (exact)",
+   "Evaluation metric": "AUC",
+   "Evaluation Value": 0.9899,
+   "Std over folds": 0.0028
+  },
+  {
+   "Dataset": "WineQuality-reg",
+   "Method": "Original DT",
+   "Alpha": "NA",
+   "n": "NA",
+   "Evaluation metric": "MSE",
+   "Evaluation Value": 0.7148,
+   "Std over folds": 0.0521
+  },
+  {
+   "Dataset": "WineQuality-reg",
+   "Method": "Original DT",
+   "Alpha": "NA",
+   "n": "NA",
+   "Evaluation metric": "MAE",
+   "Evaluation Value": 0.4892,
+   "Std over folds": 0.0212
+  },
+  {
+   "Dataset": "WineQuality-reg",
+   "Method": "Original DT",
+   "Alpha": "NA",
+   "n": "NA",
+   "Evaluation metric": "R2",
+   "Evaluation Value": 0.088,
+   "Std over folds": 0.0471
+  },
+  {
+   "Dataset": "WineQuality-reg",
+   "Method": "Soft DT",
+   "Alpha": "0.1",
+   "n": "100",
+   "Evaluation metric": "MSE",
+   "Evaluation Value": 0.539,
+   "Std over folds": 0.0364
+  },
+  {
+   "Dataset": "WineQuality-reg",
+   "Method": "Soft DT",
+   "Alpha": "0.1",
+   "n": "100",
+   "Evaluation metric": "MAE",
+   "Evaluation Value": 0.5705,
+   "Std over folds": 0.0195
+  },
+  {
+   "Dataset": "WineQuality-reg",
+   "Method": "Soft DT",
+   "Alpha": "0.1",
+   "n": "100",
+   "Evaluation metric": "R2",
+   "Evaluation Value": 0.3116,
+   "Std over folds": 0.043
+  },
+  {
+   "Dataset": "WineQuality-reg",
+   "Method": "Soft DT (tuned alpha)",
+   "Alpha": "tuned (mode 0.05)",
+   "n": "100",
+   "Evaluation metric": "MSE",
+   "Evaluation Value": 0.5284,
+   "Std over folds": 0.0349
+  },
+  {
+   "Dataset": "WineQuality-reg",
+   "Method": "Soft DT (tuned alpha)",
+   "Alpha": "tuned (mode 0.05)",
+   "n": "100",
+   "Evaluation metric": "MAE",
+   "Evaluation Value": 0.5497,
+   "Std over folds": 0.0203
+  },
+  {
+   "Dataset": "WineQuality-reg",
+   "Method": "Soft DT (tuned alpha)",
+   "Alpha": "tuned (mode 0.05)",
+   "n": "100",
+   "Evaluation metric": "R2",
+   "Evaluation Value": 0.3255,
+   "Std over folds": 0.0355
+  },
+  {
+   "Dataset": "WineQuality-reg",
+   "Method": "Improved Soft DT",
+   "Alpha": "NA (tau=tuned (mode 0.5), lambda=tuned (mode 4))",
+   "n": "NA (exact)",
+   "Evaluation metric": "MSE",
+   "Evaluation Value": 0.525,
+   "Std over folds": 0.0326
+  },
+  {
+   "Dataset": "WineQuality-reg",
+   "Method": "Improved Soft DT",
+   "Alpha": "NA (tau=tuned (mode 0.5), lambda=tuned (mode 4))",
+   "n": "NA (exact)",
+   "Evaluation metric": "MAE",
+   "Evaluation Value": 0.5668,
+   "Std over folds": 0.016
+  },
+  {
+   "Dataset": "WineQuality-reg",
+   "Method": "Improved Soft DT",
+   "Alpha": "NA (tau=tuned (mode 0.5), lambda=tuned (mode 4))",
+   "n": "NA (exact)",
+   "Evaluation metric": "R2",
+   "Evaluation Value": 0.3299,
+   "Std over folds": 0.0266
+  },
+  {
+   "Dataset": "AmesHousing",
+   "Method": "Original DT",
+   "Alpha": "NA",
+   "n": "NA",
+   "Evaluation metric": "MSE",
+   "Evaluation Value": 0.0466,
+   "Std over folds": 0.0054
+  },
+  {
+   "Dataset": "AmesHousing",
+   "Method": "Original DT",
+   "Alpha": "NA",
+   "n": "NA",
+   "Evaluation metric": "MAE",
+   "Evaluation Value": 0.1467,
+   "Std over folds": 0.0052
+  },
+  {
+   "Dataset": "AmesHousing",
+   "Method": "Original DT",
+   "Alpha": "NA",
+   "n": "NA",
+   "Evaluation metric": "R2",
+   "Evaluation Value": 0.7174,
+   "Std over folds": 0.0349
+  },
+  {
+   "Dataset": "AmesHousing",
+   "Method": "Soft DT",
+   "Alpha": "0.1",
+   "n": "100",
+   "Evaluation metric": "MSE",
+   "Evaluation Value": 0.0334,
+   "Std over folds": 0.0062
+  },
+  {
+   "Dataset": "AmesHousing",
+   "Method": "Soft DT",
+   "Alpha": "0.1",
+   "n": "100",
+   "Evaluation metric": "MAE",
+   "Evaluation Value": 0.1273,
+   "Std over folds": 0.0068
+  },
+  {
+   "Dataset": "AmesHousing",
+   "Method": "Soft DT",
+   "Alpha": "0.1",
+   "n": "100",
+   "Evaluation metric": "R2",
+   "Evaluation Value": 0.7988,
+   "Std over folds": 0.0298
+  },
+  {
+   "Dataset": "AmesHousing",
+   "Method": "Soft DT (tuned alpha)",
+   "Alpha": "tuned (mode 0.1)",
+   "n": "100",
+   "Evaluation metric": "MSE",
+   "Evaluation Value": 0.0335,
+   "Std over folds": 0.0063
+  },
+  {
+   "Dataset": "AmesHousing",
+   "Method": "Soft DT (tuned alpha)",
+   "Alpha": "tuned (mode 0.1)",
+   "n": "100",
+   "Evaluation metric": "MAE",
+   "Evaluation Value": 0.1274,
+   "Std over folds": 0.0068
+  },
+  {
+   "Dataset": "AmesHousing",
+   "Method": "Soft DT (tuned alpha)",
+   "Alpha": "tuned (mode 0.1)",
+   "n": "100",
+   "Evaluation metric": "R2",
+   "Evaluation Value": 0.7983,
+   "Std over folds": 0.0302
+  },
+  {
+   "Dataset": "AmesHousing",
+   "Method": "Improved Soft DT",
+   "Alpha": "NA (tau=0.5, lambda=tuned (mode 16))",
+   "n": "NA (exact)",
+   "Evaluation metric": "MSE",
+   "Evaluation Value": 0.0284,
+   "Std over folds": 0.0056
+  },
+  {
+   "Dataset": "AmesHousing",
+   "Method": "Improved Soft DT",
+   "Alpha": "NA (tau=0.5, lambda=tuned (mode 16))",
+   "n": "NA (exact)",
+   "Evaluation metric": "MAE",
+   "Evaluation Value": 0.1139,
+   "Std over folds": 0.0053
+  },
+  {
+   "Dataset": "AmesHousing",
+   "Method": "Improved Soft DT",
+   "Alpha": "NA (tau=0.5, lambda=tuned (mode 16))",
+   "n": "NA (exact)",
+   "Evaluation metric": "R2",
+   "Evaluation Value": 0.829,
+   "Std over folds": 0.0256
+  },
+  {
+   "Dataset": "CommunitiesCrime",
+   "Method": "Original DT",
+   "Alpha": "NA",
+   "n": "NA",
+   "Evaluation metric": "MSE",
+   "Evaluation Value": 303162.9142,
+   "Std over folds": 32839.7366
+  },
+  {
+   "Dataset": "CommunitiesCrime",
+   "Method": "Original DT",
+   "Alpha": "NA",
+   "n": "NA",
+   "Evaluation metric": "MAE",
+   "Evaluation Value": 349.1803,
+   "Std over folds": 13.391
+  },
+  {
+   "Dataset": "CommunitiesCrime",
+   "Method": "Original DT",
+   "Alpha": "NA",
+   "n": "NA",
+   "Evaluation metric": "R2",
+   "Evaluation Value": 0.1965,
+   "Std over folds": 0.0672
+  },
+  {
+   "Dataset": "CommunitiesCrime",
+   "Method": "Soft DT",
+   "Alpha": "0.1",
+   "n": "100",
+   "Evaluation metric": "MSE",
+   "Evaluation Value": 265402.8301,
+   "Std over folds": 36830.0931
+  },
+  {
+   "Dataset": "CommunitiesCrime",
+   "Method": "Soft DT",
+   "Alpha": "0.1",
+   "n": "100",
+   "Evaluation metric": "MAE",
+   "Evaluation Value": 413.5781,
+   "Std over folds": 47.6142
+  },
+  {
+   "Dataset": "CommunitiesCrime",
+   "Method": "Soft DT",
+   "Alpha": "0.1",
+   "n": "100",
+   "Evaluation metric": "R2",
+   "Evaluation Value": 0.2917,
+   "Std over folds": 0.124
+  },
+  {
+   "Dataset": "CommunitiesCrime",
+   "Method": "Soft DT (tuned alpha)",
+   "Alpha": "tuned (mode 0.05)",
+   "n": "100",
+   "Evaluation metric": "MSE",
+   "Evaluation Value": 246238.4819,
+   "Std over folds": 18720.4221
+  },
+  {
+   "Dataset": "CommunitiesCrime",
+   "Method": "Soft DT (tuned alpha)",
+   "Alpha": "tuned (mode 0.05)",
+   "n": "100",
+   "Evaluation metric": "MAE",
+   "Evaluation Value": 356.3502,
+   "Std over folds": 20.6226
+  },
+  {
+   "Dataset": "CommunitiesCrime",
+   "Method": "Soft DT (tuned alpha)",
+   "Alpha": "tuned (mode 0.05)",
+   "n": "100",
+   "Evaluation metric": "R2",
+   "Evaluation Value": 0.3457,
+   "Std over folds": 0.0521
+  },
+  {
+   "Dataset": "CommunitiesCrime",
+   "Method": "Improved Soft DT",
+   "Alpha": "NA (tau=tuned (mode 0.3), lambda=tuned (mode 16))",
+   "n": "NA (exact)",
+   "Evaluation metric": "MSE",
+   "Evaluation Value": 183631.065,
+   "Std over folds": 10251.5446
+  },
+  {
+   "Dataset": "CommunitiesCrime",
+   "Method": "Improved Soft DT",
+   "Alpha": "NA (tau=tuned (mode 0.3), lambda=tuned (mode 16))",
+   "n": "NA (exact)",
+   "Evaluation metric": "MAE",
+   "Evaluation Value": 302.3512,
+   "Std over folds": 13.2943
+  },
+  {
+   "Dataset": "CommunitiesCrime",
+   "Method": "Improved Soft DT",
+   "Alpha": "NA (tau=tuned (mode 0.3), lambda=tuned (mode 16))",
+   "n": "NA (exact)",
+   "Evaluation metric": "R2",
+   "Evaluation Value": 0.5111,
+   "Std over folds": 0.0429
+  },
+  {
+   "Dataset": "Deliveries",
+   "Method": "Original DT",
+   "Alpha": "NA",
+   "n": "NA",
+   "Evaluation metric": "MSE",
+   "Evaluation Value": 9.7231,
+   "Std over folds": 0.7244
+  },
+  {
+   "Dataset": "Deliveries",
+   "Method": "Original DT",
+   "Alpha": "NA",
+   "n": "NA",
+   "Evaluation metric": "MAE",
+   "Evaluation Value": 2.194,
+   "Std over folds": 0.0518
+  },
+  {
+   "Dataset": "Deliveries",
+   "Method": "Original DT",
+   "Alpha": "NA",
+   "n": "NA",
+   "Evaluation metric": "R2",
+   "Evaluation Value": 0.7948,
+   "Std over folds": 0.0136
+  },
+  {
+   "Dataset": "Deliveries",
+   "Method": "Soft DT",
+   "Alpha": "0.1",
+   "n": "100",
+   "Evaluation metric": "MSE",
+   "Evaluation Value": 8.7288,
+   "Std over folds": 0.5737
+  },
+  {
+   "Dataset": "Deliveries",
+   "Method": "Soft DT",
+   "Alpha": "0.1",
+   "n": "100",
+   "Evaluation metric": "MAE",
+   "Evaluation Value": 2.2905,
+   "Std over folds": 0.0824
+  },
+  {
+   "Dataset": "Deliveries",
+   "Method": "Soft DT",
+   "Alpha": "0.1",
+   "n": "100",
+   "Evaluation metric": "R2",
+   "Evaluation Value": 0.8157,
+   "Std over folds": 0.0106
+  },
+  {
+   "Dataset": "Deliveries",
+   "Method": "Soft DT (tuned alpha)",
+   "Alpha": "0.05",
+   "n": "100",
+   "Evaluation metric": "MSE",
+   "Evaluation Value": 7.1638,
+   "Std over folds": 0.4595
+  },
+  {
+   "Dataset": "Deliveries",
+   "Method": "Soft DT (tuned alpha)",
+   "Alpha": "0.05",
+   "n": "100",
+   "Evaluation metric": "MAE",
+   "Evaluation Value": 1.9573,
+   "Std over folds": 0.0497
+  },
+  {
+   "Dataset": "Deliveries",
+   "Method": "Soft DT (tuned alpha)",
+   "Alpha": "0.05",
+   "n": "100",
+   "Evaluation metric": "R2",
+   "Evaluation Value": 0.8488,
+   "Std over folds": 0.0084
+  },
+  {
+   "Dataset": "Deliveries",
+   "Method": "Improved Soft DT",
+   "Alpha": "NA (tau=0.5, lambda=16)",
+   "n": "NA (exact)",
+   "Evaluation metric": "MSE",
+   "Evaluation Value": 5.9336,
+   "Std over folds": 0.378
+  },
+  {
+   "Dataset": "Deliveries",
+   "Method": "Improved Soft DT",
+   "Alpha": "NA (tau=0.5, lambda=16)",
+   "n": "NA (exact)",
+   "Evaluation metric": "MAE",
+   "Evaluation Value": 1.7347,
+   "Std over folds": 0.0465
+  },
+  {
+   "Dataset": "Deliveries",
+   "Method": "Improved Soft DT",
+   "Alpha": "NA (tau=0.5, lambda=16)",
+   "n": "NA (exact)",
+   "Evaluation metric": "R2",
+   "Evaluation Value": 0.8747,
+   "Std over folds": 0.0079
+  },
+  {
+   "Dataset": "SaratogaHouses",
+   "Method": "Original DT",
+   "Alpha": "NA",
+   "n": "NA",
+   "Evaluation metric": "MSE",
+   "Evaluation Value": 0.1366,
+   "Std over folds": 0.0224
+  },
+  {
+   "Dataset": "SaratogaHouses",
+   "Method": "Original DT",
+   "Alpha": "NA",
+   "n": "NA",
+   "Evaluation metric": "MAE",
+   "Evaluation Value": 0.249,
+   "Std over folds": 0.0079
+  },
+  {
+   "Dataset": "SaratogaHouses",
+   "Method": "Original DT",
+   "Alpha": "NA",
+   "n": "NA",
+   "Evaluation metric": "R2",
+   "Evaluation Value": 0.3235,
+   "Std over folds": 0.1261
+  },
+  {
+   "Dataset": "SaratogaHouses",
+   "Method": "Soft DT",
+   "Alpha": "0.1",
+   "n": "100",
+   "Evaluation metric": "MSE",
+   "Evaluation Value": 0.0958,
+   "Std over folds": 0.0223
+  },
+  {
+   "Dataset": "SaratogaHouses",
+   "Method": "Soft DT",
+   "Alpha": "0.1",
+   "n": "100",
+   "Evaluation metric": "MAE",
+   "Evaluation Value": 0.216,
+   "Std over folds": 0.0134
+  },
+  {
+   "Dataset": "SaratogaHouses",
+   "Method": "Soft DT",
+   "Alpha": "0.1",
+   "n": "100",
+   "Evaluation metric": "R2",
+   "Evaluation Value": 0.5343,
+   "Std over folds": 0.0653
+  },
+  {
+   "Dataset": "SaratogaHouses",
+   "Method": "Soft DT (tuned alpha)",
+   "Alpha": "tuned (mode 0.1)",
+   "n": "100",
+   "Evaluation metric": "MSE",
+   "Evaluation Value": 0.0975,
+   "Std over folds": 0.021
+  },
+  {
+   "Dataset": "SaratogaHouses",
+   "Method": "Soft DT (tuned alpha)",
+   "Alpha": "tuned (mode 0.1)",
+   "n": "100",
+   "Evaluation metric": "MAE",
+   "Evaluation Value": 0.218,
+   "Std over folds": 0.0121
+  },
+  {
+   "Dataset": "SaratogaHouses",
+   "Method": "Soft DT (tuned alpha)",
+   "Alpha": "tuned (mode 0.1)",
+   "n": "100",
+   "Evaluation metric": "R2",
+   "Evaluation Value": 0.5252,
+   "Std over folds": 0.0624
+  },
+  {
+   "Dataset": "SaratogaHouses",
+   "Method": "Improved Soft DT",
+   "Alpha": "NA (tau=tuned (mode 0.5), lambda=16)",
+   "n": "NA (exact)",
+   "Evaluation metric": "MSE",
+   "Evaluation Value": 0.1014,
+   "Std over folds": 0.0242
+  },
+  {
+   "Dataset": "SaratogaHouses",
+   "Method": "Improved Soft DT",
+   "Alpha": "NA (tau=tuned (mode 0.5), lambda=16)",
+   "n": "NA (exact)",
+   "Evaluation metric": "MAE",
+   "Evaluation Value": 0.2246,
+   "Std over folds": 0.0182
+  },
+  {
+   "Dataset": "SaratogaHouses",
+   "Method": "Improved Soft DT",
+   "Alpha": "NA (tau=tuned (mode 0.5), lambda=16)",
+   "n": "NA (exact)",
+   "Evaluation metric": "R2",
+   "Evaluation Value": 0.5082,
+   "Std over folds": 0.0657
+  },
+  {
+   "Dataset": "ChicagoRidership",
+   "Method": "Original DT",
+   "Alpha": "NA",
+   "n": "NA",
+   "Evaluation metric": "MSE",
+   "Evaluation Value": 6.3804,
+   "Std over folds": 1.3808
+  },
+  {
+   "Dataset": "ChicagoRidership",
+   "Method": "Original DT",
+   "Alpha": "NA",
+   "n": "NA",
+   "Evaluation metric": "MAE",
+   "Evaluation Value": 1.1708,
+   "Std over folds": 0.0989
+  },
+  {
+   "Dataset": "ChicagoRidership",
+   "Method": "Original DT",
+   "Alpha": "NA",
+   "n": "NA",
+   "Evaluation metric": "R2",
+   "Evaluation Value": 0.852,
+   "Std over folds": 0.0303
+  },
+  {
+   "Dataset": "ChicagoRidership",
+   "Method": "Soft DT",
+   "Alpha": "0.1",
+   "n": "100",
+   "Evaluation metric": "MSE",
+   "Evaluation Value": 21.4706,
+   "Std over folds": 1.6413
+  },
+  {
+   "Dataset": "ChicagoRidership",
+   "Method": "Soft DT",
+   "Alpha": "0.1",
+   "n": "100",
+   "Evaluation metric": "MAE",
+   "Evaluation Value": 4.0143,
+   "Std over folds": 0.1721
+  },
+  {
+   "Dataset": "ChicagoRidership",
+   "Method": "Soft DT",
+   "Alpha": "0.1",
+   "n": "100",
+   "Evaluation metric": "R2",
+   "Evaluation Value": 0.5001,
+   "Std over folds": 0.0464
+  },
+  {
+   "Dataset": "ChicagoRidership",
+   "Method": "Soft DT (tuned alpha)",
+   "Alpha": "0.01",
+   "n": "100",
+   "Evaluation metric": "MSE",
+   "Evaluation Value": 6.0941,
+   "Std over folds": 1.2286
+  },
+  {
+   "Dataset": "ChicagoRidership",
+   "Method": "Soft DT (tuned alpha)",
+   "Alpha": "0.01",
+   "n": "100",
+   "Evaluation metric": "MAE",
+   "Evaluation Value": 1.3042,
+   "Std over folds": 0.077
+  },
+  {
+   "Dataset": "ChicagoRidership",
+   "Method": "Soft DT (tuned alpha)",
+   "Alpha": "0.01",
+   "n": "100",
+   "Evaluation metric": "R2",
+   "Evaluation Value": 0.8586,
+   "Std over folds": 0.0268
+  },
+  {
+   "Dataset": "ChicagoRidership",
+   "Method": "Improved Soft DT",
+   "Alpha": "NA (tau=0.02, lambda=tuned (mode 1))",
+   "n": "NA (exact)",
+   "Evaluation metric": "MSE",
+   "Evaluation Value": 5.7803,
+   "Std over folds": 1.0933
+  },
+  {
+   "Dataset": "ChicagoRidership",
+   "Method": "Improved Soft DT",
+   "Alpha": "NA (tau=0.02, lambda=tuned (mode 1))",
+   "n": "NA (exact)",
+   "Evaluation metric": "MAE",
+   "Evaluation Value": 1.2468,
+   "Std over folds": 0.0914
+  },
+  {
+   "Dataset": "ChicagoRidership",
+   "Method": "Improved Soft DT",
+   "Alpha": "NA (tau=0.02, lambda=tuned (mode 1))",
+   "n": "NA (exact)",
+   "Evaluation metric": "R2",
+   "Evaluation Value": 0.866,
+   "Std over folds": 0.0227
+  }
+ ],
+ "clf_info": {
+  "Adult": {
+   "n": 10000,
+   "p_raw": 14,
+   "classes": 2,
+   "minority_share": 0.2393
+  },
+  "Caravan": {
+   "n": 5822,
+   "p_raw": 85,
+   "classes": 2,
+   "minority_share": 0.05977327378907592
+  },
+  "Churn": {
+   "n": 5000,
+   "p_raw": 19,
+   "classes": 2,
+   "minority_share": 0.1414
+  },
+  "Cells": {
+   "n": 2019,
+   "p_raw": 56,
+   "classes": 2,
+   "minority_share": 0.35611688954928183
+  },
+  "WineQuality-7cls": {
+   "n": 4898,
+   "p_raw": 11,
+   "classes": 7,
+   "minority_share": 0.0010208248264597796
+  },
+  "Digits-10cls": {
+   "n": 1797,
+   "p_raw": 64,
+   "classes": 10,
+   "minority_share": 0.09682804674457429
+  }
+ },
+ "reg_info": {
+  "WineQuality-reg": {
+   "n": 4898,
+   "p_raw": 11
+  },
+  "AmesHousing": {
+   "n": 2930,
+   "p_raw": 73
+  },
+  "CommunitiesCrime": {
+   "n": 1994,
+   "p_raw": 124
+  },
+  "Deliveries": {
+   "n": 10012,
+   "p_raw": 30
+  },
+  "SaratogaHouses": {
+   "n": 1728,
+   "p_raw": 15
+  },
+  "ChicagoRidership": {
+   "n": 5698,
+   "p_raw": 52
+  }
+ },
+ "clf_alpha_curve": {
+  "Adult|0": {
+   "Accuracy": 0.8086500000000001,
+   "AUC": 0.7395377530562421
+  },
+  "Adult|0.01": {
+   "Accuracy": 0.8086500000000001,
+   "AUC": 0.8337382427423851
+  },
+  "Adult|0.02": {
+   "Accuracy": 0.8086500000000001,
+   "AUC": 0.8379899196403823
+  },
+  "Adult|0.05": {
+   "Accuracy": 0.80915,
+   "AUC": 0.841402861807032
+  },
+  "Adult|0.1": {
+   "Accuracy": 0.761,
+   "AUC": 0.8207581338800376
+  },
+  "Adult|0.15": {
+   "Accuracy": 0.6093,
+   "AUC": 0.76865005374115
+  },
+  "Adult|0.2": {
+   "Accuracy": 0.4088,
+   "AUC": 0.7140672133637418
+  },
+  "Adult|0.3": {
+   "Accuracy": 0.24425,
+   "AUC": 0.6285482960944972
+  },
+  "Adult|0.4": {
+   "Accuracy": 0.2394,
+   "AUC": 0.587839489033536
+  },
+  "Adult|0.5": {
+   "Accuracy": 0.23929999999999998,
+   "AUC": 0.4946183809592748
+  },
+  "Caravan|0": {
+   "Accuracy": 0.8903301476335855,
+   "AUC": 0.5477523287021389
+  },
+  "Caravan|0.01": {
+   "Accuracy": 0.8895575417016947,
+   "AUC": 0.6460355626136245
+  },
+  "Caravan|0.02": {
+   "Accuracy": 0.8892137516039114,
+   "AUC": 0.6470482853107946
+  },
+  "Caravan|0.05": {
+   "Accuracy": 0.8905022639116262,
+   "AUC": 0.6533255902318318
+  },
+  "Caravan|0.1": {
+   "Accuracy": 0.8564907894930902,
+   "AUC": 0.6588075003829501
+  },
+  "Caravan|0.15": {
+   "Accuracy": 0.7783373154580181,
+   "AUC": 0.6544952129379702
+  },
+  "Caravan|0.2": {
+   "Accuracy": 0.6872065395336489,
+   "AUC": 0.6335998875492937
+  },
+  "Caravan|0.3": {
+   "Accuracy": 0.5709233367255135,
+   "AUC": 0.6197687347976848
+  },
+  "Caravan|0.4": {
+   "Accuracy": 0.48523229060661033,
+   "AUC": 0.5740340844167369
+  },
+  "Caravan|0.5": {
+   "Accuracy": 0.44599413005324245,
+   "AUC": 0.47834564712120126
+  },
+  "Churn|0": {
+   "Accuracy": 0.9203000000000001,
+   "AUC": 0.842250826999847
+  },
+  "Churn|0.01": {
+   "Accuracy": 0.9203000000000001,
+   "AUC": 0.851188910506038
+  },
+  "Churn|0.02": {
+   "Accuracy": 0.9203000000000001,
+   "AUC": 0.8575424247969401
+  },
+  "Churn|0.05": {
+   "Accuracy": 0.9229,
+   "AUC": 0.8559501890110122
+  },
+  "Churn|0.1": {
+   "Accuracy": 0.9055,
+   "AUC": 0.854015317524324
+  },
+  "Churn|0.15": {
+   "Accuracy": 0.792,
+   "AUC": 0.8227706290280313
+  },
+  "Churn|0.2": {
+   "Accuracy": 0.6254,
+   "AUC": 0.743453494709472
+  },
+  "Churn|0.3": {
+   "Accuracy": 0.3435,
+   "AUC": 0.5784847406677276
+  },
+  "Churn|0.4": {
+   "Accuracy": 0.22810000000000002,
+   "AUC": 0.521572781435329
+  },
+  "Churn|0.5": {
+   "Accuracy": 0.1973,
+   "AUC": 0.5008726043808888
+  },
+  "Cells|0": {
+   "Accuracy": 0.7469001056433187,
+   "AUC": 0.724677059052059
+  },
+  "Cells|0.01": {
+   "Accuracy": 0.7469001056433187,
+   "AUC": 0.6914965296455681
+  },
+  "Cells|0.02": {
+   "Accuracy": 0.7469001056433187,
+   "AUC": 0.6864479764359572
+  },
+  "Cells|0.05": {
+   "Accuracy": 0.7446717686657003,
+   "AUC": 0.6820436894835933
+  },
+  "Cells|0.1": {
+   "Accuracy": 0.6230486696312311,
+   "AUC": 0.6206278763971071
+  },
+  "Cells|0.15": {
+   "Accuracy": 0.4724743876372749,
+   "AUC": 0.4976765902366863
+  },
+  "Cells|0.2": {
+   "Accuracy": 0.3952233250620347,
+   "AUC": 0.38881146897973823
+  },
+  "Cells|0.3": {
+   "Accuracy": 0.3655117558902292,
+   "AUC": 0.31926191463451076
+  },
+  "Cells|0.4": {
+   "Accuracy": 0.3934881949733435,
+   "AUC": 0.3525766634540673
+  },
+  "Cells|0.5": {
+   "Accuracy": 0.4524316389455323,
+   "AUC": 0.5092133053911899
+  },
+  "WineQuality-7cls|0": {
+   "Accuracy": 0.5984005961935336,
+   "AUC": 0.6373727344580623
+  },
+  "WineQuality-7cls|0.01": {
+   "Accuracy": 0.5984005961935336,
+   "AUC": 0.6934060436826495
+  },
+  "WineQuality-7cls|0.02": {
+   "Accuracy": 0.5984005961935336,
+   "AUC": 0.697143924088288
+  },
+  "WineQuality-7cls|0.05": {
+   "Accuracy": 0.597890392111901,
+   "AUC": 0.7050155842089251
+  },
+  "WineQuality-7cls|0.1": {
+   "Accuracy": 0.5756373642408955,
+   "AUC": 0.7101107429954963
+  },
+  "WineQuality-7cls|0.15": {
+   "Accuracy": 0.521638073002439,
+   "AUC": 0.689821971071203
+  },
+  "WineQuality-7cls|0.2": {
+   "Accuracy": 0.48366513101665587,
+   "AUC": 0.6799077727359206
+  },
+  "WineQuality-7cls|0.3": {
+   "Accuracy": 0.4376256488295011,
+   "AUC": 0.6356796293878302
+  },
+  "WineQuality-7cls|0.4": {
+   "Accuracy": 0.42895270058993973,
+   "AUC": 0.5579632515264877
+  },
+  "WineQuality-7cls|0.5": {
+   "Accuracy": 0.41149204727856414,
+   "AUC": 0.49896117932136874
+  },
+  "Digits-10cls|0": {
+   "Accuracy": 0.8530849582172702,
+   "AUC": 0.9182764451901392
+  },
+  "Digits-10cls|0.01": {
+   "Accuracy": 0.8530849582172702,
+   "AUC": 0.96442694134166
+  },
+  "Digits-10cls|0.02": {
+   "Accuracy": 0.8530849582172702,
+   "AUC": 0.9673253158086951
+  },
+  "Digits-10cls|0.05": {
+   "Accuracy": 0.8530849582172702,
+   "AUC": 0.9725044563664955
+  },
+  "Digits-10cls|0.1": {
+   "Accuracy": 0.8525301764159703,
+   "AUC": 0.9735131503411301
+  },
+  "Digits-10cls|0.15": {
+   "Accuracy": 0.8433480346641906,
+   "AUC": 0.9735297579260676
+  },
+  "Digits-10cls|0.2": {
+   "Accuracy": 0.7891047663262147,
+   "AUC": 0.964919765606294
+  },
+  "Digits-10cls|0.3": {
+   "Accuracy": 0.5351106468585577,
+   "AUC": 0.9208644753079929
+  },
+  "Digits-10cls|0.4": {
+   "Accuracy": 0.2618415351284432,
+   "AUC": 0.7907742546794841
+  },
+  "Digits-10cls|0.5": {
+   "Accuracy": 0.09794722995976474,
+   "AUC": 0.505673738857726
+  }
+ },
+ "reg_alpha_curve": {
+  "WineQuality-reg|0": {
+   "MSE": 0.7147840361885306,
+   "R2": 0.08795833507446413
+  },
+  "WineQuality-reg|0.01": {
+   "MSE": 0.6383325548977508,
+   "R2": 0.1856723132121227
+  },
+  "WineQuality-reg|0.02": {
+   "MSE": 0.5856161521544266,
+   "R2": 0.2529942498326972
+  },
+  "WineQuality-reg|0.05": {
+   "MSE": 0.5223206492568427,
+   "R2": 0.33348403718925396
+  },
+  "WineQuality-reg|0.1": {
+   "MSE": 0.5427117065310292,
+   "R2": 0.3069249694228001
+  },
+  "WineQuality-reg|0.15": {
+   "MSE": 0.6049952574888996,
+   "R2": 0.2266571556733597
+  },
+  "WineQuality-reg|0.2": {
+   "MSE": 0.6865554829271852,
+   "R2": 0.12233822319892726
+  },
+  "WineQuality-reg|0.3": {
+   "MSE": 0.857345083112714,
+   "R2": -0.09590354401907702
+  },
+  "WineQuality-reg|0.4": {
+   "MSE": 1.0412651066894583,
+   "R2": -0.33126598936630736
+  },
+  "WineQuality-reg|0.5": {
+   "MSE": 1.2211801505180213,
+   "R2": -0.5606048588763773
+  },
+  "AmesHousing|0": {
+   "MSE": 0.046632152687328024,
+   "R2": 0.7173557438186093
+  },
+  "AmesHousing|0.01": {
+   "MSE": 0.04281147320016514,
+   "R2": 0.7407675991284438
+  },
+  "AmesHousing|0.02": {
+   "MSE": 0.03980619330932329,
+   "R2": 0.7591494023758768
+  },
+  "AmesHousing|0.05": {
+   "MSE": 0.03472986327898004,
+   "R2": 0.7903019168894164
+  },
+  "AmesHousing|0.1": {
+   "MSE": 0.03341086988994536,
+   "R2": 0.7987001864119779
+  },
+  "AmesHousing|0.15": {
+   "MSE": 0.0366655048632046,
+   "R2": 0.7791812287082288
+  },
+  "AmesHousing|0.2": {
+   "MSE": 0.04267027988510857,
+   "R2": 0.7427612970956897
+  },
+  "AmesHousing|0.3": {
+   "MSE": 0.06333366698510226,
+   "R2": 0.6178222568192183
+  },
+  "AmesHousing|0.4": {
+   "MSE": 0.10363056826068766,
+   "R2": 0.373971957981505
+  },
+  "AmesHousing|0.5": {
+   "MSE": 0.18105313054519767,
+   "R2": -0.09532335463871933
+  },
+  "CommunitiesCrime|0": {
+   "MSE": 303162.9141981682,
+   "R2": 0.19652634027631402
+  },
+  "CommunitiesCrime|0.01": {
+   "MSE": 279408.69741249096,
+   "R2": 0.2594901102595674
+  },
+  "CommunitiesCrime|0.02": {
+   "MSE": 263625.6226791467,
+   "R2": 0.30119376758675154
+  },
+  "CommunitiesCrime|0.05": {
+   "MSE": 241650.78682520037,
+   "R2": 0.3579670514069802
+  },
+  "CommunitiesCrime|0.1": {
+   "MSE": 263484.0124288639,
+   "R2": 0.2968892240745995
+  },
+  "CommunitiesCrime|0.15": {
+   "MSE": 324114.9527957467,
+   "R2": 0.1319517646821094
+  },
+  "CommunitiesCrime|0.2": {
+   "MSE": 412779.17365897296,
+   "R2": -0.10730641708178879
+  },
+  "CommunitiesCrime|0.3": {
+   "MSE": 641207.495835275,
+   "R2": -0.7210016789453234
+  },
+  "CommunitiesCrime|0.4": {
+   "MSE": 928487.0571993565,
+   "R2": -1.4860993043321618
+  },
+  "CommunitiesCrime|0.5": {
+   "MSE": 1285310.1203878543,
+   "R2": -2.4323588528209856
+  },
+  "Deliveries|0": {
+   "MSE": 9.723120835525016,
+   "R2": 0.7947533250773076
+  },
+  "Deliveries|0.01": {
+   "MSE": 8.553470579575471,
+   "R2": 0.8194429697821068
+  },
+  "Deliveries|0.02": {
+   "MSE": 7.791163016761564,
+   "R2": 0.8355408844201128
+  },
+  "Deliveries|0.05": {
+   "MSE": 7.150612319419388,
+   "R2": 0.8490517460539493
+  },
+  "Deliveries|0.1": {
+   "MSE": 8.744269302763541,
+   "R2": 0.815373950571346
+  },
+  "Deliveries|0.15": {
+   "MSE": 11.989334640369782,
+   "R2": 0.7468813361714615
+  },
+  "Deliveries|0.2": {
+   "MSE": 16.41397193100087,
+   "R2": 0.6534331629952534
+  },
+  "Deliveries|0.3": {
+   "MSE": 28.420560383528663,
+   "R2": 0.39993816456986686
+  },
+  "Deliveries|0.4": {
+   "MSE": 44.85334333463495,
+   "R2": 0.05282827488158859
+  },
+  "Deliveries|0.5": {
+   "MSE": 66.1727251422907,
+   "R2": -0.39803075892248585
+  },
+  "SaratogaHouses|0": {
+   "MSE": 0.13660518683095907,
+   "R2": 0.32350151139659167
+  },
+  "SaratogaHouses|0.01": {
+   "MSE": 0.12614064480869602,
+   "R2": 0.37686667665867946
+  },
+  "SaratogaHouses|0.02": {
+   "MSE": 0.11858365841620455,
+   "R2": 0.41551331114402384
+  },
+  "SaratogaHouses|0.05": {
+   "MSE": 0.10352790330510855,
+   "R2": 0.4933797589943499
+  },
+  "SaratogaHouses|0.1": {
+   "MSE": 0.09748128070349363,
+   "R2": 0.5271141700445263
+  },
+  "SaratogaHouses|0.15": {
+   "MSE": 0.09807056918866244,
+   "R2": 0.5261499574170786
+  },
+  "SaratogaHouses|0.2": {
+   "MSE": 0.10197178978403557,
+   "R2": 0.507423623552995
+  },
+  "SaratogaHouses|0.3": {
+   "MSE": 0.11971288085811846,
+   "R2": 0.41950278400489927
+  },
+  "SaratogaHouses|0.4": {
+   "MSE": 0.15556540242111408,
+   "R2": 0.2419558231120537
+  },
+  "SaratogaHouses|0.5": {
+   "MSE": 0.2226652703996419,
+   "R2": -0.09116982841653914
+  },
+  "ChicagoRidership|0": {
+   "MSE": 6.380372757215835,
+   "R2": 0.8519961445688111
+  },
+  "ChicagoRidership|0.01": {
+   "MSE": 6.075254406644357,
+   "R2": 0.8590456886010222
+  },
+  "ChicagoRidership|0.02": {
+   "MSE": 6.482171261006691,
+   "R2": 0.8495084459768775
+  },
+  "ChicagoRidership|0.05": {
+   "MSE": 10.45140588316084,
+   "R2": 0.7569150135272089
+  },
+  "ChicagoRidership|0.1": {
+   "MSE": 21.356009980380183,
+   "R2": 0.5027863560026209
+  },
+  "ChicagoRidership|0.15": {
+   "MSE": 33.31074216659457,
+   "R2": 0.22421774683282894
+  },
+  "ChicagoRidership|0.2": {
+   "MSE": 44.44239002852687,
+   "R2": -0.035063026586018974
+  },
+  "ChicagoRidership|0.3": {
+   "MSE": 62.85743229701252,
+   "R2": -0.4636713329396849
+  },
+  "ChicagoRidership|0.4": {
+   "MSE": 77.29013276876915,
+   "R2": -0.7993327686673202
+  },
+  "ChicagoRidership|0.5": {
+   "MSE": 90.34420996097235,
+   "R2": -1.1029877045316034
+  }
+ },
+ "clf_n_curve": {
+  "Adult|1": {
+   "Accuracy": 0.59945,
+   "AUC": 0.6062561893863005
+  },
+  "Adult|2": {
+   "Accuracy": 0.7213,
+   "AUC": 0.6478135682690803
+  },
+  "Adult|5": {
+   "Accuracy": 0.65015,
+   "AUC": 0.7030731990768644
+  },
+  "Adult|10": {
+   "Accuracy": 0.7224,
+   "AUC": 0.7412887069341882
+  },
+  "Adult|20": {
+   "Accuracy": 0.7363000000000001,
+   "AUC": 0.7713988116011303
+  },
+  "Adult|50": {
+   "Accuracy": 0.7534500000000001,
+   "AUC": 0.8070385819244684
+  },
+  "Adult|100": {
+   "Accuracy": 0.761,
+   "AUC": 0.8207581338800376
+  },
+  "Adult|200": {
+   "Accuracy": 0.7646499999999999,
+   "AUC": 0.8270933966428691
+  },
+  "Adult|500": {
+   "Accuracy": 0.7695000000000001,
+   "AUC": 0.832769641282584
+  },
+  "Adult|inf": {
+   "Accuracy": 0.77235,
+   "AUC": 0.8358945189078257
+  },
+  "Caravan|1": {
+   "Accuracy": 0.6853296314322375,
+   "AUC": 0.5673355502095496
+  },
+  "Caravan|2": {
+   "Accuracy": 0.841291167057505,
+   "AUC": 0.5960894500484004
+  },
+  "Caravan|5": {
+   "Accuracy": 0.7731854047755998,
+   "AUC": 0.6083102086779474
+  },
+  "Caravan|10": {
+   "Accuracy": 0.8345059215668924,
+   "AUC": 0.6217620490411522
+  },
+  "Caravan|20": {
+   "Accuracy": 0.8438680441868354,
+   "AUC": 0.6287011362543797
+  },
+  "Caravan|50": {
+   "Accuracy": 0.8536572865507426,
+   "AUC": 0.648741405693282
+  },
+  "Caravan|100": {
+   "Accuracy": 0.8564907894930902,
+   "AUC": 0.6588075003829501
+  },
+  "Caravan|200": {
+   "Accuracy": 0.8601842838812441,
+   "AUC": 0.6603006279690299
+  },
+  "Caravan|500": {
+   "Accuracy": 0.8623302066280253,
+   "AUC": 0.6626943886416629
+  },
+  "Caravan|inf": {
+   "Accuracy": 0.866109390439951,
+   "AUC": 0.6614690851380467
+  },
+  "Churn|1": {
+   "Accuracy": 0.6477999999999999,
+   "AUC": 0.6354397571798565
+  },
+  "Churn|2": {
+   "Accuracy": 0.8077,
+   "AUC": 0.6940850317160547
+  },
+  "Churn|5": {
+   "Accuracy": 0.74,
+   "AUC": 0.7683183498395991
+  },
+  "Churn|10": {
+   "Accuracy": 0.8394,
+   "AUC": 0.812273740921181
+  },
+  "Churn|20": {
+   "Accuracy": 0.8625,
+   "AUC": 0.8397087605585222
+  },
+  "Churn|50": {
+   "Accuracy": 0.8941000000000001,
+   "AUC": 0.8538968165387587
+  },
+  "Churn|100": {
+   "Accuracy": 0.9055,
+   "AUC": 0.854015317524324
+  },
+  "Churn|200": {
+   "Accuracy": 0.9125,
+   "AUC": 0.8542645772128251
+  },
+  "Churn|500": {
+   "Accuracy": 0.9166000000000001,
+   "AUC": 0.8554028959264748
+  },
+  "Churn|inf": {
+   "Accuracy": 0.9193,
+   "AUC": 0.8564614753366614
+  },
+  "Cells|1": {
+   "Accuracy": 0.5282245780409307,
+   "AUC": 0.5307944832944832
+  },
+  "Cells|2": {
+   "Accuracy": 0.6059842026386262,
+   "AUC": 0.5525985539567271
+  },
+  "Cells|5": {
+   "Accuracy": 0.5690680048153698,
+   "AUC": 0.5798500911481681
+  },
+  "Cells|10": {
+   "Accuracy": 0.6005208461292779,
+   "AUC": 0.5916689733877234
+  },
+  "Cells|20": {
+   "Accuracy": 0.6114100926221655,
+   "AUC": 0.6015644425019425
+  },
+  "Cells|50": {
+   "Accuracy": 0.616609955040169,
+   "AUC": 0.6166522379863726
+  },
+  "Cells|100": {
+   "Accuracy": 0.6230486696312311,
+   "AUC": 0.6206278763971071
+  },
+  "Cells|200": {
+   "Accuracy": 0.6262738618775029,
+   "AUC": 0.6246713249357481
+  },
+  "Cells|500": {
+   "Accuracy": 0.6267646119450655,
+   "AUC": 0.6265386669953978
+  },
+  "Cells|inf": {
+   "Accuracy": 0.6272572046286514,
+   "AUC": 0.6261864204171896
+  },
+  "WineQuality-7cls|1": {
+   "Accuracy": 0.3955655500198036,
+   "AUC": 0.5534512557187588
+  },
+  "WineQuality-7cls|2": {
+   "Accuracy": 0.3959754851889683,
+   "AUC": 0.5837182602626635
+  },
+  "WineQuality-7cls|5": {
+   "Accuracy": 0.4596725104750787,
+   "AUC": 0.6324386307238727
+  },
+  "WineQuality-7cls|10": {
+   "Accuracy": 0.5031576369056305,
+   "AUC": 0.6544436608882693
+  },
+  "WineQuality-7cls|20": {
+   "Accuracy": 0.5366381772320776,
+   "AUC": 0.682905723516615
+  },
+  "WineQuality-7cls|50": {
+   "Accuracy": 0.566654124366805,
+   "AUC": 0.7011832579253487
+  },
+  "WineQuality-7cls|100": {
+   "Accuracy": 0.5756373642408955,
+   "AUC": 0.7101107429954963
+  },
+  "WineQuality-7cls|200": {
+   "Accuracy": 0.5785986325071397,
+   "AUC": 0.7146090808430074
+  },
+  "WineQuality-7cls|500": {
+   "Accuracy": 0.5844182943861916,
+   "AUC": 0.7315516671609561
+  },
+  "WineQuality-7cls|inf": {
+   "Accuracy": 0.5883987200600362,
+   "AUC": 0.7327024206163104
+  },
+  "Digits-10cls|1": {
+   "Accuracy": 0.501965335809347,
+   "AUC": 0.7232575720819697
+  },
+  "Digits-10cls|2": {
+   "Accuracy": 0.5128141442277933,
+   "AUC": 0.8188158754580158
+  },
+  "Digits-10cls|5": {
+   "Accuracy": 0.6950541627978954,
+   "AUC": 0.9146598712632805
+  },
+  "Digits-10cls|10": {
+   "Accuracy": 0.7924350046425255,
+   "AUC": 0.9478823879302924
+  },
+  "Digits-10cls|20": {
+   "Accuracy": 0.832497678737233,
+   "AUC": 0.9602234633130482
+  },
+  "Digits-10cls|50": {
+   "Accuracy": 0.8514190653048592,
+   "AUC": 0.9698859229739345
+  },
+  "Digits-10cls|100": {
+   "Accuracy": 0.8525301764159703,
+   "AUC": 0.9735131503411301
+  },
+  "Digits-10cls|200": {
+   "Accuracy": 0.8528095017022593,
+   "AUC": 0.9761893781938639
+  },
+  "Digits-10cls|500": {
+   "Accuracy": 0.8525301764159703,
+   "AUC": 0.9773402902060587
+  },
+  "Digits-10cls|inf": {
+   "Accuracy": 0.8536420612813371,
+   "AUC": 0.9784576207305454
+  }
+ },
+ "reg_n_curve": {
+  "WineQuality-reg|1": {
+   "MSE": 1.6551684350962037,
+   "R2": -1.1175745409948237
+  },
+  "WineQuality-reg|2": {
+   "MSE": 1.0836498092597613,
+   "R2": -0.38568725289346883
+  },
+  "WineQuality-reg|5": {
+   "MSE": 0.7664513143357445,
+   "R2": 0.020277671411824207
+  },
+  "WineQuality-reg|10": {
+   "MSE": 0.6467000927643785,
+   "R2": 0.17383738212657202
+  },
+  "WineQuality-reg|20": {
+   "MSE": 0.5916978315023661,
+   "R2": 0.2443770567172888
+  },
+  "WineQuality-reg|50": {
+   "MSE": 0.5538911828396322,
+   "R2": 0.2926844652556471
+  },
+  "WineQuality-reg|100": {
+   "MSE": 0.5427117065310292,
+   "R2": 0.3069249694228001
+  },
+  "WineQuality-reg|200": {
+   "MSE": 0.5357152246461403,
+   "R2": 0.31585643816965336
+  },
+  "WineQuality-reg|500": {
+   "MSE": 0.5320510867165579,
+   "R2": 0.32057986463413907
+  },
+  "WineQuality-reg|inf": {
+   "MSE": 0.5297856160576756,
+   "R2": 0.3234378301072177
+  },
+  "AmesHousing|1": {
+   "MSE": 0.12403493361726341,
+   "R2": 0.24458239791952846
+  },
+  "AmesHousing|2": {
+   "MSE": 0.07700006845482607,
+   "R2": 0.5327749277479866
+  },
+  "AmesHousing|5": {
+   "MSE": 0.050530990514503146,
+   "R2": 0.6946665024071036
+  },
+  "AmesHousing|10": {
+   "MSE": 0.041788425244764935,
+   "R2": 0.748065761660302
+  },
+  "AmesHousing|20": {
+   "MSE": 0.03710193910322577,
+   "R2": 0.7763684551299475
+  },
+  "AmesHousing|50": {
+   "MSE": 0.03427133265378536,
+   "R2": 0.793538548522729
+  },
+  "AmesHousing|100": {
+   "MSE": 0.03341086988994536,
+   "R2": 0.7987001864119779
+  },
+  "AmesHousing|200": {
+   "MSE": 0.032964576024850215,
+   "R2": 0.8013865952780834
+  },
+  "AmesHousing|500": {
+   "MSE": 0.032741965050286745,
+   "R2": 0.8027714402984412
+  },
+  "AmesHousing|inf": {
+   "MSE": 0.03258880649981999,
+   "R2": 0.8037519409333453
+  },
+  "CommunitiesCrime|1": {
+   "MSE": 649395.6361268361,
+   "R2": -0.7314974226272032
+  },
+  "CommunitiesCrime|2": {
+   "MSE": 447847.30657656415,
+   "R2": -0.19629161403823972
+  },
+  "CommunitiesCrime|5": {
+   "MSE": 336848.6536197802,
+   "R2": 0.10011833114461226
+  },
+  "CommunitiesCrime|10": {
+   "MSE": 298329.6877600632,
+   "R2": 0.20337052110977855
+  },
+  "CommunitiesCrime|20": {
+   "MSE": 279734.1252822718,
+   "R2": 0.2530883561432994
+  },
+  "CommunitiesCrime|50": {
+   "MSE": 267222.5685585401,
+   "R2": 0.28677291731054655
+  },
+  "CommunitiesCrime|100": {
+   "MSE": 263484.0124288639,
+   "R2": 0.2968892240745995
+  },
+  "CommunitiesCrime|200": {
+   "MSE": 261847.3914324658,
+   "R2": 0.3010751991414083
+  },
+  "CommunitiesCrime|500": {
+   "MSE": 261254.98188690562,
+   "R2": 0.3029051133184398
+  },
+  "CommunitiesCrime|inf": {
+   "MSE": 261169.71412785142,
+   "R2": 0.30315997005629336
+  },
+  "Deliveries|1": {
+   "MSE": 38.39585155641512,
+   "R2": 0.18767177641235522
+  },
+  "Deliveries|2": {
+   "MSE": 23.37885255167138,
+   "R2": 0.5057419611963911
+  },
+  "Deliveries|5": {
+   "MSE": 14.428652199221276,
+   "R2": 0.6951002383609843
+  },
+  "Deliveries|10": {
+   "MSE": 11.525113450511892,
+   "R2": 0.7565531261912379
+  },
+  "Deliveries|20": {
+   "MSE": 10.016558378816628,
+   "R2": 0.788486365234846
+  },
+  "Deliveries|50": {
+   "MSE": 9.090648024337868,
+   "R2": 0.8080624478374089
+  },
+  "Deliveries|100": {
+   "MSE": 8.744269302763541,
+   "R2": 0.815373950571346
+  },
+  "Deliveries|200": {
+   "MSE": 8.587468027317664,
+   "R2": 0.8186948637061242
+  },
+  "Deliveries|500": {
+   "MSE": 8.493571576990794,
+   "R2": 0.8206936755543381
+  },
+  "Deliveries|inf": {
+   "MSE": 8.43761776824416,
+   "R2": 0.8218806709466635
+  },
+  "SaratogaHouses|1": {
+   "MSE": 0.3216435188424579,
+   "R2": -0.5581531354647636
+  },
+  "SaratogaHouses|2": {
+   "MSE": 0.2159320583923765,
+   "R2": -0.05177537945535258
+  },
+  "SaratogaHouses|5": {
+   "MSE": 0.14345287070120477,
+   "R2": 0.3021087037396303
+  },
+  "SaratogaHouses|10": {
+   "MSE": 0.11835331126405138,
+   "R2": 0.4259567963445761
+  },
+  "SaratogaHouses|20": {
+   "MSE": 0.10684618659340014,
+   "R2": 0.4813869425556539
+  },
+  "SaratogaHouses|50": {
+   "MSE": 0.09955519146565131,
+   "R2": 0.5166732128664611
+  },
+  "SaratogaHouses|100": {
+   "MSE": 0.09748128070349363,
+   "R2": 0.5271141700445263
+  },
+  "SaratogaHouses|200": {
+   "MSE": 0.09578863578710509,
+   "R2": 0.535292085578279
+  },
+  "SaratogaHouses|500": {
+   "MSE": 0.09436843503074463,
+   "R2": 0.5420937895773414
+  },
+  "SaratogaHouses|inf": {
+   "MSE": 0.09354906752701557,
+   "R2": 0.5464976701631534
+  },
+  "ChicagoRidership|1": {
+   "MSE": 51.82587920937851,
+   "R2": -0.2064144597726602
+  },
+  "ChicagoRidership|2": {
+   "MSE": 36.57661462634664,
+   "R2": 0.1481858979694607
+  },
+  "ChicagoRidership|5": {
+   "MSE": 27.41976766519833,
+   "R2": 0.3615407456704957
+  },
+  "ChicagoRidership|10": {
+   "MSE": 24.30767590533877,
+   "R2": 0.43415969350333244
+  },
+  "ChicagoRidership|20": {
+   "MSE": 22.707721617461317,
+   "R2": 0.47145999056707116
+  },
+  "ChicagoRidership|50": {
+   "MSE": 21.743389447291882,
+   "R2": 0.4937203813893666
+  },
+  "ChicagoRidership|100": {
+   "MSE": 21.356009980380183,
+   "R2": 0.5027863560026209
+  },
+  "ChicagoRidership|200": {
+   "MSE": 21.228734691894296,
+   "R2": 0.5057555530593717
+  },
+  "ChicagoRidership|500": {
+   "MSE": 21.181614398126502,
+   "R2": 0.5068251308847017
+  },
+  "ChicagoRidership|inf": {
+   "MSE": 21.128952072944955,
+   "R2": 0.5080227434844213
+  }
+ },
+ "facts": {
+  "heat_auc_default": 0.037994262343759445,
+  "heat_acc_default": -0.04057646798442018,
+  "heat_auc_best": 0.05604115368340954,
+  "heat_auc_best_at": "alpha = 0.01, n = \u221e",
+  "heat_acc_best": 0.000395244257300494,
+  "heat_acc_best_at": "alpha = 0.05, n = 500",
+  "heat_mse_default": 21.748803892997756,
+  "heat_mse_best": -13.52797836645538,
+  "heat_mse_best_at": "alpha = 0.02, n = \u221e",
+  "heat_mse_n1_a001": 31.355933165021924,
+  "heat_mse_n1_a01": 259.06203459012363,
+  "heat_auc_n1_a01": -0.13222205659792838,
+  "heat_acc_n1_a01": -0.2432217853975649,
+  "best_alpha_n100_clf_auc|Adult": 0.05,
+  "best_alpha_n100_clf_auc|Caravan": 0.1,
+  "best_alpha_n100_clf_auc|Churn": 0.02,
+  "best_alpha_n100_clf_auc|Cells": 0.0,
+  "best_alpha_n100_clf_auc|WineQuality-7cls": 0.1,
+  "best_alpha_n100_clf_auc|Digits-10cls": 0.15,
+  "best_alpha_n100_reg_mse|WineQuality-reg": 0.05,
+  "best_alpha_n100_reg_mse|AmesHousing": 0.1,
+  "best_alpha_n100_reg_mse|CommunitiesCrime": 0.05,
+  "best_alpha_n100_reg_mse|Deliveries": 0.05,
+  "best_alpha_n100_reg_mse|SaratogaHouses": 0.1,
+  "best_alpha_n100_reg_mse|ChicagoRidership": 0.01,
+  "auc_n100|Adult": 0.8207581338800376,
+  "auc_ninf|Adult": 0.8358945189078257,
+  "auc_n1|Adult": 0.6062561893863005,
+  "auc_n100|Caravan": 0.6588075003829501,
+  "auc_ninf|Caravan": 0.6614690851380467,
+  "auc_n1|Caravan": 0.5673355502095496,
+  "auc_n100|Churn": 0.854015317524324,
+  "auc_ninf|Churn": 0.8564614753366614,
+  "auc_n1|Churn": 0.6354397571798565,
+  "auc_n100|Cells": 0.6206278763971071,
+  "auc_ninf|Cells": 0.6261864204171896,
+  "auc_n1|Cells": 0.5307944832944832,
+  "auc_n100|WineQuality-7cls": 0.7101107429954963,
+  "auc_ninf|WineQuality-7cls": 0.7327024206163104,
+  "auc_n1|WineQuality-7cls": 0.5534512557187588,
+  "auc_n100|Digits-10cls": 0.9735131503411301,
+  "auc_ninf|Digits-10cls": 0.9784576207305454,
+  "auc_n1|Digits-10cls": 0.7232575720819697,
+  "t3_auc_gain_lam0_tau002": 0.07186300886938868,
+  "t3_auc_gain_lam16_tau002": 0.09540798305189747,
+  "t3_acc_gain_lam16_tau03": 0.008183298471743613,
+  "t3_acc_gain_tau1": -0.037528986134437156,
+  "t3_n_settings_both_better": 21.0,
+  "t3_n_settings": 32.0,
+  "diag_rho_dist_mean": -0.9511440805803799,
+  "diag_rho_N_mean": -0.10500994009543811,
+  "diag_u_small_mean": 0.19293559988392026,
+  "diag_u_large_mean": 0.070838930115183,
+  "diag_eff_min": 2.3244421741749646,
+  "diag_eff_max": 10.427551655598098,
+  "diag_hard_min": 0.23578295199134666,
+  "diag_hard_max": 0.6210433627447168,
+  "wine_dup_rows": 937.0,
+  "wine_dup_share": 0.19130257247856267,
+  "majority|Adult": 0.7607,
+  "majority|Caravan": 0.9402267262109241,
+  "majority|Churn": 0.8586,
+  "majority|Cells": 0.6438831104507182,
+  "majority|WineQuality-7cls": 0.44875459371171905,
+  "majority|Digits-10cls": 0.1018363939899833,
+  "ex_t_naive": 10.477503633367368,
+  "ex_t_corrected": 5.596290221449649
+ },
+ "diagnostics": {
+  "Adult": {
+   "EffLeaves_median": 6.981820982455245,
+   "HardLeafWeight_mean": 0.32773210449949375,
+   "FracUncertainDecisions_u>0.05": 0.38838322574275586,
+   "MeanU_N<=20": 0.22332310167589994,
+   "MeanU_N>=200": 0.07535914290450692,
+   "Spearman_u_vs_distance": -0.9769767815747399,
+   "Spearman_u_vs_Nj": -0.057693573243131756
+  },
+  "Caravan": {
+   "EffLeaves_median": 10.427551655598098,
+   "HardLeafWeight_mean": 0.23578295199134666,
+   "FracUncertainDecisions_u>0.05": 0.4383942464251649,
+   "MeanU_N<=20": 0.2511743738360469,
+   "MeanU_N>=200": 0.11091195929493058,
+   "Spearman_u_vs_distance": -0.9946762916152296,
+   "Spearman_u_vs_Nj": -0.12526510581460612
+  },
+  "Cells": {
+   "EffLeaves_median": 2.3244421741749646,
+   "HardLeafWeight_mean": 0.6202474611104912,
+   "FracUncertainDecisions_u>0.05": 0.1841333401532232,
+   "MeanU_N<=20": 0.15448622336592147,
+   "MeanU_N>=200": 0.03219065003917693,
+   "Spearman_u_vs_distance": -0.8864890065432464,
+   "Spearman_u_vs_Nj": -0.33150395392189075
+  },
+  "Churn": {
+   "EffLeaves_median": 2.4178884776703495,
+   "HardLeafWeight_mean": 0.592178547945929,
+   "FracUncertainDecisions_u>0.05": 0.1513311264423457,
+   "MeanU_N<=20": 0.21235153521584488,
+   "MeanU_N>=200": 0.03200529403180008,
+   "Spearman_u_vs_distance": -0.9702015237628479,
+   "Spearman_u_vs_Nj": 0.01560865934217714
+  },
+  "Digits-10cls": {
+   "EffLeaves_median": 5.348900993638798,
+   "HardLeafWeight_mean": 0.35450637630572024,
+   "FracUncertainDecisions_u>0.05": 0.4697724034313248,
+   "MeanU_N<=20": 0.23269949801931852,
+   "MeanU_N>=200": 0.1450186127342831,
+   "Spearman_u_vs_distance": -0.9874634098786006,
+   "Spearman_u_vs_Nj": 0.0963682286158939
+  },
+  "WineQuality-7cls": {
+   "EffLeaves_median": 3.144832699164593,
+   "HardLeafWeight_mean": 0.6210433627447168,
+   "FracUncertainDecisions_u>0.05": 0.16399417099295113,
+   "MeanU_N<=20": 0.08357886719048989,
+   "MeanU_N>=200": 0.029547921686400413,
+   "Spearman_u_vs_distance": -0.8910574701076147,
+   "Spearman_u_vs_Nj": -0.22757389555107096
+  }
+ },
+ "across": [
+  {
+   "Task": "classification",
+   "Comparison": "Soft DT vs Original DT",
+   "Metric": "Accuracy",
+   "Datasets where A better": "0/6",
+   "Wilcoxon p (across datasets)": 0.03125
+  },
+  {
+   "Task": "classification",
+   "Comparison": "Soft DT vs Original DT",
+   "Metric": "AUC",
+   "Datasets where A better": "5/6",
+   "Wilcoxon p (across datasets)": 0.3125
+  },
+  {
+   "Task": "classification",
+   "Comparison": "Improved Soft DT vs Original DT",
+   "Metric": "Accuracy",
+   "Datasets where A better": "5/6",
+   "Wilcoxon p (across datasets)": 0.15625
+  },
+  {
+   "Task": "classification",
+   "Comparison": "Improved Soft DT vs Original DT",
+   "Metric": "AUC",
+   "Datasets where A better": "6/6",
+   "Wilcoxon p (across datasets)": 0.03125
+  },
+  {
+   "Task": "classification",
+   "Comparison": "Improved Soft DT vs Soft DT",
+   "Metric": "Accuracy",
+   "Datasets where A better": "6/6",
+   "Wilcoxon p (across datasets)": 0.03125
+  },
+  {
+   "Task": "classification",
+   "Comparison": "Improved Soft DT vs Soft DT",
+   "Metric": "AUC",
+   "Datasets where A better": "6/6",
+   "Wilcoxon p (across datasets)": 0.03125
+  },
+  {
+   "Task": "classification",
+   "Comparison": "Improved Soft DT vs Soft DT (tuned alpha)",
+   "Metric": "Accuracy",
+   "Datasets where A better": "5/6",
+   "Wilcoxon p (across datasets)": 0.0625
+  },
+  {
+   "Task": "classification",
+   "Comparison": "Improved Soft DT vs Soft DT (tuned alpha)",
+   "Metric": "AUC",
+   "Datasets where A better": "6/6",
+   "Wilcoxon p (across datasets)": 0.03125
+  },
+  {
+   "Task": "regression",
+   "Comparison": "Soft DT vs Original DT",
+   "Metric": "MSE",
+   "Datasets where A better": "5/6",
+   "Wilcoxon p (across datasets)": 0.3125
+  },
+  {
+   "Task": "regression",
+   "Comparison": "Soft DT vs Original DT",
+   "Metric": "R2",
+   "Datasets where A better": "5/6",
+   "Wilcoxon p (across datasets)": 0.4375
+  },
+  {
+   "Task": "regression",
+   "Comparison": "Improved Soft DT vs Original DT",
+   "Metric": "MSE",
+   "Datasets where A better": "6/6",
+   "Wilcoxon p (across datasets)": 0.03125
+  },
+  {
+   "Task": "regression",
+   "Comparison": "Improved Soft DT vs Original DT",
+   "Metric": "R2",
+   "Datasets where A better": "6/6",
+   "Wilcoxon p (across datasets)": 0.03125
+  },
+  {
+   "Task": "regression",
+   "Comparison": "Improved Soft DT vs Soft DT",
+   "Metric": "MSE",
+   "Datasets where A better": "5/6",
+   "Wilcoxon p (across datasets)": 0.09375
+  },
+  {
+   "Task": "regression",
+   "Comparison": "Improved Soft DT vs Soft DT",
+   "Metric": "R2",
+   "Datasets where A better": "5/6",
+   "Wilcoxon p (across datasets)": 0.09375
+  },
+  {
+   "Task": "regression",
+   "Comparison": "Improved Soft DT vs Soft DT (tuned alpha)",
+   "Metric": "MSE",
+   "Datasets where A better": "5/6",
+   "Wilcoxon p (across datasets)": 0.09375
+  },
+  {
+   "Task": "regression",
+   "Comparison": "Improved Soft DT vs Soft DT (tuned alpha)",
+   "Metric": "R2",
+   "Datasets where A better": "5/6",
+   "Wilcoxon p (across datasets)": 0.15625
+  }
+ ],
+ "qa": [
+  {
+   "check": "clf/Adult: every method has 10 outer folds",
+   "ok": true
+  },
+  {
+   "check": "clf/Adult: all methods evaluated on identical outer test folds",
+   "ok": true
+  },
+  {
+   "check": "clf/Adult: > 1000 samples (10000)",
+   "ok": true
+  },
+  {
+   "check": "clf/Adult: > 10 features after preprocessing (min over folds 106)",
+   "ok": true
+  },
+  {
+   "check": "clf/Caravan: every method has 10 outer folds",
+   "ok": true
+  },
+  {
+   "check": "clf/Caravan: all methods evaluated on identical outer test folds",
+   "ok": true
+  },
+  {
+   "check": "clf/Caravan: > 1000 samples (5822)",
+   "ok": true
+  },
+  {
+   "check": "clf/Caravan: > 10 features after preprocessing (min over folds 85)",
+   "ok": true
+  },
+  {
+   "check": "clf/Churn: every method has 10 outer folds",
+   "ok": true
+  },
+  {
+   "check": "clf/Churn: all methods evaluated on identical outer test folds",
+   "ok": true
+  },
+  {
+   "check": "clf/Churn: > 1000 samples (5000)",
+   "ok": true
+  },
+  {
+   "check": "clf/Churn: > 10 features after preprocessing (min over folds 73)",
+   "ok": true
+  },
+  {
+   "check": "clf/Cells: every method has 10 outer folds",
+   "ok": true
+  },
+  {
+   "check": "clf/Cells: all methods evaluated on identical outer test folds",
+   "ok": true
+  },
+  {
+   "check": "clf/Cells: > 1000 samples (2019)",
+   "ok": true
+  },
+  {
+   "check": "clf/Cells: > 10 features after preprocessing (min over folds 56)",
+   "ok": true
+  },
+  {
+   "check": "clf/WineQuality-7cls: every method has 10 outer folds",
+   "ok": true
+  },
+  {
+   "check": "clf/WineQuality-7cls: all methods evaluated on identical outer test folds",
+   "ok": true
+  },
+  {
+   "check": "clf/WineQuality-7cls: > 1000 samples (4898)",
+   "ok": true
+  },
+  {
+   "check": "clf/WineQuality-7cls: > 10 features after preprocessing (min over folds 11)",
+   "ok": true
+  },
+  {
+   "check": "clf/Digits-10cls: every method has 10 outer folds",
+   "ok": true
+  },
+  {
+   "check": "clf/Digits-10cls: all methods evaluated on identical outer test folds",
+   "ok": true
+  },
+  {
+   "check": "clf/Digits-10cls: > 1000 samples (1797)",
+   "ok": true
+  },
+  {
+   "check": "clf/Digits-10cls: > 10 features after preprocessing (min over folds 64)",
+   "ok": true
+  },
+  {
+   "check": "reg/WineQuality-reg: every method has 10 outer folds",
+   "ok": true
+  },
+  {
+   "check": "reg/WineQuality-reg: all methods evaluated on identical outer test folds",
+   "ok": true
+  },
+  {
+   "check": "reg/WineQuality-reg: > 1000 samples (4898)",
+   "ok": true
+  },
+  {
+   "check": "reg/WineQuality-reg: > 10 features after preprocessing (min over folds 11)",
+   "ok": true
+  },
+  {
+   "check": "reg/AmesHousing: every method has 10 outer folds",
+   "ok": true
+  },
+  {
+   "check": "reg/AmesHousing: all methods evaluated on identical outer test folds",
+   "ok": true
+  },
+  {
+   "check": "reg/AmesHousing: > 1000 samples (2930)",
+   "ok": true
+  },
+  {
+   "check": "reg/AmesHousing: > 10 features after preprocessing (min over folds 296)",
+   "ok": true
+  },
+  {
+   "check": "reg/CommunitiesCrime: every method has 10 outer folds",
+   "ok": true
+  },
+  {
+   "check": "reg/CommunitiesCrime: all methods evaluated on identical outer test folds",
+   "ok": true
+  },
+  {
+   "check": "reg/CommunitiesCrime: > 1000 samples (1994)",
+   "ok": true
+  },
+  {
+   "check": "reg/CommunitiesCrime: > 10 features after preprocessing (min over folds 102)",
+   "ok": true
+  },
+  {
+   "check": "reg/Deliveries: every method has 10 outer folds",
+   "ok": true
+  },
+  {
+   "check": "reg/Deliveries: all methods evaluated on identical outer test folds",
+   "ok": true
+  },
+  {
+   "check": "reg/Deliveries: > 1000 samples (10012)",
+   "ok": true
+  },
+  {
+   "check": "reg/Deliveries: > 10 features after preprocessing (min over folds 36)",
+   "ok": true
+  },
+  {
+   "check": "reg/SaratogaHouses: every method has 10 outer folds",
+   "ok": true
+  },
+  {
+   "check": "reg/SaratogaHouses: all methods evaluated on identical outer test folds",
+   "ok": true
+  },
+  {
+   "check": "reg/SaratogaHouses: > 1000 samples (1728)",
+   "ok": true
+  },
+  {
+   "check": "reg/SaratogaHouses: > 10 features after preprocessing (min over folds 24)",
+   "ok": true
+  },
+  {
+   "check": "reg/ChicagoRidership: every method has 10 outer folds",
+   "ok": true
+  },
+  {
+   "check": "reg/ChicagoRidership: all methods evaluated on identical outer test folds",
+   "ok": true
+  },
+  {
+   "check": "reg/ChicagoRidership: > 1000 samples (5698)",
+   "ok": true
+  },
+  {
+   "check": "reg/ChicagoRidership: > 10 features after preprocessing (min over folds 52)",
+   "ok": true
+  },
+  {
+   "check": "clf: alpha x n sensitivity complete (10 alphas x 10 n-values x 10 folds per dataset)",
+   "ok": true
+  },
+  {
+   "check": "reg: alpha x n sensitivity complete (10 alphas x 10 n-values x 10 folds per dataset)",
+   "ok": true
+  },
+  {
+   "check": "clf: tau x lambda sensitivity complete",
+   "ok": true
+  },
+  {
+   "check": "reg: tau x lambda sensitivity complete",
+   "ok": true
+  }
+ ],
+ "n_features": {
+  "Adult": 107,
+  "AmesHousing": 299,
+  "Caravan": 85,
+  "Cells": 56,
+  "ChicagoRidership": 52,
+  "Churn": 73,
+  "CommunitiesCrime": 102,
+  "Deliveries": 36,
+  "Digits-10cls": 64,
+  "SaratogaHouses": 24,
+  "WineQuality-7cls": 11,
+  "WineQuality-reg": 11
+ }
+}
