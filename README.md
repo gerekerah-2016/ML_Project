@@ -6,6 +6,49 @@ GitHub repository: https://github.com/gerekerah-2016/ML_Project
 
 Report: `Report_Gebreslassie_Teklu_Reda_850170440_Gilad_Sarusi.pdf` (also .docx).
 
+## Datasets
+
+We use 12 public datasets: 6 for classification (Tasks 1 and 3) and 6 for regression (Task 2). Every dataset has more than 1,000 samples and more than 10 features, as the assignment requires. The raw files are stored in `data/` so the experiments run offline; Digits is loaded directly from scikit-learn.
+
+### Classification (Tasks 1 and 3)
+
+| Dataset | File | Samples | Raw features | Features after preprocessing | Target | Source |
+|---|---|---|---|---|---|---|
+| Adult (Census Income) | `adult.csv` | 10,000* | 14 | 107 | income > 50K (2 classes, 24% positive) | UCI |
+| Caravan (CoIL 2000) | `caravan.csv` | 5,822 | 85 | 85 | buys caravan insurance (2 classes, 6% positive) | UCI / R `ISLR` |
+| Churn | `churn.csv` | 5,000 | 19 | 73 | customer churn (2 classes, 14% positive) | R `modeldata` (artificial data) |
+| Cells | `cells.csv` | 2,019 | 56 | 56 | cell segmentation quality (2 classes) | Hill et al. (2007), R `modeldata` |
+| Wine Quality (white) | `winewhite.csv` | 4,898 | 11 | 11 | quality score 3–9 (7 classes) | UCI |
+| Digits | (scikit-learn) | 1,797 | 64 | 64 | handwritten digit 0–9 (10 classes) | UCI, via `sklearn.datasets.load_digits` |
+
+*Adult has 48,842 rows; we use a fixed stratified random sample of 10,000 rows (seed 0, same class proportions) to keep the exact Task 3 computation fast. `load_adult(n_rows=None)` loads all rows.
+
+### Regression (Task 2)
+
+| Dataset | File | Samples | Raw features | Features after preprocessing | Target | Source |
+|---|---|---|---|---|---|---|
+| Wine Quality (white) | `winewhite.csv` | 4,898 | 11 | 11 | quality score (numeric) | UCI |
+| Ames Housing | `ames.csv` | 2,930 | 73 | 299 | log sale price | De Cock (2011), R `modeldata` |
+| Communities and Crime | `crime.txt` | 1,994 | 124 | 102 | violent crimes per 100K population | UCI |
+| Food Deliveries | `deliveries.csv` | 10,012 | 30 | 36 | delivery time (minutes) | R `modeldata` |
+| Saratoga Houses | `saratoga.csv` | 1,728 | 15 | 24 | log house price | R `mosaicData` |
+| Chicago Ridership | `chicago.csv` | 5,698 | 52 | 52 | daily train ridership (thousands) | Kuhn & Johnson (2020), R `modeldata` |
+
+### Preprocessing
+
+- The loaders in `data_loading.py` only remove ID columns and columns that leak the target (for Communities and Crime, all other crime counts), remove rows with a missing target, log-transform house prices, and split the Chicago date into year, month, day of week and day of year.
+- Everything learned from the data is done by `FoldPreprocessor`, fitted on the training part of each cross-validation fold only: columns with more than 50% missing values are dropped, numeric features get median imputation, and categorical features are one-hot encoded. This is why "features after preprocessing" can be larger than the raw count (one column per category); it is the median over folds.
+
+### Download links
+
+The files in `data/` were downloaded from:
+
+- Adult, Wine Quality: https://github.com/jbrownlee/Datasets
+- Communities and Crime: https://github.com/shap/shap (`data/CommViolPredUnnormalizedData.txt`)
+- Caravan, Churn, Cells, Ames, Deliveries, Saratoga, Chicago: https://github.com/vincentarelbundock/Rdatasets (CSV copies of the R packages `ISLR`, `modeldata` and `mosaicData`)
+
+More details are in Section 6 of the report.
+
 ## Contents
 
 | File / folder | Purpose |
@@ -16,7 +59,7 @@ Report: `Report_Gebreslassie_Teklu_Reda_850170440_Gilad_Sarusi.pdf` (also .docx)
 | `run_experiments.py` | Runs all experiments (main comparison, inner-CV tuning, sensitivity analyses) and writes per-fold CSVs to `results/`. |
 | `make_report_assets.py` | Aggregates the CSVs into the results tables, statistical tests (corrected resampled t-test, Holm adjustment, across-dataset Wilcoxon), automated QA checks (`results/qa_checks.txt`) and figures. Writes `results/report_data.json` with all numbers used in the report. |
 | `tests/test_soft_trees.py` | 14 correctness tests: training unchanged; alpha = 0 reproduces sklearn exactly; flip rate = alpha; Monte-Carlo converges to the exact expectation; any number of classes; NaN handling; exact leaf weights equal brute-force path enumeration; deep trees with weights < 1e-30; underflow; both branches receive probability; regression = weighted average of leaf values; preprocessing fitted on training data only. |
-| `data/` | Cached raw dataset files (so everything runs offline). |
+| `data/` | Raw dataset files (see **Datasets** above), so everything runs offline. |
 | `results/` | `RESULTS_TABLE_required_format.csv` (the table requested in the assignment), `SENSITIVITY_required_format.csv`, `summary_mean_std.csv`, `statistical_tests.csv`, and all per-fold CSVs. |
 | `figures/` | All figures used in the report. |
 
@@ -48,4 +91,3 @@ proba = soft.predict_proba(X_test)          # soft splits, averaged over n runs
 improved = ProbabilisticRoutingTreeClassifier(tau=0.3, lam=16.0, random_state=0).fit(X_train, y_train)
 proba = improved.predict_proba(X_test)      # Task 3: exact uncertainty-aware leaf weighting (eps=0)
 ```
-# ML_Project
