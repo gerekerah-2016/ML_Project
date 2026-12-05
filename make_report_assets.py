@@ -7,9 +7,11 @@ make_report_assets.py - turns the per-fold CSVs in ./results into
   * results/report_data.json                     (EVERY number used by the report text/tables)
   * results/qa_checks.txt                        (automated methodology checks)
   * figures/*.png
+  * with --render, the Word and PDF reports
 """
 from __future__ import annotations
 
+import argparse
 import glob
 import json
 import os
@@ -23,6 +25,11 @@ from scipy.stats import norm, wilcoxon  # noqa: E402
 
 from data_loading import CLASSIFICATION_DATASETS, REGRESSION_DATASETS  # noqa: E402
 from experiment_utils import DEFAULT_ALPHA, DEFAULT_N, corrected_ttest  # noqa: E402
+
+if __name__ == "__main__":
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("--render", action="store_true", help="also build the Word and PDF reports")
+    args = parser.parse_args()
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 RES, FIG = os.path.join(HERE, "results"), os.path.join(HERE, "figures")
@@ -196,19 +203,23 @@ diag = pd.concat([pd.read_csv(f) for f in sorted(glob.glob(os.path.join(RES, "cl
 # 3. Figures
 # --------------------------------------------------------------------------
 def fig_concept():
-    x = np.linspace(-3, 3, 600)
-    fig, ax = plt.subplots(1, 1, figsize=(6.2, 2.8))
-    ax.plot(x, (x <= 0).astype(float), color=COLORS["Original DT"], lw=2, label="Original DT (hard split)")
-    ax.plot(x, np.where(x <= 0, 0.9, 0.1), color=COLORS["Soft DT"], lw=2, label="Soft DT, alpha = 0.1 (Task 1)")
-    for N, ls in ((500, "-"), (5, "--")):
-        d = np.sqrt(0.3 ** 2 + 4.0 / N)
-        ax.plot(x, norm.cdf(-x / d), color=COLORS["Improved Soft DT"], lw=2, ls=ls,
-                label=f"Improved (Task 3), tau=0.3, lambda=4, N_j={N}")
-    ax.set_xlabel("(x_f - threshold) / sigma_j   (distance to the boundary in node-local std units)")
-    ax.set_ylabel("P(route left)")
-    ax.legend(fontsize=7, loc="upper right")
-    ax.set_title("Routing probability at a single split node")
-    fig.tight_layout(); fig.savefig(os.path.join(FIG, "fig0_routing_probability.png")); plt.close(fig)
+    """Compare the methods at the same threshold and two node sample sizes."""
+    x = np.linspace(-2, 2, 600)
+    fig, ax = plt.subplots(figsize=(6.7, 1.85), layout="constrained")
+    ax.step(x, (x <= 0).astype(float), where="post", color="#6f777b", lw=1.6, label="Hard tree")
+    ax.step(x, np.where(x <= 0, 0.9, 0.1), where="post", color="#bb7624", lw=1.6,
+            label="Fixed soft tree")
+    for count, style in ((500, "-"), (5, "--")):
+        scale = np.sqrt(0.3 ** 2 + 4 / count)
+        ax.plot(x, norm.cdf(-x / scale), color="#126473", lw=2.0, ls=style,
+                label=f"Adaptive, {count} training cases")
+    ax.set(xlabel="Distance from the split (local standard deviations)",
+           ylabel="Chance of going left", xlim=(-2, 2), ylim=(-0.03, 1.03),
+           xticks=[-2, -1, 0, 1, 2], yticks=[0, 0.5, 1], yticklabels=["0%", "50%", "100%"])
+    ax.spines[["top", "right"]].set_visible(False)
+    ax.legend(loc="center left", bbox_to_anchor=(1.01, 0.5), frameon=False, fontsize=9)
+    fig.savefig(os.path.join(FIG, "fig0_routing_probability.png"), dpi=200)
+    plt.close(fig)
 
 
 def fig_alpha(s1, main, metrics, prefix, ylabels):
@@ -466,3 +477,7 @@ report["n_features"] = {ds: int(g.n_features.median()) for ds, g in pd.concat([c
 with open(os.path.join(RES, "report_data.json"), "w") as f:
     json.dump(report, f, indent=1, default=float)
 print("assets written")
+
+if __name__ == "__main__" and args.render:
+    from render_report import render_report
+    render_report()
