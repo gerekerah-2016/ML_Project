@@ -6,6 +6,7 @@ import re
 import shutil
 import subprocess
 import tempfile
+import zipfile
 from pathlib import Path
 from statistics import mean
 
@@ -45,8 +46,10 @@ def means(data, task):
     }
 
 
-def markdown_table(columns, rows, widths):
-    alignment = [":" + "-" * widths[0]] + ["-" * width + ":" for width in widths[1:]]
+def markdown_table(columns, rows, widths, align=None):
+    align = align or "l" + "r" * (len(widths) - 1)
+    marks = {"l": ":{}", "r": "{}:", "c": ":{}:"}
+    alignment = [marks[a].format("-" * w) for a, w in zip(align, widths)]
     return "\n".join(
         "| " + " | ".join(row) + " |"
         for row in [columns, alignment, *rows]
@@ -80,6 +83,31 @@ def evidence_table(tests):
         counts = [str(favorable_tests(tests, comparison, m)) for m in ("AUC", "Accuracy", "MSE")]
         rows.append([f"Adaptive vs. {label.lower()}", *counts])
     return markdown_table(["Comparison", "Higher AUC", "Higher accuracy", "Lower MSE"], rows, [31, 20, 22, 18])
+
+
+def required_tables(data):
+    """Rows of the assignment's results table: Dataset | Method | Alpha | n | metric | value."""
+    def alpha(text, method):
+        if method == METHODS["tuned"]:  # one value when every fold chose the same alpha
+            return re.sub(r"tuned \(mode (.+)\)", r"\1", text) + " (tuned)"
+        match = re.fullmatch(r"NA \(tau=(.+), lambda=(.+)\)", text)
+        if match:
+            tau, lam = (re.sub(r"tuned \(mode (.+)\)", r"\1", part) for part in match.groups())
+            return f"NA (τ = {tau}, λ = {lam})"
+        return text
+
+    def value(x):
+        return f"{x:,.0f}" if abs(x) >= 1000 else (f"{x:.2f}" if abs(x) >= 10 else f"{x:.4f}")
+
+    tables = {}
+    for task, metrics in (("clf", ("Accuracy", "AUC")), ("reg", ("MSE",))):
+        rows = [[LABELS[row["Dataset"]], row["Method"].replace("alpha", "α"), alpha(row["Alpha"], row["Method"]),
+                 row["n"], row["Evaluation metric"], value(row["Evaluation Value"])]
+                for row in data["required_table"]
+                if row["Dataset"] in data[task] and row["Evaluation metric"] in metrics]
+        tables[task] = markdown_table(["Dataset", "Method", "Alpha", "n", "Evaluation metric", "Evaluation Value"],
+                                      rows, [27, 18, 23, 10, 11, 11], align="llcccc")
+    return tables
 
 
 def report_values(data):
@@ -125,6 +153,7 @@ def report_values(data):
         "small_nodes": facts["diag_u_small_mean"], "large_nodes": facts["diag_u_large_mean"],
         "chicago_p": chicago_test["Holm-adjusted p"], "auc_p": across["AUC"], "mse_p": across["MSE"],
         "wine_duplicates": facts["wine_dup_rows"], "wine_duplicate_share": facts["wine_dup_share"],
+        "required_clf_table": required_tables(data)["clf"], "required_reg_table": required_tables(data)["reg"],
     }
 
 
@@ -138,6 +167,25 @@ def fill_template(template, values):
         return format(value, spec)
 
     return re.sub(r"\{\{([^{}]+)\}\}", substitute, template)
+
+
+def compact_appendix_tables(docx):
+    """Word: 9 pt, tight rows and fixed column widths for the long appendix tables (as in the PDF)."""
+    with zipfile.ZipFile(docx) as source:
+        parts = {name: source.read(name) for name in source.namelist()}
+    xml = parts["word/document.xml"].decode("utf-8")
+    start = xml.find("Appendix: Predictive performance")
+    head, tail = xml[:start], xml[start:]
+    widths = "".join(f'<w:gridCol w:w="{w}" />' for w in (2300, 1650, 2100, 1150, 1050, 1050))
+    tail = re.sub(r"<w:tblGrid>.*?</w:tblGrid>", f"<w:tblGrid>{widths}</w:tblGrid>", tail, flags=re.S)
+    tail = tail.replace('<w:pStyle w:val="Compact" />',
+                        '<w:pStyle w:val="Compact" /><w:spacing w:before="0" w:after="0" w:line="240" w:lineRule="auto" />')
+    tail = re.sub(r"(<w:tc>.*?</w:tc>)", lambda m: m[1].replace(
+        "<w:r><w:t", '<w:r><w:rPr><w:sz w:val="18" /><w:szCs w:val="18" /></w:rPr><w:t'), tail, flags=re.S)
+    parts["word/document.xml"] = (head + tail).encode("utf-8")
+    with zipfile.ZipFile(docx, "w", zipfile.ZIP_DEFLATED) as target:
+        for name, data in parts.items():
+            target.writestr(name, data)
 
 
 def render_report():
@@ -159,6 +207,7 @@ def render_report():
         shutil.copyfile(ROOT / chart, draft / chart)
         subprocess.run([*pandoc, "--reference-doc", str(SOURCE / "reference.docx"), "-o", str(word)],
                        input=body.replace(page_break, word_break), cwd=draft, text=True, check=True)
+        compact_appendix_tables(word)
         typst = subprocess.run([*pandoc, "--to=typst"], input=body.replace(page_break, typst_break),
                                capture_output=True, text=True, check=True).stdout
         typeset = draft / "report.typ"

@@ -2,14 +2,15 @@
 
 Students: **Gebreslassie Teklu Reda (ID: 850170440)** and **Gilad Sarusi (ID: 204757983)**
 
-Ben-Gurion University of the Negev, Faculty of Computer and Information Science - Machine Learning  
-Ben-Gurion University of the Negev, Faculty of Psychology
+Ben-Gurion University of the Negev, Faculty of Computer and Information Science - Machine Learning
 
 GitHub repository: https://github.com/gerekerah-2016/ML_Project
 
 ## Read or rebuild the report
 
 [PDF report](Report_Gebreslassie_Teklu_Reda_850170440_Gilad_Sarusi_204757983.pdf) · [Editable Word report](Report_Gebreslassie_Teklu_Reda_850170440_Gilad_Sarusi_204757983.docx)
+
+Pages 1–5 present the method, the datasets, the results and the statistical comparisons. The appendix (pages 6–7) gives the predictive performance of every method in the format the assignment asks for: Dataset | Method | Alpha | n | Evaluation metric | Evaluation Value.
 
 From the project folder, run the following with Python 3 and Quarto CLI (tested with Quarto 1.9). This reads the saved results and writes both reports. The report-only build uses the Python standard library.
 

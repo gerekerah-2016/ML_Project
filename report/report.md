@@ -127,3 +127,24 @@ We tested fully grown trees. Adaptive routing searched 32 parameter pairs, compa
 **Interpretation.** Adaptive routing was most consistently useful when the goal was ranking cases or limiting large numeric errors. For exact wine ratings, typical ridership errors and Saratoga house prices, a simpler rule gave the better mean on the relevant metric.
 
 *Analysis sources.* Nadeau & Bengio (2003), *Inference for the Generalization Error*. Holm (1979), *A Simple Sequentially Rejective Multiple Test Procedure*. Wilcoxon (1945), *Individual Comparisons by Ranking Methods*. Dataset sources, fold-level results and the full sensitivity grids accompany the report in the project.
+
+<!-- page -->
+
+```{=typst}
+#show table: set text(size: 9pt)
+#set table(inset: (x: 5pt, y: 2.4pt))
+```
+
+# Appendix: Predictive performance of the methods
+
+Mean over the ten held-out folds (five folds, repeated twice). Method names: Original DT = hard tree, Soft DT = fixed soft tree ($\alpha = 0.10$, $n = 100$), Soft DT (tuned α) = tuned soft tree, Improved Soft DT = adaptive tree. The adaptive tree has no $\alpha$ or $n$ because its leaf weights are computed exactly; its most frequently selected ($\tau$, $\lambda$) is shown. For the tuned tree, Alpha is the value chosen most often by inner cross-validation. All metrics, including MAE and R² for regression, are in `results/RESULTS_TABLE_required_format.csv`.
+
+**Classification (Tasks 1 and 3).**
+
+{{required_clf_table}}
+
+<!-- page -->
+
+**Regression (Task 2).** House prices use natural logs; Chicago ridership uses thousands of riders.
+
+{{required_reg_table}}
