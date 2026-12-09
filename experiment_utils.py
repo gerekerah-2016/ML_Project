@@ -68,7 +68,7 @@ def regression_metrics(y_true, pred) -> dict:
 
 def selection_score_clf(y_true, proba) -> float:
     """Hyper-parameter selection criterion (inner CV only): the average of the
-    two assignment metrics, accuracy and AUC (higher is better)."""
+    two classification metrics, accuracy and AUC (higher is better)."""
     m = classification_metrics(y_true, proba)
     return 0.5 * (m["Accuracy"] + m["AUC"])
 

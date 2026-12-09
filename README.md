@@ -10,7 +10,7 @@ GitHub repository: https://github.com/gerekerah-2016/ML_Project
 
 [PDF report](Report_Gebreslassie_Teklu_Reda_850170440_Gilad_Sarusi_204757983.pdf) · [Editable Word report](Report_Gebreslassie_Teklu_Reda_850170440_Gilad_Sarusi_204757983.docx)
 
-Pages 1–5 present the method, the datasets, the results and the statistical comparisons. The appendix (pages 6–7) gives the predictive performance of every method in the format the assignment asks for: Dataset | Method | Alpha | n | Evaluation metric | Evaluation Value.
+Pages 1–5 present the method, the datasets, the results and the statistical comparisons. The appendix (pages 6–7) gives the predictive performance of every method in a table with the columns Dataset | Method | Alpha | n | Evaluation metric | Evaluation Value.
 
 From the project folder, run the following with Python 3 and Quarto CLI (tested with Quarto 1.9). This reads the saved results and writes both reports. The report-only build uses the Python standard library.
 
@@ -22,7 +22,7 @@ Edit the questions and interpretations in `report/report.md`. The renderer inser
 
 ## Datasets
 
-We compare six classification and six regression tasks using 11 distinct datasets. White Wine Quality provides both a categorical and a numeric target. Every dataset has more than 1,000 samples and more than 10 features, as the assignment requires. The raw files are stored in `data/` so the experiments run offline; Digits is loaded directly from scikit-learn.
+We compare six classification and six regression tasks using 11 distinct datasets. White Wine Quality provides both a categorical and a numeric target. Every dataset has more than 1,000 samples and more than 10 features. The raw files are stored in `data/` so the experiments run offline; Digits is loaded directly from scikit-learn.
 
 ### Classification (Tasks 1 and 3)
 
@@ -72,7 +72,7 @@ The files in `data/` were downloaded from:
 | `make_report_assets.py` | Aggregates the CSVs into the results tables, statistical tests (corrected resampled t-test, Holm adjustment, across-dataset Wilcoxon), automated QA checks (`results/qa_checks.txt`) and figures. Writes `results/report_data.json`. Pass `--render` to rebuild the PDF and Word reports in the same run. |
 | `tests/test_soft_trees.py` | 14 correctness tests: training unchanged; alpha = 0 reproduces sklearn exactly; flip rate = alpha; Monte-Carlo converges to the exact expectation; any number of classes; NaN handling; exact leaf weights equal brute-force path enumeration; deep trees with weights < 1e-30; underflow; both branches receive probability; regression = weighted average of leaf values; preprocessing fitted on training data only. |
 | `data/` | Raw dataset files (see **Datasets** above), so everything runs offline. |
-| `results/` | `RESULTS_TABLE_required_format.csv` (the table requested in the assignment), `SENSITIVITY_required_format.csv`, `summary_mean_std.csv`, `statistical_tests.csv`, and all per-fold CSVs. |
+| `results/` | `RESULTS_TABLE.csv` (mean performance of every method: Dataset, Method, Alpha, n, Evaluation metric, Evaluation Value), `SENSITIVITY_TABLE.csv` (the same columns for every alpha, n, tau and lambda setting), `summary_mean_std.csv`, `statistical_tests.csv`, and all per-fold CSVs. |
 | `render_report.py` and `report/` | Report builder, editable Markdown source, and Word and PDF styles. |
 | `figures/` | Routing illustration and full sensitivity plots. |
 

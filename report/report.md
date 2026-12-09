@@ -4,7 +4,7 @@ Machine Learning, Assignment 1 · Ben-Gurion University of the Negev
 Gebreslassie Teklu Reda (850170440) and Gilad Sarusi (204757983)  
 Submission date: 13 December 2026
 
-Does a tree make better predictions when a case can follow both branches of a split? Compared with sending it down one path, adaptive routing improved ranking on {{auc_wins}} classification tasks and lowered mean squared error on {{mse_wins}} regression tasks. The advantage was less consistent for exact labels and absolute errors.
+Does a tree make better predictions when a case can follow both branches of a split? With a fixed flip probability, soft routing raised AUC on {{fixed_auc_wins}} classification tasks but lowered accuracy on {{fixed_acc_losses}}, and it lowered mean squared error (MSE) on {{fixed_mse_wins}} regression tasks. Adaptive routing raised AUC on {{auc_wins}} classification tasks and accuracy on {{adaptive_acc_wins}}, and lowered MSE on {{mse_wins}} regression tasks. Gains were smaller and less consistent for exact labels and absolute errors.
 
 ## What changes at a split?
 
@@ -12,7 +12,7 @@ Does a tree make better predictions when a case can follow both branches of a sp
 
 **Fixed soft tree (Tasks 1 and 2).** At every split, the observation takes the opposite branch with probability $\alpha = 0.10$. We average $n = 100$ paths. For classification we average the leaves’ class probabilities and choose the most probable label. For regression we average the leaves’ numeric predictions. The **tuned** version selects $\alpha$ by inner cross-validation.
 
-**Adaptive tree (Task 3).** A house close to the threshold can draw on sales on both sides. The model also allows more mixing when few training cases reached the split. If $t$ is the threshold, $x$ the feature value, $s$ its local standard deviation and $N$ the node’s training count, the probability of going left is
+**Adaptive tree (Task 3).** A house close to the threshold can draw on sales on both sides. The model also allows more mixing when few training cases reached the split. If $t$ is the threshold, $x$ the feature value, $s$ the feature’s standard deviation among the node’s training cases and $N$ the node’s training count, the probability of going left is
 
 $$P(\text{left}) = \Phi\left(\frac{t-x}{s\sqrt{\tau^2+\lambda/N}}\right).$$
 
@@ -72,7 +72,7 @@ Accuracy is the percentage of correct labels. The area under the ROC curve (AUC)
 
 **Handwritten digits. Can pixel values identify the digit?** Adaptive routing increased correct labels from {{clf.Digits-10cls.hard.Accuracy:.1%}} to {{clf.Digits-10cls.adaptive.Accuracy:.1%}}. Its AUC of {{clf.Digits-10cls.adaptive.AUC:.3f}} means that images of a given digit usually received higher scores for that digit than other images did.
 
-**Interpretation.** Fixed flips improved AUC on {{fixed_auc_wins}} tasks and lowered accuracy on {{fixed_acc_losses}}. Adaptive routing improved both measures over the hard tree on {{both_wins}}. Wine shows why the preferred method can depend on whether the goal is ranking or assigning a label.
+**Interpretation.** At $\alpha = 0.10$, fixed flips improved AUC on {{fixed_auc_wins}} tasks but lowered accuracy on {{fixed_acc_losses}}. Tuning $\alpha$ kept accuracy within {{tuned_acc_gap:.1f}} percentage points of the hard tree, never above it. Adaptive routing improved both measures over the hard tree on {{both_wins}} and over the fixed soft tree on {{adaptive_fixed_both}}. Wine shows why the preferred method can depend on whether the goal is ranking or assigning a label.
 
 <!-- page -->
 
@@ -92,41 +92,45 @@ Mean squared error (MSE) gives extra weight to large misses. Mean absolute error
 
 **Food deliveries. How closely can order details predict delivery time?** With adaptive routing, the average miss fell from {{reg.Deliveries.hard.MAE:.2f}} to {{reg.Deliveries.adaptive.MAE:.2f}} minutes, about {{delivery_seconds:.0f}} seconds closer to the recorded time per order.
 
-**Saratoga houses. Which routing rule best estimates log sale price?** Fixed soft routing had the lowest MSE, {{reg.SaratogaHouses.fixed.MSE:.4f}}, narrowly ahead of the adaptive tree at {{reg.SaratogaHouses.adaptive.MSE:.4f}}. A constant flip probability worked well for these sales.
+**Saratoga houses. Which routing rule best estimates log sale price?** Fixed soft routing had the lowest MSE, {{reg.SaratogaHouses.fixed.MSE:.4f}}, ahead of the tuned ({{reg.SaratogaHouses.tuned.MSE:.4f}}) and adaptive ({{reg.SaratogaHouses.adaptive.MSE:.4f}}) trees. The fixed-versus-adaptive difference was not significant (Holm-adjusted $p = {{saratoga_p:.3f}}$).
 
-**Chicago ridership. How well can we estimate ridership on a held-out day?** With fixed flips, MSE was {{chicago_ratio:.1f}} times the hard-tree value. Tuning brought it back near that baseline. Random folds mix dates, so performance on future days remains an open question.
+**Chicago ridership. How well can we estimate ridership on a held-out day?** With fixed flips, MSE was {{chicago_ratio:.1f}} times the hard-tree value. Inner validation chose $\alpha = {{chicago_alpha}}$ in {{chicago_folds}} folds, which brought MSE slightly below the hard tree ({{reg.ChicagoRidership.tuned.MSE:.2f}} versus {{reg.ChicagoRidership.hard.MSE:.2f}}). Random folds mix dates, so performance on future days remains an open question.
 
-**Interpretation.** Fixed soft routing reduced MSE on {{fixed_mse_wins}} tasks. Adaptive routing reduced it on {{mse_wins}} relative to the hard tree. Wine and Chicago still favored the hard tree on average absolute error.
+**Interpretation.** Relative to the hard tree, fixed soft routing reduced MSE on {{fixed_mse_wins}} tasks and adaptive routing on {{mse_wins}}. Adaptive routing also had lower MSE than the fixed soft tree on {{adaptive_fixed_mse}}. Wine and Chicago still favored the hard tree on average absolute error.
 
 <!-- page -->
 
 # How stable are the gains?
 
-## How much smoothing helped?
+## How sensitive are the results to $\alpha$ and $n$?
 
-At the fixed flip rate of 0.10, mean classification AUC was {{one_path:.3f}} with one random path, {{hundred_paths:.3f}} with 100 paths and {{exact_paths:.3f}} when all paths were weighted exactly. In Chicago, inner validation chose a flip rate of {{chicago_alpha}} in {{chicago_count}} of ten folds.
+**Fixed soft tree by flip probability $\alpha$ ($n = 100$; $\alpha = 0$ is the hard tree).** Means over each task’s six datasets and ten folds; the regression row is the geometric mean of MSE ÷ hard-tree MSE.
 
-For the adaptive tree, increasing the small-node weight $\lambda$ from 0 to 16 at $\tau = 0.02$ changed the average AUC gain over the hard tree from {{lambda_zero:+.3f}} to {{lambda_sixteen:+.3f}}. Across the classification datasets, the average probability of leaving the hard branch was {{small_nodes:.1%}} at nodes with at most 20 training cases and {{large_nodes:.1%}} at nodes with at least 200.
+{{alpha_table}}
 
-**Interpretation.** Averaging more paths reduced simulation noise. The flip rate determined how much information was mixed across branches. The adaptive rule concentrated more of that mixing at sparsely supported splits.
+**Fixed soft tree by number of paths $n$ ($\alpha = 0.10$).**
+
+{{n_table}}
+
+**Interpretation.** At $\alpha = 0.05$, mean AUC rose from {{sens_a0_auc:.3f}} to {{sens_a05_auc:.3f}}, accuracy stayed at the hard tree’s {{sens_a05_acc:.3f}} and MSE fell to {{sens_a05_mse:.2f}} of the hard tree’s. At $\alpha = 0.50$, AUC was {{sens_a50_auc:.3f}} and MSE was {{sens_a50_mse:.1f}} times the hard tree’s. The best $\alpha$ varied by dataset, from {{best_alpha_auc}} for AUC and from {{best_alpha_mse}} for MSE, so tuning $\alpha$ helped. More paths only reduce simulation noise: one path was far worse than the hard tree, and 100 paths came close to exact weighting.
+
+For the adaptive tree, raising the small-node weight $\lambda$ from 0 to 16 at $\tau = 0.02$ increased the average AUC gain over the hard tree from {{lambda_zero:+.3f}} to {{lambda_sixteen:+.3f}}. The probability of leaving the hard branch averaged {{small_nodes:.1%}} at nodes with at most 20 training cases and {{large_nodes:.1%}} at nodes with at least 200, so mixing concentrated at sparsely supported splits.
 
 ## Which differences held up across folds?
 
-We paired methods on the same ten test folds and used the Nadeau–Bengio corrected resampled *t* test to account for overlap in training data. Each Holm correction covered six datasets for one metric and one method comparison.
+We paired methods on the same ten test folds and used the Nadeau–Bengio corrected resampled *t* test, which accounts for overlapping training sets, with a Holm correction over the six datasets of each metric and comparison.
 
 **Datasets with a significant gain after correction (out of six).**
 
 {{evidence_table}}
 
-**Interpretation.** Against the hard tree, the clearest classification benefit was ranking. In regression, Chicago’s mean MSE favored adaptive routing, but the corrected test left the difference uncertain (Holm-adjusted $p = {{chicago_p:.3f}}$). Across datasets, paired Wilcoxon tests gave $p = {{auc_p:.3f}}$ for adaptive versus hard AUC and $p = {{mse_p:.3f}}$ for MSE. Each test had six dataset pairs, and those *p* values are unadjusted.
+**Interpretation.** The adaptive tree had no significant loss in any comparison, and its clearest classification gain over the hard tree was in ranking. In regression, only Chicago’s lower adaptive MSE was not significant (Holm-adjusted $p = {{chicago_p:.3f}}$). Paired Wilcoxon tests across the six datasets gave unadjusted $p = {{auc_p:.3f}}$ for adaptive versus hard AUC and $p = {{mse_p:.3f}}$ for MSE.
 
 ## Where do these conclusions apply?
 
 We tested fully grown trees. Adaptive routing searched 32 parameter pairs, compared with eight flip rates for the tuned soft tree, and exact weighting took longer at prediction time. Wine also had {{wine_duplicates:,.0f}} repeated predictor profiles beyond their first occurrence ({{wine_duplicate_share:.0%}} of rows), so random folds can contain identical profiles on both sides.
 
-**Interpretation.** Adaptive routing was most consistently useful when the goal was ranking cases or limiting large numeric errors. For exact wine ratings, typical ridership errors and Saratoga house prices, a simpler rule gave the better mean on the relevant metric.
-
-*Analysis sources.* Nadeau & Bengio (2003), *Inference for the Generalization Error*. Holm (1979), *A Simple Sequentially Rejective Multiple Test Procedure*. Wilcoxon (1945), *Individual Comparisons by Ranking Methods*. Dataset sources, fold-level results and the full sensitivity grids accompany the report in the project.
+**Interpretation.** A fixed $\alpha$ mainly improved ranking (AUC rose on {{fixed_auc_wins}} tasks; accuracy fell on {{fixed_acc_losses}}). Adaptive routing gave the most consistent gains: significantly higher AUC on {{sig_auc}} classification tasks and accuracy on {{sig_acc}}, and significantly lower MSE on {{sig_mse}} regression tasks. For exact wine ratings, typical ridership errors and Saratoga house prices, a simpler rule gave the better mean.
 
 <!-- page -->
 
@@ -137,14 +141,16 @@ We tested fully grown trees. Adaptive routing searched 32 parameter pairs, compa
 
 # Appendix: Predictive performance of the methods
 
-Mean over the ten held-out folds (five folds, repeated twice). Method names: Original DT = hard tree, Soft DT = fixed soft tree ($\alpha = 0.10$, $n = 100$), Soft DT (tuned α) = tuned soft tree, Improved Soft DT = adaptive tree. The adaptive tree has no $\alpha$ or $n$ because its leaf weights are computed exactly; its most frequently selected ($\tau$, $\lambda$) is shown. For the tuned tree, Alpha is the value chosen most often by inner cross-validation. All metrics, including MAE and R² for regression, are in `results/RESULTS_TABLE_required_format.csv`.
+Mean over the ten held-out folds (five folds, repeated twice). Method names: Original DT = hard tree, Soft DT = fixed soft tree ($\alpha = 0.10$, $n = 100$), Soft DT (tuned α) = tuned soft tree, Improved Soft DT = adaptive tree. The adaptive tree has no $\alpha$ or $n$ because its leaf weights are computed exactly; its most frequently selected ($\tau$, $\lambda$) is shown. For the tuned tree, Alpha is the value chosen most often by inner cross-validation. All metrics, including MAE and R² for regression, are in `results/RESULTS_TABLE.csv`.
 
 **Classification (Tasks 1 and 3).**
 
-{{required_clf_table}}
+{{results_clf_table}}
 
 <!-- page -->
 
 **Regression (Task 2).** House prices use natural logs; Chicago ridership uses thousands of riders.
 
-{{required_reg_table}}
+{{results_reg_table}}
+
+**References.** Nadeau, C., & Bengio, Y. (2003). Inference for the generalization error. *Machine Learning*, 52, 239–281. Holm, S. (1979). A simple sequentially rejective multiple test procedure. *Scandinavian Journal of Statistics*, 6, 65–70. Wilcoxon, F. (1945). Individual comparisons by ranking methods. *Biometrics Bulletin*, 1, 80–83. Fold-level results and full sensitivity grids are in the project’s `results` folder.

@@ -2,6 +2,7 @@
 from __future__ import annotations
 
 import json
+import math
 import re
 import shutil
 import subprocess
@@ -85,8 +86,8 @@ def evidence_table(tests):
     return markdown_table(["Comparison", "Higher AUC", "Higher accuracy", "Lower MSE"], rows, [31, 20, 22, 18])
 
 
-def required_tables(data):
-    """Rows of the assignment's results table: Dataset | Method | Alpha | n | metric | value."""
+def results_tables(data):
+    """Rows of the results table: Dataset | Method | Alpha | n | metric | value."""
     def alpha(text, method):
         if method == METHODS["tuned"]:  # one value when every fold chose the same alpha
             return re.sub(r"tuned \(mode (.+)\)", r"\1", text) + " (tuned)"
@@ -103,11 +104,39 @@ def required_tables(data):
     for task, metrics in (("clf", ("Accuracy", "AUC")), ("reg", ("MSE",))):
         rows = [[LABELS[row["Dataset"]], row["Method"].replace("alpha", "α"), alpha(row["Alpha"], row["Method"]),
                  row["n"], row["Evaluation metric"], value(row["Evaluation Value"])]
-                for row in data["required_table"]
+                for row in data["results_table"]
                 if row["Dataset"] in data[task] and row["Evaluation metric"] in metrics]
         tables[task] = markdown_table(["Dataset", "Method", "Alpha", "n", "Evaluation metric", "Evaluation Value"],
                                       rows, [27, 18, 23, 10, 11, 11], align="llcccc")
     return tables
+
+
+def sensitivity_values(data, clf_names, reg_names):
+    """Fixed soft tree: mean classification scores and geometric-mean MSE ratio to the hard tree."""
+    def clf_at(curve, key, metric):
+        return mean(data[curve][f"{name}|{key}"][metric] for name in clf_names)
+
+    def mse_ratio(curve, key):
+        logs = [math.log(data[curve][f"{name}|{key}"]["MSE"] / data["reg_alpha_curve"][f"{name}|0"]["MSE"])
+                for name in reg_names]
+        return math.exp(mean(logs))
+
+    def table(first, curve, keys, labels):
+        reg_curve = curve.replace("clf_", "reg_")
+        rows = [["Classification AUC", *(f"{clf_at(curve, k, 'AUC'):.3f}" for k in keys)],
+                ["Classification accuracy", *(f"{clf_at(curve, k, 'Accuracy'):.3f}" for k in keys)],
+                ["Regression MSE ratio", *(f"{mse_ratio(reg_curve, k):.2f}" for k in keys)]]
+        return markdown_table([first, *labels], rows, [26] + [9] * len(keys))
+
+    alphas = ["0", "0.01", "0.02", "0.05", "0.1", "0.2", "0.5"]
+    paths = ["1", "10", "100", "inf"]
+    return {
+        "alpha_table": table("α", "clf_alpha_curve", alphas, ["0", "0.01", "0.02", "0.05", "0.10", "0.20", "0.50"]),
+        "n_table": table("n", "clf_n_curve", paths, ["1", "10", "100", "exact"]),
+        "sens_a0_auc": clf_at("clf_alpha_curve", "0", "AUC"), "sens_a05_auc": clf_at("clf_alpha_curve", "0.05", "AUC"),
+        "sens_a05_acc": clf_at("clf_alpha_curve", "0.05", "Accuracy"), "sens_a05_mse": mse_ratio("reg_alpha_curve", "0.05"),
+        "sens_a50_auc": clf_at("clf_alpha_curve", "0.5", "AUC"), "sens_a50_mse": mse_ratio("reg_alpha_curve", "0.5"),
+    }
 
 
 def report_values(data):
@@ -130,6 +159,26 @@ def report_values(data):
     def mean_path_auc(paths):
         return mean(data["clf_n_curve"][f"{name}|{paths}"]["AUC"] for name in clf)
 
+    def significant(comparison_with, metric):
+        n = favorable_tests(data["tests"], f"{METHODS['adaptive']} vs {METHODS[comparison_with]}", metric)
+        return "all six" if n == 6 else f"{n} of 6"
+
+    def alpha_range(prefix):
+        best = sorted(v for k, v in facts.items() if k.startswith(prefix))
+        label = lambda x: "0" if x == 0 else f"{x:.2f}"
+        return f"{label(best[0])} to {label(best[-1])}"
+
+    tuned_gaps = [m["hard"]["Accuracy"] - m["tuned"]["Accuracy"] for m in clf.values()]
+    assert min(tuned_gaps) >= 0, "text says tuned accuracy never exceeds the hard tree"
+    not_better = [LABELS[d] for d, m in reg.items() if m["adaptive"]["MSE"] >= m["fixed"]["MSE"]]
+    adaptive_fixed_mse = count(reg, lambda m: m["adaptive"]["MSE"] < m["fixed"]["MSE"])
+    if not_better:
+        adaptive_fixed_mse += " (all except " + ", ".join(not_better) + ")"
+    saratoga_test = next(row for row in data["tests"] if row["Dataset"] == "SaratogaHouses"
+                         and row["Comparison"] == f"{METHODS['adaptive']} vs {METHODS['fixed']}"
+                         and row["Metric"] == "MSE")
+    chicago_folds = chicago_alpha_counts[chicago_alpha]
+
     return {
         "clf": clf, "reg": reg,
         "clf_info": data["clf_info"], "reg_info": data["reg_info"],
@@ -139,6 +188,15 @@ def report_values(data):
         "auc_wins": count(clf, lambda m: m["adaptive"]["AUC"] > m["hard"]["AUC"]),
         "fixed_auc_wins": count(clf, lambda m: m["fixed"]["AUC"] > m["hard"]["AUC"]),
         "fixed_acc_losses": count(clf, lambda m: m["fixed"]["Accuracy"] < m["hard"]["Accuracy"]),
+        "adaptive_acc_wins": count(clf, lambda m: m["adaptive"]["Accuracy"] > m["hard"]["Accuracy"]),
+        "adaptive_fixed_both": count(clf, lambda m: all(m["adaptive"][k] > m["fixed"][k] for k in ("Accuracy", "AUC"))),
+        "adaptive_fixed_mse": adaptive_fixed_mse,
+        "tuned_acc_gap": 100 * max(tuned_gaps),
+        "saratoga_p": saratoga_test["Holm-adjusted p"],
+        "chicago_folds": "all ten" if chicago_folds == 10 else f"{chicago_folds} of ten",
+        "sig_auc": significant("hard", "AUC"), "sig_acc": significant("hard", "Accuracy"), "sig_mse": significant("hard", "MSE"),
+        "best_alpha_auc": alpha_range("best_alpha_n100_clf_auc|"), "best_alpha_mse": alpha_range("best_alpha_n100_reg_mse|"),
+        **sensitivity_values(data, list(clf), list(reg)),
         "both_wins": count(clf, lambda m: all(m["adaptive"][k] > m["hard"][k]
                                               for k in ("Accuracy", "AUC"))),
         "mse_wins": count(reg, lambda m: m["adaptive"]["MSE"] < m["hard"]["MSE"]),
@@ -153,7 +211,7 @@ def report_values(data):
         "small_nodes": facts["diag_u_small_mean"], "large_nodes": facts["diag_u_large_mean"],
         "chicago_p": chicago_test["Holm-adjusted p"], "auc_p": across["AUC"], "mse_p": across["MSE"],
         "wine_duplicates": facts["wine_dup_rows"], "wine_duplicate_share": facts["wine_dup_share"],
-        "required_clf_table": required_tables(data)["clf"], "required_reg_table": required_tables(data)["reg"],
+        "results_clf_table": results_tables(data)["clf"], "results_reg_table": results_tables(data)["reg"],
     }
 
 
@@ -174,8 +232,22 @@ def compact_appendix_tables(docx):
     with zipfile.ZipFile(docx) as source:
         parts = {name: source.read(name) for name in source.namelist()}
     xml = parts["word/document.xml"].decode("utf-8")
+
+    # A page-break paragraph can land alone on an otherwise empty page; start the next paragraph on a new page instead.
+    def break_before(match):
+        marks, ppr = match[1], match[2]
+        if ppr is None:
+            return marks + "<w:p><w:pPr><w:pageBreakBefore /></w:pPr>"
+        return marks + "<w:p>" + ppr + "<w:pageBreakBefore />"
+    xml = re.sub(r'<w:p><w:r><w:br w:type="page"\s*/></w:r></w:p>((?:\s*<w:bookmark(?:Start|End)[^>]*/>)*)\s*'
+                 r'<w:p>(<w:pPr>(?:<w:pStyle w:val="[^"]*"\s*/>)?)?', break_before, xml)
     start = xml.find("Appendix: Predictive performance")
     head, tail = xml[:start], xml[start:]
+    # page 5 tables (sensitivity, significance): tight rows so the page fits as in the PDF
+    middle = head.find("How stable are the gains?")
+    head = head[:middle] + head[middle:].replace(
+        '<w:pStyle w:val="Compact" />',
+        '<w:pStyle w:val="Compact" /><w:spacing w:before="0" w:after="0" w:line="240" w:lineRule="auto" />')
     widths = "".join(f'<w:gridCol w:w="{w}" />' for w in (2300, 1650, 2100, 1150, 1050, 1050))
     tail = re.sub(r"<w:tblGrid>.*?</w:tblGrid>", f"<w:tblGrid>{widths}</w:tblGrid>", tail, flags=re.S)
     tail = tail.replace('<w:pStyle w:val="Compact" />',

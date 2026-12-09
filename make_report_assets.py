@@ -1,7 +1,7 @@
 """
 make_report_assets.py - turns the per-fold CSVs in ./results into
-  * results/RESULTS_TABLE_required_format.csv   (Dataset, Method, Alpha, n, Evaluation metric, Evaluation Value)
-  * results/SENSITIVITY_required_format.csv      (all alpha x n and tau x lambda settings, same structure)
+  * results/RESULTS_TABLE.csv   (Dataset, Method, Alpha, n, Evaluation metric, Evaluation Value)
+  * results/SENSITIVITY_TABLE.csv      (all alpha x n and tau x lambda settings, same structure)
   * results/summary_mean_std.csv                 (mean and std over the 10 CV folds)
   * results/statistical_tests.csv                (corrected resampled t-tests)
   * results/report_data.json                     (EVERY number used by the report text/tables)
@@ -72,7 +72,7 @@ def _fmt_param(series):
     return f"{mode:g}" if vals.nunique() == 1 else f"tuned (mode {mode:g})"
 
 
-def required_rows(df, metrics):
+def results_rows(df, metrics):
     rows = []
     for (ds, meth), g in df.groupby(["Dataset", "Method"], observed=True):
         if meth == "Improved Soft DT":
@@ -89,11 +89,11 @@ def required_rows(df, metrics):
     return rows
 
 
-req = pd.DataFrame(required_rows(clf, CLF_M) + required_rows(reg, REG_M))
-req.drop(columns=["Std over folds"]).to_csv(os.path.join(RES, "RESULTS_TABLE_required_format.csv"), index=False)
+req = pd.DataFrame(results_rows(clf, CLF_M) + results_rows(reg, REG_M))
+req.drop(columns=["Std over folds"]).to_csv(os.path.join(RES, "RESULTS_TABLE.csv"), index=False)
 req.to_csv(os.path.join(RES, "summary_mean_std.csv"), index=False)
 
-# sensitivity results in the required structure
+# sensitivity results in the same structure
 sens_rows = []
 for df, metrics in ((clf_s1, CLF_M), (reg_s1, REG_M)):
     g = df.groupby(["Dataset", "Alpha", "n"], observed=True)[metrics].mean().reset_index()
@@ -109,7 +109,7 @@ for df, metrics in ((clf_s3, CLF_M), (reg_s3, REG_M)):
             sens_rows.append({"Dataset": r["Dataset"], "Method": f"Improved Soft DT (tau={r['Tau']:g}, lambda={r['Lambda']:g})",
                               "Alpha": "NA", "n": "NA (exact)", "Evaluation metric": m,
                               "Evaluation Value": round(r[m], 4)})
-pd.DataFrame(sens_rows).to_csv(os.path.join(RES, "SENSITIVITY_required_format.csv"), index=False)
+pd.DataFrame(sens_rows).to_csv(os.path.join(RES, "SENSITIVITY_TABLE.csv"), index=False)
 
 
 # --------------------------------------------------------------------------
@@ -409,7 +409,7 @@ report = {
     "reg_best_mse": best_alpha_n(reg_s1, "MSE", False),
     "clf_times": times(clf), "reg_times": times(reg),
     "tests": st.to_dict(orient="records"),
-    "required_table": req.to_dict(orient="records"),
+    "results_table": req.to_dict(orient="records"),
     "clf_info": info(CLASSIFICATION_DATASETS, "clf"), "reg_info": info(REGRESSION_DATASETS, "reg"),
 }
 # averaged sensitivity curves (for text)

@@ -2102,7 +2102,7 @@
    "Significant after Holm": false
   }
  ],
- "required_table": [
+ "results_table": [
   {
    "Dataset": "Adult",
    "Method": "Original DT",
